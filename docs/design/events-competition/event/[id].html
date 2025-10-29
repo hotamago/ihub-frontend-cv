@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUB Forum - Event Detail</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        teal: {
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e'
+                        },
+                        purple: {
+                            500: '#8b5cf6',
+                            600: '#7c3aed'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #14b8a6 0%, #8b5cf6 100%);
+        }
+
+        .glow-text {
+            text-shadow: 0 0 20px rgba(139, 92, 246, 0.8);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #14b8a6;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #14b8a6;
+        }
+
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 2px;
+            height: calc(100% - 16px);
+            background: #e5e7eb;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="w-8 h-8 bg-teal-500 rounded flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">H</span>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-teal-600 transition-colors">About HUB</a>
+                    <a href="#" class="text-gray-700 hover:text-teal-600 transition-colors">HUB Challenge</a>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-700 hover:text-teal-600 transition-colors flex items-center">
+                            For Startups
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-700 hover:text-teal-600 transition-colors flex items-center">
+                            Community
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <a href="#" class="text-gray-700 hover:text-teal-600 transition-colors">For Investors</a>
+                </nav>
+
+                <!-- Login Button -->
+                <button class="bg-teal-500 text-white px-6 py-2 rounded-lg hover:bg-teal-600 transition-colors">
+                    Log in
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h1 class="text-5xl font-bold text-teal-600 mb-4">HUB Forum</h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Become the leading ecosystem empowering Vietnamese startups to expand globally through education,
+                    acceleration
+                </p>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="relative max-w-4xl mx-auto">
+                <div class="relative bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl overflow-hidden h-96">
+                    <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center">
+                            <div class="text-6xl font-bold text-white glow-text mb-4">HUB FORUM</div>
+                            <div class="text-white text-lg">Astronauts exploring new frontiers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Left Column -->
+            <div class="lg:col-span-2 space-y-12">
+                <!-- About Section -->
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">About</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Trong bối cảnh thị trường kinh tế năng động và khó khăn, cùng với sự xuất hiện của các công nghệ
+                        mới như AI và Blockchain,
+                        Hub Network HCMC tổ chức Hub Forum 2024 nhằm tạo ra một nền tảng kết nối và hỗ trợ các startup
+                        Việt Nam phát triển toàn cầu.
+                    </p>
+                </section>
+
+                <!-- Organizer Section -->
+                <section>
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-3xl font-bold text-gray-900">Organizer</h2>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-8 h-8 bg-teal-500 rounded flex items-center justify-center">
+                                <span class="text-white font-bold text-sm">H</span>
+                            </div>
+                            <span class="text-lg font-semibold text-gray-900">HUB NETWORK</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Partners Section -->
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Partners</h2>
+                    <div class="flex flex-wrap gap-6">
+                        <div class="w-24 h-24 bg-red-500 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">HC</span>
+                        </div>
+                        <div class="w-24 h-24 bg-red-500 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">HC</span>
+                        </div>
+                        <div class="w-24 h-24 bg-red-500 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">HC</span>
+                        </div>
+                        <div class="w-24 h-24 bg-red-500 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">HC</span>
+                        </div>
+                        <div class="w-24 h-24 bg-red-500 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">HC</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Timeline Section -->
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8">Timeline</h2>
+                    <div class="space-y-8">
+                        <div class="relative timeline-line pl-8">
+                            <div class="timeline-item relative">
+                                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-sm font-medium text-teal-600">13:00 - 13:35</span>
+                                        <span class="text-sm text-gray-500">13/04/2024</span>
+                                    </div>
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Khai mạc</h3>
+                                    <p class="text-gray-700">Lễ khai mạc chính thức Hub Forum 2024 với sự tham gia của
+                                        các đối tác và khách mời.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative timeline-line pl-8">
+                            <div class="timeline-item relative">
+                                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-sm font-medium text-teal-600">13:35 - 15:00</span>
+                                        <span class="text-sm text-gray-500">13/04/2024</span>
+                                    </div>
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Lễ ra mắt mạng lưới</h3>
+                                    <p class="text-gray-700">Giới thiệu và ra mắt mạng lưới Hub Network với các đối tác
+                                        chiến lược.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative timeline-line pl-8">
+                            <div class="timeline-item relative">
+                                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-sm font-medium text-teal-600">15:00 - 16:15</span>
+                                        <span class="text-sm text-gray-500">13/04/2024</span>
+                                    </div>
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Hội thảo: Hành trang khởi
+                                        nghiệp cho người mới bắt đầu</h3>
+                                    <p class="text-gray-700">Chia sẻ kinh nghiệm và kiến thức cần thiết cho các startup
+                                        mới.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative timeline-line pl-8">
+                            <div class="timeline-item relative">
+                                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-sm font-medium text-teal-600">16:15 - 17:10</span>
+                                        <span class="text-sm text-gray-500">13/04/2024</span>
+                                    </div>
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Hội thảo AI & Blockchain</h3>
+                                    <p class="text-gray-700">Thảo luận về xu hướng và ứng dụng của AI và Blockchain
+                                        trong startup.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <div class="timeline-item relative">
+                                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-sm font-medium text-teal-600">17:10 - 17:40</span>
+                                        <span class="text-sm text-gray-500">13/04/2024</span>
+                                    </div>
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Bế mạc</h3>
+                                    <p class="text-gray-700">Lễ bế mạc và tổng kết Hub Forum 2024.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Speakers Section -->
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8">Speakers</h2>
+
+                    <!-- Speaker Grid -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                        <div class="bg-gray-200 rounded-lg h-32 flex items-center justify-center">
+                            <span class="text-gray-500">Speaker 1</span>
+                        </div>
+                        <div class="bg-gray-200 rounded-lg h-32 flex items-center justify-center">
+                            <span class="text-gray-500">Speaker 2</span>
+                        </div>
+                        <div class="bg-gray-200 rounded-lg h-32 flex items-center justify-center">
+                            <span class="text-gray-500">Speaker 3</span>
+                        </div>
+                        <div class="bg-gray-200 rounded-lg h-32 flex items-center justify-center">
+                            <span class="text-gray-500">Speaker 4</span>
+                        </div>
+                    </div>
+
+                    <!-- Featured Speaker -->
+                    <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
+                        <div class="flex flex-col md:flex-row gap-6">
+                            <div
+                                class="w-32 h-32 bg-gray-200 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <span class="text-gray-500">Photo</span>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">Pham Thi Hong Ha</h3>
+                                <p class="text-lg text-teal-600 mb-4">Vice president</p>
+                                <ul class="text-gray-700 space-y-2 mb-4">
+                                    <li>• Chuyên gia về phát triển startup</li>
+                                    <li>• Cố vấn cho nhiều dự án thành công</li>
+                                    <li>• Diễn giả tại các hội thảo quốc tế</li>
+                                </ul>
+                                <div class="flex space-x-4">
+                                    <a href="#" class="text-gray-400 hover:text-blue-600">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                        </svg>
+                                    </a>
+                                    <a href="#" class="text-gray-400 hover:text-blue-600">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                        </svg>
+                                    </a>
+                                    <a href="#" class="text-gray-400 hover:text-gray-600">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-2 16h-2v-6h2v6zm-1-6.891c-.607 0-1.1-.496-1.1-1.109 0-.612.493-1.109 1.1-1.109s1.1.497 1.1 1.109c0 .613-.493 1.109-1.1 1.109zm8 6.891h-1.998v-2.861c0-1.881-2.002-1.722-2.002 0v2.861h-2v-6h2v1.093c.872-1.616 4-1.736 4 1.548v3.359z" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column - Sidebar -->
+            <div class="lg:col-span-1">
+                <div class="sticky top-8">
+                    <!-- Event Card -->
+                    <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                        <!-- Hero Image -->
+                        <div class="relative h-48 bg-gradient-to-br from-purple-500 to-pink-500">
+                            <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white glow-text">HUB FORUM</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Countdown Timer -->
+                        <div class="p-6">
+                            <div class="grid grid-cols-3 gap-4 mb-6">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-teal-600">03</div>
+                                    <div class="text-sm text-gray-500">Days</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-teal-600">03</div>
+                                    <div class="text-sm text-gray-500">Hours</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-teal-600">05</div>
+                                    <div class="text-sm text-gray-500">Minutes</div>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <button
+                                class="w-full bg-teal-500 text-white py-3 rounded-lg font-semibold hover:bg-teal-600 transition-colors mb-3">
+                                Sign up
+                            </button>
+                            <button
+                                class="w-full border border-gray-300 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors">
+                                Share
+                            </button>
+
+                            <!-- General Information -->
+                            <div class="mt-6 pt-6 border-t border-gray-200">
+                                <h3 class="text-lg font-semibold text-gray-900 mb-4">General Information</h3>
+                                <div class="space-y-3">
+                                    <div class="flex items-center text-gray-700">
+                                        <svg class="w-5 h-5 mr-3 text-gray-400" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                            </path>
+                                        </svg>
+                                        <span>13:00 13/04/2024</span>
+                                    </div>
+                                    <div class="flex items-start text-gray-700">
+                                        <svg class="w-5 h-5 mr-3 text-gray-400 mt-0.5" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                            </path>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                        </svg>
+                                        <span>Hội trường 10F - Trường Đại học Tôn Đức Thắng</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Logo and Copyright -->
+                <div class="space-y-4">
+                    <div class="w-8 h-8 bg-teal-500 rounded flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">H</span>
+                    </div>
+                    <p class="text-gray-400">© 2025</p>
+                </div>
+
+                <!-- Key Projects -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Key projects</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Hub Challenge</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Academy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Accelerator</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Launchpad</a></li>
+                    </ul>
+                </div>
+
+                <!-- Hub Ecosystem -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Hub Ecosystem</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">About Hub</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Community</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">For Investors</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-gray-400 mt-0.5" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span class="text-gray-400">Tầng 3, Showtime D12 Giảng Võ, Quận Ba Đình, Vietnam.</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-3 text-gray-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            <span class="text-gray-400">0902053898</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-3 text-gray-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <span class="text-gray-400">global@1hub.network</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">Reflect App, LLC. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <span class="text-gray-600">-</span>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Terms of Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const eventDate = new Date('2024-04-13T13:00:00').getTime();
+            const now = new Date().getTime();
+            const distance = eventDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+
+            document.querySelectorAll('.countdown-days').forEach(el => el.textContent = days.toString().padStart(2, '0'));
+            document.querySelectorAll('.countdown-hours').forEach(el => el.textContent = hours.toString().padStart(2, '0'));
+            document.querySelectorAll('.countdown-minutes').forEach(el => el.textContent = minutes.toString().padStart(2, '0'));
+        }
+
+        // Update countdown every minute
+        setInterval(updateCountdown, 60000);
+        updateCountdown();
+    </script>
+</body>
+
+</html>

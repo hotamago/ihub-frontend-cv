@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - HUB</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'hub-blue': '#3B82F6',
+                        'hub-light-blue': '#60A5FA',
+                        'hub-gray': '#6B7280',
+                        'hub-light-gray': '#F3F4F6'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .article-card {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .article-card:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-900">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-hub-light-blue rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">H</span>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-hub-blue px-3 py-2 text-sm font-medium">About HUB</a>
+                    <a href="#" class="text-gray-700 hover:text-hub-blue px-3 py-2 text-sm font-medium">HUB
+                        Challenge</a>
+                    <div class="relative group">
+                        <a href="#"
+                            class="text-gray-700 hover:text-hub-blue px-3 py-2 text-sm font-medium flex items-center">
+                            For Startups
+                            <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="relative group">
+                        <a href="#"
+                            class="text-gray-700 hover:text-hub-blue px-3 py-2 text-sm font-medium flex items-center">
+                            Community
+                            <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <a href="#" class="text-gray-700 hover:text-hub-blue px-3 py-2 text-sm font-medium">For
+                        Investors</a>
+                </nav>
+
+                <!-- Login Button -->
+                <div>
+                    <button
+                        class="bg-hub-light-blue text-white px-6 py-2 rounded-lg hover:bg-hub-blue transition-colors">
+                        Log In
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main News Section -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Page Title -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-900 mb-4">News</h1>
+            <div class="flex justify-center space-x-4 text-sm text-hub-gray">
+                <a href="#" class="hover:text-hub-blue">Entrepreneur</a>
+                <span>/</span>
+                <a href="#" class="hover:text-hub-blue">News</a>
+            </div>
+        </div>
+
+        <!-- Featured Article and Sidebar -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+            <!-- Featured Article -->
+            <div class="lg:col-span-2">
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room with people" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h2 class="text-xl font-bold text-gray-900 mb-3">
+                            Sự lội ngược dòng của của các Công ty khởi nghiệp Đông Nam Á trong các năm vừa qua
+                        </h2>
+                        <p class="text-gray-600 mb-4">
+                            Năm vừa rồi ghi nhận không chỉ một, mà rất nhiều sự kiện làm thiệt hại đến nền kinh tế thị
+                            trường, ất...
+                        </p>
+                        <div class="flex justify-between items-center text-sm text-hub-gray">
+                            <span>05/30/2024</span>
+                            <div class="flex space-x-4">
+                                <div class="flex items-center space-x-1">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                            clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span>4</span>
+                                </div>
+                                <div class="flex items-center space-x-1">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                        <path fill-rule="evenodd"
+                                            d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span>123</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Sidebar Articles -->
+            <div class="space-y-4">
+                <!-- Sidebar Article 1 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Công nghệ</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded">Tin tức</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sidebar Article 2 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Công nghệ</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded">Tin tức</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sidebar Article 3 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Công nghệ</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded">Tin tức</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sidebar Article 4 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Công nghệ</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded">Tin tức</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Startup Updates Section -->
+        <section class="mb-12">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4 sm:mb-0">Startup updates</h2>
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 text-hub-gray hover:text-hub-blue">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="relative">
+                        <input type="text" placeholder="Search..."
+                            class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-hub-blue focus:border-transparent">
+                        <svg class="absolute left-3 top-2.5 w-4 h-4 text-hub-gray" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Article Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+                <!-- Article 1 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 7 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 8 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 9 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center space-x-2">
+                <button class="w-3 h-3 bg-hub-light-blue rounded-full"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+            </div>
+        </section>
+
+        <!-- HUB Updates Section -->
+        <section class="mb-12">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4 sm:mb-0">HUB updates</h2>
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 text-hub-gray hover:text-hub-blue">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="relative">
+                        <input type="text" placeholder="Search..."
+                            class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-hub-blue focus:border-transparent">
+                        <svg class="absolute left-3 top-2.5 w-4 h-4 text-hub-gray" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Article Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+                <!-- Repeat the same 9 articles as in Startup Updates -->
+                <!-- Article 1 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 7 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 8 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 9 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex items-center space-x-2 text-xs text-hub-gray mb-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Khởi nghiệp</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center space-x-2">
+                <button class="w-3 h-3 bg-hub-light-blue rounded-full"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+            </div>
+        </section>
+
+        <!-- Expert Sharing Section -->
+        <section class="mb-12">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4 sm:mb-0">Expert sharing</h2>
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 text-hub-gray hover:text-hub-blue">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="relative">
+                        <input type="text" placeholder="Search..."
+                            class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-hub-blue focus:border-transparent">
+                        <svg class="absolute left-3 top-2.5 w-4 h-4 text-hub-gray" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Article Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                <!-- Expert Article 1 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="text-xs text-hub-gray mb-2">
+                            <span class="font-semibold">Shark Bình</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Expert Article 2 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="text-xs text-hub-gray mb-2">
+                            <span class="font-semibold">Shark Bình</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Expert Article 3 -->
+                <article class="article-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Meeting room" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="text-xs text-hub-gray mb-2">
+                            <span class="font-semibold">Shark Bình</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-2">
+                            Trí Tuệ Nhân Tạo: Cuộc Cách Mạng Công Nghệ và Những Thách Thức Phía Trước
+                        </h3>
+                        <div class="flex justify-between items-center text-xs text-hub-gray">
+                            <span>04/12/2024</span>
+                            <span>4 phút đọc</span>
+                        </div>
+                        <div class="flex justify-end space-x-2 mt-2">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>4</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                    <path fill-rule="evenodd"
+                                        d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <span>123</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center space-x-2">
+                <button class="w-3 h-3 bg-hub-light-blue rounded-full"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+                <button class="w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"></button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Logo and Copyright -->
+                <div class="md:col-span-1">
+                    <div class="w-16 h-16 bg-hub-light-blue rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-white font-bold text-2xl">H</span>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-2">© 2025</p>
+                    <div class="space-y-1">
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Privacy Policy</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Terms of Conditions</a>
+                    </div>
+                </div>
+
+                <!-- Key Projects -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Key projects</h3>
+                    <div class="space-y-2">
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Hub Challenge</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Academy</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Accelerator</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Launchpad</a>
+                    </div>
+                </div>
+
+                <!-- Hub Ecosystem -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Hub Ecosystem</h3>
+                    <div class="space-y-2">
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">About Hub</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Community</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">For Investors</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">Careers</a>
+                        <a href="#" class="text-sm text-gray-600 hover:text-hub-blue block">FAQs</a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Contact</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-hub-gray mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span class="text-sm text-gray-600">Tầng 8, Showtime 199 Giảng Võ, Quận Ba Đình,
+                                Vietnam</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-hub-gray flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            <span class="text-sm text-gray-600">0902063808</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-hub-gray flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <span class="text-sm text-gray-600">global@fhub.network</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="border-t border-gray-200 mt-8 pt-8 text-center">
+                <p class="text-sm text-gray-600">Reflect App, LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

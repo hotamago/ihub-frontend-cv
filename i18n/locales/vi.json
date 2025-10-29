@@ -1,0 +1,1955 @@
+{
+  "navigation": {
+    "home": "Trang chủ",
+    "practiceSpeaking": "Luyện nói",
+    "progress": "Tiến độ học tập",
+    "aboutHub": "Về HUB",
+    "hubChallenge": "HUB Challenge",
+    "forStartups": "Cho Startups",
+    "community": "Cộng đồng",
+    "forInvestors": "Cho Nhà đầu tư",
+    "mobile": {
+      "toggleMenu": "Mở/đóng menu điều hướng",
+      "closeMenu": "Đóng menu điều hướng"
+    },
+    "communityDropdown": {
+      "hubAcademy": "HUB Academy",
+      "hubAcademyDescription": "Kiến thức và kỹ năng khởi nghiệp",
+      "hubAccelerator": "HUB Accelerator",
+      "hubAcceleratorDescription": "Hỗ trợ startup giai đoạn phát triển",
+      "launchHub": "LaunchHUB",
+      "launchHubDescription": "Cổng vào toàn cầu cho khởi nghiệp",
+      "cofounderMatching": "Kết nối đồng sáng lập",
+      "cofounderMatchingDescription": "Tìm đồng sáng lập hoàn hảo"
+    },
+    "investorsDropdown": {
+      "eventsCompetition": "Sự kiện & Cuộc thi",
+      "eventsCompetitionDescription": "Kết nối mạng lưới & cuộc thi startup",
+      "networkShowcase": "Giới thiệu mạng lưới",
+      "networkShowcaseDescription": "Khám phá startup đã xác thực",
+      "news": "Tin tức",
+      "newsDescription": "Cập nhật và thông tin mới nhất"
+    },
+    "brand": {
+      "name": "1HUB"
+    }
+  },
+  "auth": {
+    "login": {
+      "welcomeTitle": "Chào mừng bạn đến với GeCoAI!",
+      "emailLabel": "Email",
+      "passwordLabel": "Mật khẩu",
+      "forgotPassword": "Quên mật khẩu?",
+      "loginButton": "Đăng nhập",
+      "noAccountPrompt": "Chưa có tài khoản?",
+      "registerNow": "Đăng ký ngay",
+      "validation": {
+        "emailRequired": "Email là bắt buộc.",
+        "emailValid": "Vui lòng nhập địa chỉ email hợp lệ.",
+        "passwordRequired": "Mật khẩu là bắt buộc.",
+        "passwordMinLength": "Mật khẩu phải có ít nhất 6 ký tự."
+      },
+      "successTitle": "Đăng nhập thành công",
+      "successMessage": "Bạn đã đăng nhập thành công!",
+      "errorTitle": "Lỗi đăng nhập",
+      "errorMessage": "Đã xảy ra lỗi khi đăng nhập. Vui lòng thử lại.",
+      "failedMessage": "Đăng nhập thất bại"
+    },
+    "register": {
+      "welcomeTitle": "Chào mừng đến với GeCoAI",
+      "fullNameLabel": "Họ và tên",
+      "emailLabel": "Địa chỉ Email",
+      "phoneNumberLabel": "Số điện thoại",
+      "passwordLabel": "Mật khẩu",
+      "rePasswordLabel": "Nhập lại mật khẩu",
+      "registerButton": "Đăng ký",
+      "hasAccountPrompt": "Đã có tài khoản?",
+      "loginNow": "Đăng nhập ngay",
+      "validation": {
+        "fullNameRequired": "Họ và tên là bắt buộc.",
+        "nameRequired": "Tên là bắt buộc.",
+        "emailRequired": "Email là bắt buộc.",
+        "emailValid": "Email phải hợp lệ.",
+        "phoneRequired": "Số điện thoại là bắt buộc.",
+        "phoneValid": "Số điện thoại phải có 10 hoặc 11 chữ số.",
+        "genderRequired": "Giới tính là bắt buộc.",
+        "dateOfBirthRequired": "Ngày sinh là bắt buộc.",
+        "locationRequired": "Địa điểm/Khu vực là bắt buộc.",
+        "currentlyAtUniversityRequired": "Vui lòng xác định bạn có đang học đại học không.",
+        "universityRequired": "Trường đại học là bắt buộc.",
+        "majorRequired": "Chuyên ngành là bắt buộc.",
+        "isHubMemberRequired": "Vui lòng xác định bạn có phải thành viên HUB không.",
+        "fieldRequired": "Trường này là bắt buộc.",
+        "passwordRequired": "Mật khẩu là bắt buộc.",
+        "passwordMinLength": "Mật khẩu phải có ít nhất 6 ký tự.",
+        "rePasswordRequired": "Nhập lại mật khẩu là bắt buộc.",
+        "passwordsDoNotMatch": "Mật khẩu không khớp.",
+        "formInvalid": "Biểu mẫu không hợp lệ. Vui lòng kiểm tra các trường.",
+        "confirmPasswordRequired": "Xác nhận mật khẩu là bắt buộc.",
+        "passwordMismatch": "Mật khẩu không khớp."
+      },
+      "successTitle": "Đăng ký thành công",
+      "successMessage": "Đăng ký thành công!",
+      "errorTitle": "Lỗi đăng ký",
+      "errorMessage": "Đăng ký thất bại. Vui lòng thử lại.",
+      "title": "Đăng ký",
+      "sections": {
+        "personalInfo": {
+          "title": "1. Thông tin cá nhân",
+          "subtitle": "Thông tin cơ bản về bản thân bạn"
+        },
+        "background": {
+          "title": "2. Lý lịch",
+          "subtitle": "Lý lịch giáo dục và nghề nghiệp của bạn"
+        },
+        "accountInfo": {
+          "title": "3. Thông tin tài khoản",
+          "subtitle": "Chi tiết tài khoản của bạn"
+        }
+      },
+      "fields": {
+        "name": "Tên",
+        "email": "Email",
+        "phone": "Số điện thoại",
+        "gender": "Giới tính",
+        "chooseOption": "Chọn tùy chọn",
+        "genderOptions": {
+          "male": "Nam",
+          "female": "Nữ",
+          "other": "Khác"
+        },
+        "dob": "Ngày sinh",
+        "location": "Địa điểm/Khu vực",
+        "website": "Website",
+        "websitePlaceholder": "Link website",
+        "facebook": "Facebook",
+        "facebookPlaceholder": "Link Facebook",
+        "linkedin": "LinkedIn",
+        "linkedinPlaceholder": "Link LinkedIn",
+        "uploadCv": "Tải lên CV",
+        "uploadCvText": "Tải lên CV tại đây",
+        "uploadCvDescription": "Các trường hồ sơ chính sẽ được điền tự động để tiết kiệm thời gian và đảm bảo độ chính xác của dữ liệu.",
+        "fileSelected": "Đã chọn tệp",
+        "currentlyAtUni": "Bạn có đang học đại học không?",
+        "yes": "Có",
+        "no": "Không",
+        "university": "Trường đại học",
+        "majoring": "Chuyên ngành",
+        "hubMember": "Bạn có phải thành viên của HUB Networks hoặc Clubs không",
+        "club": "Câu lạc bộ",
+        "role": "Vai trò",
+        "workExperience": "Kinh nghiệm làm việc",
+        "company": "Công ty",
+        "jobRole": "Vai trò",
+        "honorReward": "Danh hiệu/Giải thưởng",
+        "honorTitle": "Tiêu đề",
+        "issuer": "Đơn vị cấp",
+        "password": "Mật khẩu",
+        "confirmPassword": "Xác nhận mật khẩu"
+      },
+      "buttons": {
+        "saveAsDraft": "Lưu nháp",
+        "submit": "Gửi"
+      },
+      "errors": {
+        "cvUploadFailed": "Tải lên CV thất bại",
+        "registrationFailed": "Đăng ký thất bại",
+        "unexpected": "Đã xảy ra lỗi không mong muốn"
+      },
+      "messages": {
+        "success": "Đăng ký thành công",
+        "draftSaved": "Đã lưu nháp thành công"
+      }
+    },
+    "socialLogin": {
+      "orSignInWith": "Hoặc đăng nhập với",
+      "orSignUpWith": "Hoặc đăng ký với",
+      "signIn": "Đăng nhập với",
+      "signUp": "Đăng ký với",
+      "signInWith": "Đăng nhập với"
+    }
+  },
+  "buttons": {
+    "learnMore": "Tìm hiểu thêm",
+    "getStarted": "Bắt đầu",
+    "contact": "Liên hệ chúng tôi",
+    "submit": "Gửi",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "previous": "Trước",
+    "close": "Đóng",
+    "viewAll": "Xem tất cả",
+    "download": "Tải xuống"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "success": "Thành công!",
+    "warning": "Cảnh báo",
+    "info": "Thông tin",
+    "confirm": "Xác nhận",
+    "noData": "Không có dữ liệu",
+    "search": "Tìm kiếm",
+    "filter": "Lọc",
+    "sort": "Sắp xếp",
+    "language": "Ngôn ngữ",
+    "theme": {
+      "label": "Giao diện",
+      "toggle": "Chuyển đổi giao diện",
+      "light": "Sáng",
+      "dark": "Tối",
+      "green-hacker": "Hacker Xanh"
+    },
+    "settings": "Cài đặt",
+    "cancel": "Hủy",
+    "create": "Tạo",
+    "update": "Cập nhật",
+    "edit": "Chỉnh sửa",
+    "save": "Lưu",
+    "saving": "Đang lưu...",
+    "updating": "Đang cập nhật...",
+    "upload": "Tải lên",
+    "uploading": "Đang tải lên...",
+    "addMore": "Thêm",
+    "showMore": "Xem thêm",
+    "present": "Hiện tại",
+    "profileUpdated": "Cập nhật hồ sơ thành công",
+    "passwordUpdated": "Cập nhật mật khẩu thành công",
+    "avatarUpdated": "Cập nhật ảnh đại diện thành công",
+    "coverPhotoUpdated": "Cập nhật ảnh bìa thành công",
+    "experienceSaved": "Lưu kinh nghiệm thành công",
+    "educationSaved": "Lưu học vấn thành công",
+    "certificationSaved": "Lưu chứng chỉ thành công",
+    "errorLoadingProfile": "Lỗi tải hồ sơ",
+    "errorUpdatingProfile": "Lỗi cập nhật hồ sơ",
+    "errorUpdatingPassword": "Lỗi cập nhật mật khẩu",
+    "errorUpdatingAvatar": "Lỗi cập nhật ảnh đại diện",
+    "errorUpdatingCoverPhoto": "Lỗi cập nhật ảnh bìa",
+    "errorSavingExperience": "Lỗi lưu kinh nghiệm",
+    "errorSavingEducation": "Lỗi lưu học vấn",
+    "errorSavingCertification": "Lỗi lưu chứng chỉ",
+    "updatingProfile": "Đang cập nhật hồ sơ...",
+    "updatingPassword": "Đang cập nhật mật khẩu...",
+    "uploadingAvatar": "Đang tải lên ảnh đại diện...",
+    "uploadingCoverPhoto": "Đang tải lên ảnh bìa...",
+    "savingExperience": "Đang lưu kinh nghiệm...",
+    "savingEducation": "Đang lưu học vấn...",
+    "savingCertification": "Đang lưu chứng chỉ...",
+    "savingHonorReward": "Đang lưu danh hiệu & giải thưởng...",
+    "honorRewardSaved": "Lưu danh hiệu & giải thưởng thành công",
+    "errorSavingHonorReward": "Lỗi lưu danh hiệu & giải thưởng",
+    "removingHonorReward": "Đang xóa danh hiệu & giải thưởng...",
+    "honorRewardRemoved": "Xóa danh hiệu & giải thưởng thành công",
+    "errorRemovingHonorReward": "Lỗi xóa danh hiệu & giải thưởng",
+    "removingCertification": "Đang xóa chứng chỉ...",
+    "certificationRemoved": "Xóa chứng chỉ thành công",
+    "errorRemovingCertification": "Lỗi xóa chứng chỉ",
+    "removingExperience": "Đang xóa kinh nghiệm...",
+    "experienceRemoved": "Xóa kinh nghiệm thành công",
+    "errorRemovingExperience": "Lỗi xóa kinh nghiệm",
+    "removingEducation": "Đang xóa học vấn...",
+    "educationRemoved": "Xóa học vấn thành công",
+    "errorRemovingEducation": "Lỗi xóa học vấn",
+    "retry": "Thử lại",
+    "close": "Đóng",
+    "yes": "Có",
+    "no": "Không",
+    "delete": "Xóa",
+    "deleteUser": "Xóa người dùng",
+    "deleteUserWarning": "Bạn có chắc chắn muốn xóa người dùng này? Hành động này không thể hoàn tác.",
+    "deletingUser": "Đang xóa người dùng...",
+    "userDeleted": "Người dùng đã được xóa thành công",
+    "errorDeletingUser": "Lỗi xóa người dùng",
+    "remove": "Xóa"
+  },
+  "dashboard": {
+    "competitionManagement": {
+      "recentCompetitions": "Cuộc thi gần đây",
+      "participants": "Người tham gia",
+      "actions": {
+        "edit": "Chỉnh sửa",
+        "view": "Xem",
+        "addCompetition": "Thêm cuộc thi",
+        "viewAll": "Xem tất cả",
+        "manageCategories": "Quản lý danh mục"
+      },
+      "quickActions": "Hành động nhanh",
+      "title": "Quản lý cuộc thi",
+      "viewAll": "Xem tất cả",
+      "noCompetitions": "Không tìm thấy cuộc thi",
+      "status": {
+        "upcoming": "Sắp diễn ra",
+        "active": "Đang diễn ra",
+        "completed": "Đã hoàn thành",
+        "draft": "Bản nháp"
+      }
+    },
+    "newsManagement": {
+      "recentNews": "Tin tức gần đây",
+      "actions": {
+        "edit": "Chỉnh sửa",
+        "view": "Xem",
+        "addArticle": "Thêm bài viết",
+        "viewAll": "Xem tất cả",
+        "manageCategories": "Quản lý danh mục"
+      },
+      "quickActions": "Hành động nhanh",
+      "title": "Quản lý tin tức",
+      "viewAll": "Xem tất cả",
+      "noNews": "Không tìm thấy tin tức",
+      "status": {
+        "published": "Đã xuất bản",
+        "draft": "Bản nháp",
+        "archived": "Đã lưu trữ"
+      }
+    },
+    "eventManagement": {
+      "recentEvents": "Sự kiện gần đây",
+      "participants": "Người tham gia",
+      "actions": {
+        "edit": "Chỉnh sửa",
+        "view": "Xem",
+        "addEvent": "Thêm sự kiện",
+        "viewAll": "Xem tất cả",
+        "manageCategories": "Quản lý danh mục"
+      },
+      "quickActions": "Hành động nhanh",
+      "title": "Quản lý sự kiện",
+      "viewAll": "Xem tất cả",
+      "noEvents": "Không tìm thấy sự kiện",
+      "status": {
+        "upcoming": "Sắp diễn ra",
+        "active": "Đang diễn ra",
+        "completed": "Đã hoàn thành",
+        "draft": "Bản nháp"
+      }
+    },
+    "pageContextManagement": {
+      "recentPages": "Trang gần đây",
+      "lastModified": "Chỉnh sửa lần cuối",
+      "actions": {
+        "edit": "Chỉnh sửa",
+        "preview": "Xem trước",
+        "addPage": "Thêm trang",
+        "viewAll": "Xem tất cả",
+        "manageTemplates": "Quản lý mẫu"
+      },
+      "quickActions": "Hành động nhanh",
+      "title": "Quản lý trang",
+      "viewAll": "Xem tất cả"
+    },
+    "userManagement": {
+      "recentUsers": "Người dùng gần đây",
+      "quickActions": "Hành động nhanh",
+      "actions": {
+        "addUser": "Thêm người dùng",
+        "viewAll": "Xem tất cả",
+        "export": "Xuất dữ liệu"
+      },
+      "title": "Quản lý người dùng",
+      "viewAll": "Xem tất cả",
+      "noUsers": "Không tìm thấy người dùng",
+      "status": {
+        "active": "Hoạt động",
+        "inactive": "Không hoạt động",
+        "pending": "Đang chờ"
+      }
+    },
+    "title": "Bảng điều khiển",
+    "subtitle": "Chào mừng bạn đến với bảng điều khiển!",
+    "actions": {
+      "refresh": "Làm mới"
+    },
+    "stats": {
+      "users": {
+        "title": "Người dùng"
+      },
+      "news": {
+        "title": "Tin tức"
+      },
+      "competitions": {
+        "title": "Cuộc thi"
+      },
+      "pages": {
+        "title": "Trang"
+      }
+    },
+    "quickActions": {
+      "title": "Hành động nhanh",
+      "addUser": {
+        "title": "Thêm người dùng",
+        "description": "Tạo tài khoản người dùng mới."
+      },
+      "addNews": {
+        "title": "Thêm tin tức",
+        "description": "Đăng bài viết tin tức mới."
+      },
+      "addCompetition": {
+        "title": "Thêm cuộc thi",
+        "description": "Tạo cuộc thi mới."
+      },
+      "managePages": {
+        "title": "Quản lý trang",
+        "description": "Chỉnh sửa và tổ chức các trang."
+      },
+      "addEvent": {
+        "title": "Thêm sự kiện",
+        "description": "Tạo sự kiện mới."
+      },
+      "addStartup": {
+        "title": "Thêm startup",
+        "description": "Thêm hồ sơ startup."
+      },
+      "addAcademy": {
+        "title": "Thêm academy",
+        "description": "Tạo nội dung academy."
+      },
+      "addWebsite": {
+        "title": "Thêm website",
+        "description": "Quản lý nội dung website."
+      }
+    },
+    "competitions": {
+      "title": "Quản lý cuộc thi",
+      "subtitle": "Quản lý và theo dõi tất cả cuộc thi",
+      "actions": {
+        "addCompetition": "Thêm cuộc thi",
+        "view": "Xem",
+        "edit": "Sửa",
+        "delete": "Xóa"
+      },
+      "filters": {
+        "searchPlaceholder": "Tìm kiếm cuộc thi...",
+        "categoryPlaceholder": "Tất cả danh mục",
+        "statusPlaceholder": "Tất cả trạng thái",
+        "phasePlaceholder": "Tất cả giai đoạn",
+        "difficultyPlaceholder": "Tất cả độ khó"
+      },
+      "table": {
+        "id": "ID",
+        "title": "Tiêu đề",
+        "startDate": "Ngày bắt đầu",
+        "endDate": "Ngày kết thúc",
+        "status": "Trạng thái",
+        "participants": "Người tham gia",
+        "phase": "Giai đoạn",
+        "actions": "Hành động",
+        "published": "Đã xuất bản",
+        "type": "Loại"
+      },
+      "status": {
+        "published": "Đã xuất bản",
+        "draft": "Bản nháp",
+        "upcoming": "Sắp diễn ra",
+        "registration": "Đăng ký",
+        "active": "Đang diễn ra",
+        "judging": "Đánh giá",
+        "completed": "Hoàn thành",
+        "cancelled": "Đã hủy"
+      },
+      "dialog": {
+        "createTitle": "Tạo cuộc thi mới",
+        "editTitle": "Sửa cuộc thi",
+        "viewTitle": "Chi tiết cuộc thi"
+      },
+      "form": {
+        "title": "Tiêu đề",
+        "titlePlaceholder": "Nhập tiêu đề cuộc thi",
+        "category": "Danh mục",
+        "categoryPlaceholder": "Chọn danh mục",
+        "thumbnail": "Hình thu nhỏ",
+        "chooseThumbnail": "Chọn hình thu nhỏ",
+        "thumbnailHelp": "Tải lên hình ảnh thu nhỏ (JPG, PNG, tối đa 2MB)",
+        "startDate": "Ngày bắt đầu",
+        "startDatePlaceholder": "Chọn ngày bắt đầu",
+        "endDate": "Ngày kết thúc",
+        "endDatePlaceholder": "Chọn ngày kết thúc",
+        "phase": "Giai đoạn",
+        "phasePlaceholder": "Chọn giai đoạn",
+        "description": "Mô tả",
+        "descriptionPlaceholder": "Nhập mô tả cuộc thi",
+        "tags": "Thẻ",
+        "tagsPlaceholder": "Nhập thẻ phân cách bằng dấu phẩy",
+        "tagsHelp": "Thêm thẻ liên quan để giúp người dùng tìm thấy cuộc thi này",
+        "publish": "Xuất bản",
+        "basicInfo": "Thông tin cơ bản",
+        "subtitle": "Tiêu đề phụ",
+        "subtitlePlaceholder": "Nhập tiêu đề phụ",
+        "shortDescription": "Mô tả ngắn",
+        "shortDescriptionPlaceholder": "Nhập mô tả ngắn",
+        "media": "Phương tiện",
+        "heroImage": "Hình ảnh chính",
+        "chooseHeroImage": "Chọn hình ảnh chính",
+        "heroImageHelp": "Tải lên hình ảnh chính (JPG, PNG, tối đa 5MB)",
+        "competitionDetails": "Chi tiết cuộc thi",
+        "difficulty": "Độ khó",
+        "difficultyPlaceholder": "Chọn mức độ khó",
+        "status": "Trạng thái",
+        "statusPlaceholder": "Chọn trạng thái",
+        "isOnline": "Trực tuyến",
+        "isOnlineLabel": "Đây là cuộc thi trực tuyến",
+        "dates": "Ngày quan trọng",
+        "registrationStartDate": "Ngày bắt đầu đăng ký",
+        "registrationStartDatePlaceholder": "Chọn ngày bắt đầu đăng ký",
+        "registrationEndDate": "Ngày kết thúc đăng ký",
+        "registrationEndDatePlaceholder": "Chọn ngày kết thúc đăng ký",
+        "submissionDeadline": "Hạn nộp bài",
+        "submissionDeadlinePlaceholder": "Chọn hạn nộp bài",
+        "settings": "Cài đặt",
+        "featured": "Nổi bật",
+        "mediaContent": "Nội dung phương tiện",
+        "video": "Video",
+        "videoPlaceholder": "Nhập URL video",
+        "gallery": "Thư viện",
+        "chooseImages": "Chọn hình ảnh",
+        "galleryHelp": "Tải lên hình ảnh thư viện (JPG, PNG, tối đa 5MB mỗi ảnh)",
+        "prizes": "Giải thưởng",
+        "prize": "Giải thưởng",
+        "prizeTitle": "Tên giải thưởng",
+        "prizeTitlePlaceholder": "Nhập tên giải thưởng",
+        "prizeAmount": "Số tiền giải thưởng",
+        "prizeAmountPlaceholder": "Nhập số tiền giải thưởng",
+        "prizeType": "Loại giải thưởng",
+        "prizeTypePlaceholder": "Chọn loại giải thưởng",
+        "prizeOrder": "Thứ tự giải thưởng",
+        "prizeDescription": "Mô tả giải thưởng",
+        "prizeDescriptionPlaceholder": "Nhập mô tả giải thưởng",
+        "addPrize": "Thêm giải thưởng",
+        "timeline": "Lịch trình",
+        "timelineItem": "Mục lịch trình",
+        "timelineDate": "Ngày",
+        "timelineDatePlaceholder": "Chọn ngày",
+        "timelineTime": "Thời gian",
+        "timelineTimePlaceholder": "Chọn thời gian",
+        "timelineTitle": "Tiêu đề",
+        "timelineTitlePlaceholder": "Nhập tiêu đề lịch trình",
+        "timelineVariant": "Biến thể",
+        "timelineVariantPlaceholder": "Chọn biến thể",
+        "timelineDescription": "Mô tả",
+        "timelineDescriptionPlaceholder": "Nhập mô tả lịch trình",
+        "addTimelineItem": "Thêm mục lịch trình",
+        "additionalInfo": "Thông tin bổ sung",
+        "requirements": "Yêu cầu",
+        "requirementsPlaceholder": "Nhập yêu cầu cuộc thi",
+        "rules": "Quy tắc",
+        "rulesPlaceholder": "Nhập quy tắc cuộc thi",
+        "judging": "Tiêu chí đánh giá",
+        "judgingPlaceholder": "Nhập tiêu chí đánh giá",
+        "eligibility": "Điều kiện tham gia",
+        "eligibilityPlaceholder": "Nhập điều kiện tham gia",
+        "locationContact": "Địa điểm & Liên hệ",
+        "location": "Địa điểm",
+        "locationPlaceholder": "Nhập địa điểm",
+        "venue": "Địa điểm tổ chức",
+        "venuePlaceholder": "Nhập chi tiết địa điểm",
+        "contactEmail": "Email liên hệ",
+        "contactEmailPlaceholder": "Nhập email liên hệ",
+        "contactPhone": "Số điện thoại liên hệ",
+        "contactPhonePlaceholder": "Nhập số điện thoại liên hệ",
+        "contactWebsite": "Website liên hệ",
+        "contactWebsitePlaceholder": "Nhập website liên hệ",
+        "teamOrganizer": "Nhóm & Ban tổ chức",
+        "teamSizeMin": "Kích thước nhóm tối thiểu",
+        "teamSizeMax": "Kích thước nhóm tối đa",
+        "organizerName": "Tên ban tổ chức",
+        "organizerNamePlaceholder": "Nhập tên ban tổ chức",
+        "organizerLogo": "Logo ban tổ chức",
+        "chooseOrganizerLogo": "Chọn logo ban tổ chức",
+        "organizerLogoHelp": "Tải lên logo ban tổ chức (JPG, PNG, tối đa 2MB)",
+        "organizerDescription": "Mô tả ban tổ chức",
+        "organizerDescriptionPlaceholder": "Nhập mô tả ban tổ chức",
+        "organizerWebsite": "Website ban tổ chức",
+        "organizerWebsitePlaceholder": "Nhập website ban tổ chức",
+        "sponsors": "Nhà tài trợ",
+        "sponsor": "Nhà tài trợ",
+        "sponsorName": "Tên nhà tài trợ",
+        "sponsorNamePlaceholder": "Nhập tên nhà tài trợ",
+        "sponsorTier": "Cấp độ nhà tài trợ",
+        "sponsorTierPlaceholder": "Chọn cấp độ nhà tài trợ",
+        "sponsorLogo": "Logo nhà tài trợ",
+        "chooseSponsorLogo": "Chọn logo nhà tài trợ",
+        "sponsorUrl": "URL nhà tài trợ",
+        "sponsorUrlPlaceholder": "Nhập URL nhà tài trợ",
+        "addSponsor": "Thêm nhà tài trợ",
+        "partners": "Đối tác",
+        "partner": "Đối tác",
+        "partnerName": "Tên đối tác",
+        "partnerNamePlaceholder": "Nhập tên đối tác",
+        "partnerLogo": "Logo đối tác",
+        "choosePartnerLogo": "Chọn logo đối tác",
+        "partnerUrl": "URL đối tác",
+        "partnerUrlPlaceholder": "Nhập URL đối tác",
+        "partnerDescription": "Mô tả đối tác",
+        "partnerDescriptionPlaceholder": "Nhập mô tả đối tác",
+        "addPartner": "Thêm đối tác",
+        "seoMeta": "SEO Meta",
+        "metaTitle": "Tiêu đề Meta",
+        "metaTitlePlaceholder": "Nhập tiêu đề meta",
+        "metaDescription": "Mô tả Meta",
+        "metaDescriptionPlaceholder": "Nhập mô tả meta",
+        "metaKeywords": "Từ khóa Meta",
+        "metaKeywordsPlaceholder": "Nhập từ khóa meta"
+      },
+      "details": {
+        "startDate": "Ngày bắt đầu",
+        "endDate": "Ngày kết thúc",
+        "description": "Mô tả",
+        "tags": "Thẻ",
+        "createdAt": "Ngày tạo",
+        "updatedAt": "Ngày cập nhật",
+        "basicInfo": "Thông tin cơ bản",
+        "shortDescription": "Mô tả ngắn",
+        "dates": "Ngày quan trọng",
+        "registrationStartDate": "Ngày bắt đầu đăng ký",
+        "registrationEndDate": "Ngày kết thúc đăng ký",
+        "submissionDeadline": "Hạn nộp bài",
+        "additionalInfo": "Thông tin bổ sung",
+        "location": "Địa điểm",
+        "venue": "Địa điểm tổ chức",
+        "teamSize": "Kích thước nhóm",
+        "participants": "Người tham gia",
+        "requirements": "Yêu cầu",
+        "rules": "Quy tắc",
+        "judging": "Tiêu chí đánh giá",
+        "eligibility": "Điều kiện tham gia",
+        "timestamps": "Thời gian"
+      },
+      "phases": {
+        "registration": "Đăng ký",
+        "submission": "Nộp bài",
+        "judging": "Đánh giá",
+        "finished": "Hoàn thành",
+        "unknown": "Không xác định"
+      },
+      "categories": {
+        "hackathon": "Hackathon",
+        "coding": "Lập trình",
+        "innovation": "Đổi mới",
+        "business": "Kinh doanh",
+        "design": "Thiết kế",
+        "ai": "AI/ML",
+        "mobile": "Di động",
+        "web": "Phát triển Web"
+      },
+      "errors": {
+        "loadFailed": "Không thể tải danh sách cuộc thi",
+        "deleteFailed": "Không thể xóa cuộc thi",
+        "saveFailed": "Không thể lưu cuộc thi"
+      },
+      "confirm": {
+        "deleteMessage": "Bạn có chắc chắn muốn xóa cuộc thi này?",
+        "deleteTitle": "Xóa cuộc thi"
+      },
+      "messages": {
+        "deleted": "Cuộc thi đã được xóa thành công",
+        "created": "Cuộc thi đã được tạo thành công",
+        "updated": "Cuộc thi đã được cập nhật thành công"
+      },
+      "validation": {
+        "titleRequired": "Tiêu đề là bắt buộc",
+        "categoryRequired": "Danh mục là bắt buộc",
+        "startDateRequired": "Ngày bắt đầu là bắt buộc",
+        "endDateRequired": "Ngày kết thúc là bắt buộc",
+        "endDateAfterStart": "Ngày kết thúc phải sau ngày bắt đầu",
+        "phaseRequired": "Giai đoạn là bắt buộc",
+        "descriptionRequired": "Mô tả là bắt buộc",
+        "heroImageRequired": "Hình ảnh chính là bắt buộc",
+        "statusRequired": "Trạng thái là bắt buộc"
+      },
+      "empty": {
+        "title": "Không tìm thấy cuộc thi",
+        "description": "Hiện không có cuộc thi nào để hiển thị."
+      },
+      "difficulty": {
+        "beginner": "Người mới bắt đầu",
+        "intermediate": "Trung cấp",
+        "advanced": "Nâng cao",
+        "expert": "Chuyên gia"
+      },
+      "prizeTypes": {
+        "main": "Giải chính",
+        "special": "Giải đặc biệt",
+        "participation": "Giải tham gia"
+      },
+      "timelineVariants": {
+        "default": "Mặc định",
+        "success": "Thành công",
+        "warning": "Cảnh báo",
+        "error": "Lỗi",
+        "info": "Thông tin"
+      },
+      "sponsorTiers": {
+        "platinum": "Bạch kim",
+        "gold": "Vàng",
+        "silver": "Bạc",
+        "bronze": "Đồng",
+        "partner": "Đối tác"
+      },
+      "online": "Trực tuyến",
+      "offline": "Ngoại tuyến",
+      "featured": "Nổi bật"
+    },
+    "events": {
+      "title": "Quản lý sự kiện",
+      "subtitle": "Quản lý và theo dõi tất cả sự kiện",
+      "actions": {
+        "addEvent": "Thêm sự kiện",
+        "view": "Xem",
+        "edit": "Sửa",
+        "delete": "Xóa"
+      },
+      "filters": {
+        "searchPlaceholder": "Tìm kiếm sự kiện...",
+        "categoryPlaceholder": "Tất cả danh mục",
+        "statusPlaceholder": "Tất cả trạng thái",
+        "typePlaceholder": "Tất cả loại"
+      },
+      "table": {
+        "id": "ID",
+        "title": "Tiêu đề",
+        "startDate": "Ngày bắt đầu",
+        "endDate": "Ngày kết thúc",
+        "status": "Trạng thái",
+        "participants": "Người tham gia",
+        "actions": "Hành động"
+      },
+      "status": {
+        "published": "Đã xuất bản",
+        "draft": "Bản nháp"
+      },
+      "dialog": {
+        "createTitle": "Tạo sự kiện mới",
+        "editTitle": "Sửa sự kiện",
+        "viewTitle": "Chi tiết sự kiện"
+      },
+      "form": {
+        "title": "Tiêu đề",
+        "titlePlaceholder": "Nhập tiêu đề sự kiện",
+        "category": "Danh mục",
+        "categoryPlaceholder": "Chọn danh mục",
+        "thumbnail": "Hình thu nhỏ",
+        "chooseThumbnail": "Chọn hình thu nhỏ",
+        "thumbnailHelp": "Tải lên hình ảnh thu nhỏ (JPG, PNG, tối đa 2MB)",
+        "startDate": "Ngày bắt đầu",
+        "startDatePlaceholder": "Chọn ngày bắt đầu",
+        "endDate": "Ngày kết thúc",
+        "endDatePlaceholder": "Chọn ngày kết thúc",
+        "description": "Mô tả",
+        "descriptionPlaceholder": "Nhập mô tả sự kiện",
+        "tags": "Thẻ",
+        "tagsPlaceholder": "Nhập thẻ phân cách bằng dấu phẩy",
+        "tagsHelp": "Thêm thẻ liên quan để giúp người dùng tìm thấy sự kiện này",
+        "publish": "Xuất bản",
+        "basicInfo": "Thông tin cơ bản",
+        "removeThumbnail": "Xóa hình thu nhỏ",
+        "dateTime": "Ngày giờ",
+        "content": "Nội dung",
+        "descriptionHelp": "Cung cấp mô tả chi tiết về sự kiện",
+        "settings": "Cài đặt",
+        "publishHelp": "Xuất bản sự kiện này để hiển thị cho người dùng"
+      },
+      "details": {
+        "startDate": "Ngày bắt đầu",
+        "endDate": "Ngày kết thúc",
+        "description": "Mô tả",
+        "tags": "Thẻ",
+        "createdAt": "Ngày tạo",
+        "updatedAt": "Ngày cập nhật",
+        "dateTime": "Ngày giờ",
+        "metadata": "Siêu dữ liệu",
+        "createdBy": "Tạo bởi"
+      },
+      "types": {
+        "event": "Sự kiện",
+        "competition": "Cuộc thi",
+        "workshop": "Hội thảo"
+      },
+      "categories": {
+        "technology": "Công nghệ",
+        "business": "Kinh doanh",
+        "startup": "Khởi nghiệp",
+        "innovation": "Đổi mới",
+        "competition": "Cuộc thi"
+      },
+      "errors": {
+        "loadFailed": "Không thể tải danh sách sự kiện",
+        "deleteFailed": "Không thể xóa sự kiện",
+        "saveFailed": "Không thể lưu sự kiện"
+      },
+      "confirm": {
+        "deleteMessage": "Bạn có chắc chắn muốn xóa sự kiện này?",
+        "deleteTitle": "Xóa sự kiện"
+      },
+      "messages": {
+        "deleted": "Sự kiện đã được xóa thành công",
+        "created": "Sự kiện đã được tạo thành công",
+        "updated": "Sự kiện đã được cập nhật thành công"
+      },
+      "validation": {
+        "titleRequired": "Tiêu đề là bắt buộc",
+        "categoryRequired": "Danh mục là bắt buộc",
+        "startDateRequired": "Ngày bắt đầu là bắt buộc",
+        "endDateRequired": "Ngày kết thúc là bắt buộc",
+        "endDateAfterStart": "Ngày kết thúc phải sau ngày bắt đầu",
+        "descriptionRequired": "Mô tả là bắt buộc"
+      },
+      "empty": {
+        "title": "Không tìm thấy sự kiện",
+        "description": "Hiện không có sự kiện nào để hiển thị."
+      }
+    },
+    "news": {
+      "title": "Quản lý tin tức",
+      "subtitle": "Quản lý và xuất bản bài viết tin tức",
+      "actions": {
+        "addNews": "Thêm tin tức",
+        "view": "Xem",
+        "edit": "Sửa",
+        "delete": "Xóa"
+      },
+      "filters": {
+        "searchPlaceholder": "Tìm kiếm tin tức...",
+        "categoryPlaceholder": "Tất cả danh mục",
+        "statusPlaceholder": "Tất cả trạng thái"
+      },
+      "table": {
+        "id": "ID",
+        "title": "Tiêu đề",
+        "status": "Trạng thái",
+        "likes": "Thích",
+        "comments": "Bình luận",
+        "createdAt": "Ngày tạo",
+        "actions": "Hành động"
+      },
+      "status": {
+        "published": "Đã xuất bản",
+        "draft": "Bản nháp"
+      },
+      "dialog": {
+        "createTitle": "Tạo bài viết mới",
+        "editTitle": "Sửa bài viết",
+        "viewTitle": "Chi tiết bài viết"
+      },
+      "form": {
+        "title": "Tiêu đề",
+        "titlePlaceholder": "Nhập tiêu đề bài viết",
+        "category": "Danh mục",
+        "categoryPlaceholder": "Chọn danh mục",
+        "thumbnail": "Hình thu nhỏ",
+        "chooseThumbnail": "Chọn hình thu nhỏ",
+        "thumbnailHelp": "Tải lên hình ảnh thu nhỏ (JPG, PNG, tối đa 2MB)",
+        "content": "Nội dung",
+        "contentPlaceholder": "Nhập nội dung bài viết",
+        "tags": "Thẻ",
+        "tagsPlaceholder": "Nhập thẻ phân cách bằng dấu phẩy",
+        "tagsHelp": "Thêm thẻ liên quan để giúp người dùng tìm thấy bài viết này",
+        "publish": "Xuất bản"
+      },
+      "details": {
+        "content": "Nội dung",
+        "tags": "Thẻ",
+        "createdAt": "Ngày tạo",
+        "updatedAt": "Ngày cập nhật"
+      },
+      "categories": {
+        "technology": "Công nghệ",
+        "business": "Kinh doanh",
+        "startup": "Khởi nghiệp",
+        "innovation": "Đổi mới"
+      },
+      "errors": {
+        "loadFailed": "Không thể tải danh sách tin tức",
+        "deleteFailed": "Không thể xóa bài viết",
+        "saveFailed": "Không thể lưu bài viết"
+      },
+      "confirm": {
+        "deleteMessage": "Bạn có chắc chắn muốn xóa bài viết này?",
+        "deleteTitle": "Xóa bài viết"
+      },
+      "messages": {
+        "deleted": "Bài viết đã được xóa thành công",
+        "created": "Bài viết đã được tạo thành công",
+        "updated": "Bài viết đã được cập nhật thành công"
+      },
+      "validation": {
+        "titleRequired": "Tiêu đề là bắt buộc",
+        "categoryRequired": "Danh mục là bắt buộc",
+        "contentRequired": "Nội dung là bắt buộc"
+      },
+      "empty": {
+        "title": "Không tìm thấy bài viết",
+        "description": "Hiện không có bài viết nào để hiển thị."
+      }
+    },
+    "users": {
+      "title": "Quản lý người dùng",
+      "subtitle": "Quản lý người dùng hệ thống và quyền hạn của họ",
+      "actions": {
+        "addUser": "Thêm người dùng",
+        "view": "Xem",
+        "edit": "Sửa",
+        "delete": "Xóa",
+        "refresh": "Làm mới",
+        "viewProfile": "Xem hồ sơ"
+      },
+      "filters": {
+        "searchPlaceholder": "Tìm kiếm người dùng theo email...",
+        "statusPlaceholder": "Lọc theo trạng thái",
+        "permissionPlaceholder": "Lọc theo quyền hạn",
+        "permission": "Quyền hạn",
+        "clear": "Xóa bộ lọc"
+      },
+      "table": {
+        "id": "ID",
+        "email": "Email",
+        "permission": "Quyền hạn",
+        "createdAt": "Ngày tạo",
+        "updatedAt": "Ngày cập nhật",
+        "actions": {
+          "view": "Xem",
+          "edit": "Sửa",
+          "generateToken": "Tạo token",
+          "delete": "Xóa"
+        },
+        "title": "Người dùng",
+        "bulkUpdate": "Cập nhật quyền hàng loạt",
+        "noEmail": "Không có email",
+        "googleAuth": "Xác thực Google",
+        "facebookAuth": "Xác thực Facebook",
+        "emailAuth": "Xác thực Email",
+        "columns": {
+          "id": "ID",
+          "email": "Email",
+          "authMethod": "Phương thức xác thực",
+          "permission": "Quyền hạn",
+          "createdDate": "Ngày tạo",
+          "actions": "Hành động"
+        }
+      },
+      "dialog": {
+        "createTitle": "Tạo người dùng mới",
+        "editTitle": "Sửa người dùng",
+        "viewTitle": "Chi tiết người dùng"
+      },
+      "form": {
+        "email": "Email",
+        "emailPlaceholder": "Nhập địa chỉ email",
+        "password": "Mật khẩu",
+        "passwordPlaceholder": "Nhập mật khẩu",
+        "permission": "Quyền hạn",
+        "permissionPlaceholder": "Chọn cấp độ quyền hạn",
+        "info": "Thông tin người dùng",
+        "infoPlaceholder": "Nhập thông tin người dùng",
+        "basicInfo": "Thông tin cơ bản",
+        "personalInfo": "Thông tin cá nhân",
+        "name": "Tên",
+        "namePlaceholder": "Nhập họ tên đầy đủ",
+        "phone": "Số điện thoại",
+        "phonePlaceholder": "Nhập số điện thoại",
+        "location": "Địa điểm",
+        "locationPlaceholder": "Nhập địa điểm",
+        "title": "Chức danh",
+        "titlePlaceholder": "Nhập chức danh công việc",
+        "newPassword": "Mật khẩu mới",
+        "newPasswordPlaceholder": "Nhập mật khẩu mới",
+        "confirmPassword": "Xác nhận mật khẩu",
+        "confirmPasswordPlaceholder": "Xác nhận mật khẩu mới",
+        "passwordDescription": "Để trống để giữ mật khẩu hiện tại"
+      },
+      "details": {
+        "id": "ID",
+        "email": "Email",
+        "permission": "Quyền hạn",
+        "createdAt": "Ngày tạo",
+        "updatedAt": "Ngày cập nhật",
+        "info": "Thông tin",
+        "basicInfo": "Thông tin cơ bản",
+        "timestamps": "Thời gian",
+        "personalInfo": "Thông tin cá nhân",
+        "authMethod": "Phương thức xác thực",
+        "name": "Tên",
+        "phone": "Số điện thoại",
+        "location": "Địa điểm",
+        "title": "Chức danh"
+      },
+      "status": {
+        "active": "Hoạt động",
+        "inactive": "Không hoạt động"
+      },
+      "permissions": {
+        "admin": "Quản trị viên",
+        "moderator": "Điều hành viên",
+        "user": "Người dùng",
+        "unknown": "Không xác định",
+        "none": "Không có",
+        "basic": "Cơ bản",
+        "news": "Quản lý tin tức",
+        "events": "Quản lý sự kiện",
+        "startups": "Quản lý startup"
+      },
+      "errors": {
+        "loadFailed": "Không thể tải danh sách người dùng",
+        "saveFailed": "Không thể lưu người dùng",
+        "deleteFailed": "Không thể xóa người dùng",
+        "tokenGenerationFailed": "Không thể tạo token",
+        "bulkPermissionFailed": "Không thể cập nhật quyền hạn",
+        "loadUserFailed": "Không thể tải chi tiết người dùng",
+        "updateFailed": "Không thể cập nhật người dùng",
+        "passwordMismatch": "Mật khẩu không khớp",
+        "tokenCopyFailed": "Không thể sao chép token"
+      },
+      "confirm": {
+        "deleteMessage": "Bạn có chắc chắn muốn xóa người dùng này?",
+        "deleteTitle": "Xóa người dùng",
+        "delete": "Xóa người dùng"
+      },
+      "messages": {
+        "deleted": "Người dùng đã được xóa thành công",
+        "created": "Người dùng đã được tạo thành công",
+        "updated": "Người dùng đã được cập nhật thành công"
+      },
+      "validation": {
+        "emailRequired": "Email là bắt buộc",
+        "emailInvalid": "Định dạng email không hợp lệ",
+        "passwordRequired": "Mật khẩu là bắt buộc",
+        "permissionRequired": "Quyền hạn là bắt buộc"
+      },
+      "stats": {
+        "totalUsers": {
+          "title": "Tổng số người dùng"
+        },
+        "emailUsers": {
+          "title": "Người dùng email"
+        },
+        "googleUsers": {
+          "title": "Người dùng Google"
+        },
+        "adminUsers": {
+          "title": "Người dùng quản trị"
+        }
+      },
+      "search": {
+        "placeholder": "Tìm kiếm người dùng theo email..."
+      },
+      "modals": {
+        "create": {
+          "title": "Tạo người dùng mới",
+          "description": "Thêm người dùng mới vào hệ thống"
+        },
+        "view": {
+          "title": "Chi tiết người dùng"
+        },
+        "edit": {
+          "title": "Sửa người dùng"
+        },
+        "token": {
+          "title": "Token đã tạo",
+          "description": "Token này có thể được sử dụng để xác thực API",
+          "copy": "Sao chép token",
+          "expiresIn": "Hết hạn sau",
+          "userId": "ID người dùng"
+        },
+        "bulkPermission": {
+          "title": "Cập nhật quyền hàng loạt",
+          "description": "Cập nhật quyền hạn cho các người dùng đã chọn",
+          "selectPermission": "Chọn quyền hạn",
+          "apply": "Áp dụng thay đổi"
+        }
+      },
+      "success": {
+        "tokenGenerated": "Token đã được tạo thành công",
+        "userDeleted": "Người dùng đã được xóa thành công",
+        "bulkPermissionUpdated": "Quyền hạn đã được cập nhật thành công",
+        "userUpdated": "Người dùng đã được cập nhật thành công",
+        "tokenCopied": "Token đã được sao chép vào clipboard"
+      },
+      "empty": {
+        "title": "Không tìm thấy người dùng",
+        "description": "Hiện không có người dùng nào để hiển thị."
+      }
+    },
+    "errors": {
+      "loadStatsFailed": "Không thể tải thống kê bảng điều khiển"
+    },
+    "academyManagement": {
+      "recentContent": "Nội dung gần đây",
+      "noContent": "Không tìm thấy nội dung",
+      "actions": {
+        "edit": "Sửa",
+        "view": "Xem",
+        "addCourse": "Thêm khóa học",
+        "viewAll": "Xem tất cả",
+        "manageCategories": "Quản lý danh mục"
+      },
+      "quickActions": "Hành động nhanh",
+      "title": "Quản lý học viện",
+      "viewAll": "Xem tất cả"
+    },
+    "startupManagement": {
+      "recentProfiles": "Hồ sơ gần đây",
+      "noProfiles": "Không tìm thấy hồ sơ",
+      "actions": {
+        "edit": "Sửa",
+        "view": "Xem",
+        "addProfile": "Thêm hồ sơ",
+        "viewAll": "Xem tất cả",
+        "manageCategories": "Quản lý danh mục"
+      },
+      "quickActions": "Hành động nhanh",
+      "title": "Quản lý startup",
+      "viewAll": "Xem tất cả"
+    },
+    "websiteManagement": {
+      "recentPages": "Trang gần đây",
+      "noContent": "Không tìm thấy nội dung",
+      "actions": {
+        "edit": "Sửa",
+        "view": "Xem",
+        "addPage": "Thêm trang",
+        "viewAll": "Xem tất cả",
+        "manageSettings": "Quản lý cài đặt"
+      },
+      "quickActions": "Hành động nhanh",
+      "title": "Quản lý website",
+      "viewAll": "Xem tất cả"
+    }
+  },
+  "timeline": {
+    "title": "Lịch trình",
+    "variants": {
+      "default": "Mặc định",
+      "vertical": "Dọc",
+      "horizontal": "Ngang"
+    },
+    "alignments": {
+      "left": "Trái",
+      "center": "Giữa",
+      "right": "Phải"
+    },
+    "sizes": {
+      "sm": "Nhỏ",
+      "md": "Vừa",
+      "lg": "Lớn"
+    },
+    "events": {
+      "opening": "Khai mạc",
+      "networkLaunch": "Lễ ra mắt mạng lưới",
+      "workshopStartup": "Hội thảo: Hành trang khởi nghiệp cho người mới bắt đầu",
+      "workshopAI": "Hội thảo AI & Blockchain",
+      "closing": "Bế mạc"
+    }
+  },
+  "carousel": {
+    "previousSlide": "Slide trước",
+    "nextSlide": "Slide tiếp theo",
+    "goToSlide": "Chuyển đến slide {slide} trong tổng số {total}",
+    "slideImage": "Hình ảnh slide {index}",
+    "thumbnailImage": "Hình ảnh thu nhỏ {index}"
+  },
+  "error": {
+    "titles": {
+      "400": "Yêu cầu không hợp lệ",
+      "401": "Chưa được xác thực",
+      "403": "Bị cấm truy cập",
+      "404": "Không tìm thấy trang",
+      "408": "Hết thời gian chờ yêu cầu",
+      "500": "Lỗi máy chủ nội bộ",
+      "502": "Cổng kết nối xấu",
+      "503": "Dịch vụ không khả dụng",
+      "default": "Có gì đó không ổn"
+    },
+    "messages": {
+      "400": "Máy chủ không thể hiểu yêu cầu. Vui lòng kiểm tra đầu vào và thử lại.",
+      "401": "Bạn cần được xác thực để truy cập tài nguyên này. Vui lòng đăng nhập và thử lại.",
+      "403": "Bạn không có quyền truy cập tài nguyên này. Liên hệ hỗ trợ nếu bạn cho rằng đây là lỗi.",
+      "404": "Trang bạn đang tìm kiếm có thể đã bị xóa, đổi tên hoặc tạm thời không khả dụng.",
+      "408": "Máy chủ mất quá nhiều thời gian để phản hồi. Vui lòng kiểm tra kết nối và thử lại.",
+      "500": "Chúng tôi đang gặp khó khăn kỹ thuật. Đội ngũ đã được thông báo và đang khắc phục.",
+      "502": "Máy chủ nhận được phản hồi không hợp lệ. Vui lòng thử lại sau.",
+      "503": "Dịch vụ tạm thời không khả dụng do bảo trì. Vui lòng thử lại sau ít phút.",
+      "default": "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại hoặc liên hệ hỗ trợ nếu vấn đề vẫn tiếp diễn."
+    },
+    "actions": {
+      "retry": "Thử lại",
+      "home": "Về trang chủ",
+      "back": "Quay lại"
+    },
+    "details": {
+      "title": "Chi tiết kỹ thuật"
+    },
+    "help": {
+      "text": "Cần trợ giúp? Đây là một số tài nguyên có thể hỗ trợ bạn:",
+      "support": "Trung tâm hỗ trợ",
+      "docs": "Tài liệu",
+      "contact": "Liên hệ chúng tôi"
+    },
+    "footer": {
+      "rights": "Mọi quyền được bảo lưu."
+    }
+  },
+  "home": {
+    "title": "Chào mừng đến với Website của chúng tôi",
+    "subtitle": "Xây dựng những trải nghiệm số tuyệt vời",
+    "description": "Chúng tôi là một đội ngũ các nhà phát triển đầy nhiệt huyết tạo ra những giải pháp sáng tạo cho các doanh nghiệp hiện đại. Chuyên môn của chúng tôi bao gồm phát triển web, ứng dụng di động và chuyển đổi số.",
+    "hero": {
+      "title1": "1HUB",
+      "title2": "Network",
+      "subtitle": "Trao quyền cho các Startup Việt Nam vươn ra toàn cầu",
+      "cta": "Đăng ký ngay"
+    },
+    "achievements": {
+      "title1": "Thành tựu",
+      "title2": "Của chúng tôi",
+      "stats": {
+        "regions": {
+          "number": "8",
+          "label": "Khu vực"
+        },
+        "members": {
+          "number": "10,000+",
+          "label": "Thành viên mạng lưới"
+        },
+        "startups": {
+          "number": "2000+",
+          "label": "Startup dữ liệu"
+        },
+        "events": {
+          "number": "100+",
+          "label": "Sự kiện"
+        }
+      }
+    },
+    "ecosystems": {
+      "title": "HUB Ecosystems",
+      "subtitle": "HUB Ecosystem - Hệ sinh thái thống nhất cho sự xuất sắc của Startup",
+      "items": {
+        "network": {
+          "title": "HUB Network",
+          "description": "Một cộng đồng toàn cầu của các nhà đổi mới Việt Nam thúc đẩy phong trào khởi nghiệp."
+        },
+        "startups": {
+          "title": "Startups",
+          "description": "Cuộc thi khởi nghiệp toàn cầu đóng vai trò là cổng vào để tham gia hệ sinh thái HUB và mở khóa hỗ trợ."
+        },
+        "academy": {
+          "title": "HUB Academy",
+          "description": "Trang bị cho các cá nhân kiến thức khởi nghiệp và kỹ năng thực tế để thành lập đội nhóm và khởi động ý tưởng."
+        },
+        "challenge": {
+          "title": "HUB Challenge",
+          "description": "Giúp các startup giai đoạn tăng trưởng tinh chỉnh hoạt động, xây dựng lực kéo và chuẩn bị huy động vốn."
+        }
+      }
+    },
+    "features": {
+      "title": "Tính năng của chúng tôi",
+      "responsive": {
+        "title": "Thiết kế Responsive",
+        "description": "Thiết kế đẹp mắt hoạt động hoàn hảo trên mọi thiết bị"
+      },
+      "performance": {
+        "title": "Hiệu suất Cao",
+        "description": "Được tối ưu hóa về tốc độ và trải nghiệm người dùng"
+      },
+      "secure": {
+        "title": "Bảo mật & Tin cậy",
+        "description": "Được xây dựng với tư duy bảo mật và tin cậy"
+      },
+      "support": {
+        "title": "Hỗ trợ 24/7",
+        "description": "Hỗ trợ toàn thời gian cho mọi nhu cầu của bạn"
+      }
+    },
+    "stats": {
+      "projects": "Dự án Hoàn thành",
+      "clients": "Khách hàng Hài lòng",
+      "experience": "Năm Kinh nghiệm",
+      "team": "Thành viên Đội ngũ"
+    },
+    "cta": {
+      "title": "Sẵn sàng tham gia?",
+      "description": "Tạo hồ sơ startup của bạn và mở khóa quyền truy cập vào cộng đồng, cơ hội và công cụ dữ liệu.",
+      "action": "Đăng ký ngay"
+    },
+    "empower": {
+      "title": "Trao quyền cho <br>Doanh nhân Việt Nam <br><span class='text-cyan-custom'>vươn ra toàn cầu</span>",
+      "features": {
+        "verifiedProfiles": "Hồ sơ startup<br>được xác minh",
+        "knowledge": "Kiến thức chuyên môn<br>và tài nguyên",
+        "globalStage": "Sân chơi toàn cầu<br>cho đổi mới",
+        "connections": "Kết nối kinh doanh<br>có ý nghĩa",
+        "relationships": "Mối quan hệ chiến lược<br>bền vững"
+      }
+    },
+    "journey": {
+      "title1": "Hành trình nếu",
+      "title2": "bạn là",
+      "roles": {
+        "founder": {
+          "title": "Nhà sáng lập<br>Startup",
+          "description": "Thành công của bạn là sứ mệnh của chúng tôi. Xây dựng nhanh hơn, Kết nối thông minh hơn, Gọi vốn hiệu quả hơn."
+        },
+        "investors": {
+          "title": "Nhà đầu tư",
+          "description": "Khám phá các startup đã được xác minh và kết nối với những nhà sáng lập tiềm năng trong hệ sinh thái của chúng tôi."
+        },
+        "experts": {
+          "title": "Chuyên gia",
+          "description": "Chia sẻ kiến thức và hướng dẫn thế hệ doanh nhân Việt Nam tiếp theo."
+        },
+        "hubRegion": {
+          "title": "HUB<br>Khu vực",
+          "description": "Dẫn dắt cộng đồng startup khu vực và thúc đẩy hệ sinh thái đổi mới địa phương."
+        },
+        "others": {
+          "title": "Khác",
+          "description": "Tham gia cộng đồng của chúng tôi với tư cách là người ủng hộ, đối tác hoặc người đam mê startup."
+        }
+      }
+    },
+    "partners": {
+      "title": "Đối tác",
+      "titleHighlight": "của chúng tôi",
+      "categories": {
+        "strategic": "Đối tác Chiến lược",
+        "media": "Đối tác Truyền thông",
+        "community": "Đối tác Cộng đồng",
+        "venture": "Đối tác Đầu tư",
+        "state": "Đối tác Nhà nước",
+        "university": "Đối tác Đại học"
+      }
+    }
+  },
+  "about": {
+    "title": "Giới thiệu",
+    "description": "Tìm hiểu thêm về công ty và sứ mệnh của chúng tôi",
+    "hero": {
+      "title": "Về",
+      "titleHighlight": "HUB",
+      "description": "Dẫn đầu hệ sinh thái khởi nghiệp Việt Nam và xây dựng mạng lưới toàn cầu để hỗ trợ thanh niên khởi nghiệp."
+    },
+    "mission": {
+      "backgroundText": "Sứ Mệnh Của Chúng Tôi",
+      "mission1": {
+        "title": "Giáo dục cá nhân với kiến thức khởi nghiệp cơ bản",
+        "imageAlt": "Buổi học giáo dục"
+      },
+      "mission2": {
+        "title": "Ươm tạo và tăng tốc các startup với cơ hội tài trợ và đầu tư",
+        "imageAlt": "Nhóm startup làm việc"
+      },
+      "mission3": {
+        "title": "Xây dựng cộng đồng bền vững và nền tảng dữ liệu",
+        "imageAlt": "Làm việc nhóm và cộng đồng"
+      }
+    },
+    "events": {
+      "title": "Sự Kiện",
+      "event1": {
+        "alt": "Trò chơi cờ vua"
+      },
+      "event2": {
+        "title": "Hub Challenge",
+        "date": "Hà Nội, 10-05-2025",
+        "alt": "Huy chương"
+      },
+      "event3": {
+        "alt": "Vận động viên chạy"
+      }
+    },
+    "ecosystem": {
+      "title": "Hệ sinh thái HUB",
+      "description": "Khám phá bản đồ tương tác để khám phá cách HUB kết nối các khu vực, câu lạc bộ và thành viên trên toàn thế giới!",
+      "cta": "Nhấp vào từng khu vực HUB để xem chi tiết",
+      "mapAlt": "Bản đồ thế giới của hệ sinh thái HUB",
+      "structure": "Cấu trúc của HUB bao gồm một văn phòng điều hành trung tâm giám sát tám HUB khu vực, mỗi HUB quản lý các câu lạc bộ thành viên địa phương. Khuôn khổ này đảm bảo phối hợp toàn cầu trong khi hỗ trợ cộng đồng địa phương."
+    },
+    "clubs": {
+      "title": "Câu lạc bộ trong hệ sinh thái",
+      "seeAll": "Xem tất cả",
+      "explore": "Khám phá",
+      "club1": {
+        "name": "TEC FTU – CLB Nhà Doanh Nghiệp Tương Lai",
+        "location": "Hà Nội",
+        "logoAlt": "Logo TEC FTU"
+      },
+      "club2": {
+        "name": "SAT - CLB Khởi nghiệp và Công nghệ",
+        "location": "Hà Nội",
+        "logoAlt": "Logo SAT"
+      },
+      "club3": {
+        "name": "CLB Hỗ trợ Đổi mới sáng tạo & Khởi nghiệp ĐH Y Hà Nội",
+        "location": "Hà Nội",
+        "logoAlt": "Logo SISC"
+      },
+      "club4": {
+        "name": "CLB Khởi nghiệp & Sáng tạo USH - USLA",
+        "location": "Hà Nội",
+        "logoAlt": "Logo ULSA START-UP HUB"
+      }
+    },
+    "cta": {
+      "title": "Muốn trở thành một trong số chúng tôi?",
+      "titleHighlight": "Sẵn sàng tạo tác động?",
+      "button": "Đăng ký ngay"
+    }
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "description": "Liên lạc với đội ngũ của chúng tôi",
+    "form": {
+      "name": "Họ và tên",
+      "email": "Địa chỉ Email",
+      "phone": "Số điện thoại",
+      "subject": "Chủ đề",
+      "message": "Tin nhắn",
+      "send": "Gửi tin nhắn"
+    },
+    "info": {
+      "address": "Địa chỉ",
+      "phone": "Điện thoại",
+      "email": "Email",
+      "hours": "Giờ làm việc"
+    }
+  },
+  "footer": {
+    "company": "Công ty",
+    "products": "Sản phẩm",
+    "resources": "Tài nguyên",
+    "support": "Hỗ trợ",
+    "legal": {
+      "privacy": "Chính sách Bảo mật",
+      "terms": "Điều khoản và Điều kiện"
+    },
+    "keyProjects": {
+      "title": "Dự án chính",
+      "hubChallenge": "Hub Challenge",
+      "academy": "Academy",
+      "accelerator": "Accelerator",
+      "launchpad": "Launchpad"
+    },
+    "hubEcosystem": {
+      "title": "Hub Ecosystem",
+      "aboutHub": "Về Hub",
+      "community": "Cộng đồng",
+      "forInvestors": "Cho Nhà đầu tư",
+      "careers": "Tuyển dụng",
+      "faqs": "Câu hỏi thường gặp"
+    },
+    "contact": {
+      "title": "Liên hệ",
+      "address": "Tầng 3, Showtime D12 Giảng Võ, Quận Ba Đình, Việt Nam",
+      "phone": "0902053898",
+      "email": "global{'@'}1hub.network"
+    },
+    "privacy": "Chính sách Bảo mật",
+    "terms": "Điều khoản Dịch vụ",
+    "copyright": "© 2025 Reflect App, LLC. Bảo lưu mọi quyền.",
+    "social": "Theo dõi chúng tôi"
+  },
+  "meta": {
+    "home": {
+      "title": "Trang chủ - Website của bạn",
+      "description": "Chào mừng đến với website của chúng tôi - xây dựng những trải nghiệm số tuyệt vời"
+    },
+    "about": {
+      "title": "Giới thiệu - Website của bạn",
+      "description": "Tìm hiểu thêm về công ty và sứ mệnh của chúng tôi"
+    },
+    "contact": {
+      "title": "Liên hệ - Website của bạn",
+      "description": "Liên lạc với đội ngũ của chúng tôi"
+    },
+    "login": {
+      "title": "Đăng nhập - Website của bạn",
+      "description": "Đăng nhập vào tài khoản của bạn"
+    }
+  },
+  "listPorts": {
+    "filters": {
+      "location": "Địa điểm",
+      "university": "Đại học",
+      "clubs": "Câu lạc bộ",
+      "time": "Thời gian",
+      "all": "Tất cả",
+      "upcoming": "Sắp diễn ra",
+      "past": "Đã qua"
+    },
+    "controls": {
+      "filter": "Lọc",
+      "searchPlaceholder": "Tìm kiếm"
+    },
+    "sections": {
+      "upcoming": "Sắp diễn ra",
+      "during": "Đang diễn ra",
+      "past": "Đã qua",
+      "all": "Tất cả"
+    },
+    "empty": {
+      "noItems": "Không tìm thấy mục nào"
+    }
+  },
+  "pages": {
+    "practice": {
+      "topic": {
+        "virtualSpeakingRoomTitle": "Phòng luyện nói ảo",
+        "speakingRoomDescription": "Phòng luyện nói ảo nhập vai",
+        "speakingRoomBadge": "Phòng luyện nói",
+        "searchPlaceholder": "🔍 Tìm chủ đề bạn muốn học",
+        "mascotAlt": "Linh vật",
+        "createCustomTopicButton": "Tạo chủ đề tùy chỉnh",
+        "forYouSectionTitle": "Dành cho bạn",
+        "lessonIllustrationAlt": "Hình minh họa bài học",
+        "tabs": {
+          "forYou": "Dành cho bạn",
+          "hotTopics": "Chủ đề hot",
+          "greetingsAndIntroductions": "Chào hỏi và giới thiệu",
+          "situationHandling": "Xử lý tình huống",
+          "dailyConversation": "Hội thoại hằng ngày"
+        },
+        "intro": {
+          "lessonContentTitle": "Nội dung bài học",
+          "knowledgeTitle": "Kiến thức",
+          "tasksTitle": "Nhiệm vụ",
+          "backToList": "Quay lại danh sách",
+          "lessonDefaultTitle": "Phiên luyện tập",
+          "roleGuideLabel": "Hướng dẫn viên",
+          "roleTouristLabel": "Du khách",
+          "startButton": "Bắt đầu luyện tập"
+        }
+      },
+      "speaking": {
+        "scenario": {
+          "title": "Trò chuyện về Lối sống Lành mạnh",
+          "descriptionTitle": "Mô tả tình huống",
+          "description": "Một người bạn hỏi ý kiến về lối sống lành mạnh. Hai bạn thảo luận lợi ích của việc ăn uống cân bằng và thường xuyên tập thể dục. Khi cuộc trò chuyện kết thúc, bạn cảm ơn và chúc bạn ấy may mắn.",
+          "goalsTitle": "Mục tiêu",
+          "goal1": "Thảo luận về cách tập luyện hiệu quả",
+          "goal2": "Nói về lối sống cân đối và việc người tập gym",
+          "goal3": "Chia sẻ mẹo về thói quen sinh hoạt lành mạnh"
+        },
+        "microphone": {
+          "recordButton": "Vui lòng ghi âm lại!",
+          "doneButton": "Hoàn thành (Tạm thời)",
+          "recordingAlert": "Tính năng ghi âm sẽ sớm ra mắt!"
+        },
+        "feedback": {
+          "lessonTitle": "Trò chuyện về Lối sống Lành mạnh",
+          "overallFeedback": "Bạn đã làm rất tốt khi thảo luận về các thói quen lối sống lành mạnh! Các câu trả lời của bạn rõ ràng và phù hợp với chủ đề. Bạn đã chia sẻ hiệu quả các mẹo về ăn uống cân bằng và tập thể dục thường xuyên.",
+          "detailedFeedback": "Phát âm của bạn nhìn chung tốt, nhưng hãy chú ý đến âm 'th' trong 'healthy' và 'through'. Từ vựng liên quan đến thể dục của bạn rất phong phú, nhưng hãy cố gắng sử dụng các cấu trúc câu đa dạng hơn. Ví dụ, thay vì 'Tôi ăn nhiều rau', bạn có thể nói 'Chế độ ăn của tôi rất giàu rau' hoặc 'Tôi kết hợp nhiều rau vào bữa ăn của mình'. Hãy tiếp tục luyện tập để có được sự lưu loát tự nhiên trong giao tiếp.",
+          "suggestion1": "Luyện tập âm 'th'.",
+          "suggestion2": "Mở rộng cấu trúc câu.",
+          "suggestion3": "Tham gia nhiều câu hỏi tiếp theo hơn."
+        }
+      }
+    }
+  },
+  "eventsCompetition": {
+    "hero": {
+      "title": "Sự kiện &",
+      "accent": "Cuộc thi",
+      "location": "Hà Nội",
+      "date": "10-05-2025",
+      "challenge": "Thử thách HUB"
+    },
+    "competition": {
+      "title": "Cuộc thi"
+    },
+    "events": {
+      "title": "Sự kiện"
+    }
+  },
+  "eventDetail": {
+    "hero": {
+      "title": "HUB Forum",
+      "subtitle": "Trở thành hệ sinh thái hàng đầu trao quyền cho các startup Việt Nam mở rộng toàn cầu thông qua giáo dục, tăng tốc",
+      "glowText": "HUB FORUM",
+      "description": "Các phi hành gia khám phá những biên giới mới"
+    },
+    "about": {
+      "title": "Về sự kiện",
+      "description": "Trong bối cảnh thị trường kinh tế năng động và khó khăn, cùng với sự xuất hiện của các công nghệ mới như AI và Blockchain, Hub Network HCMC tổ chức Hub Forum 2024 nhằm tạo ra một nền tảng kết nối và hỗ trợ các startup Việt Nam phát triển toàn cầu."
+    },
+    "organizer": {
+      "title": "Đơn vị tổ chức",
+      "name": "HUB NETWORK"
+    },
+    "partners": {
+      "title": "Đối tác"
+    },
+    "timeline": {
+      "title": "Lịch trình",
+      "opening": {
+        "title": "Khai mạc",
+        "description": "Lễ khai mạc chính thức Hub Forum 2024 với sự tham gia của các đối tác và khách mời."
+      },
+      "networkLaunch": {
+        "title": "Lễ ra mắt mạng lưới",
+        "description": "Giới thiệu và ra mắt mạng lưới Hub Network với các đối tác chiến lược."
+      },
+      "workshopStartup": {
+        "title": "Hội thảo: Hành trang khởi nghiệp cho người mới bắt đầu",
+        "description": "Chia sẻ kinh nghiệm và kiến thức cần thiết cho các startup mới."
+      },
+      "workshopAI": {
+        "title": "Hội thảo AI & Blockchain",
+        "description": "Thảo luận về xu hướng và ứng dụng của AI và Blockchain trong startup."
+      },
+      "closing": {
+        "title": "Bế mạc",
+        "description": "Lễ bế mạc và tổng kết Hub Forum 2024."
+      }
+    },
+    "speakers": {
+      "title": "Diễn giả",
+      "placeholder": "Diễn giả {number}",
+      "photoPlaceholder": "Ảnh",
+      "featured": {
+        "name": "Phạm Thị Hồng Hà",
+        "role": "Phó chủ tịch",
+        "achievement1": "• Chuyên gia về phát triển startup",
+        "achievement2": "• Cố vấn cho nhiều dự án thành công",
+        "achievement3": "• Diễn giả tại các hội thảo quốc tế"
+      }
+    },
+    "countdown": {
+      "days": "Ngày",
+      "hours": "Giờ",
+      "minutes": "Phút"
+    },
+    "actions": {
+      "signUp": "Đăng ký",
+      "share": "Chia sẻ"
+    },
+    "info": {
+      "title": "Thông tin chung",
+      "date": "13:00 13/04/2024",
+      "location": "Hội trường 10F - Trường Đại học Tôn Đức Thắng"
+    },
+    "meta": {
+      "title": "HUB Forum - Chi tiết sự kiện",
+      "description": "Tham gia HUB Forum 2024 - Nền tảng kết nối và hỗ trợ các startup Việt Nam phát triển toàn cầu thông qua giáo dục và tăng tốc."
+    }
+  },
+  "competitionDetail": {
+    "hero": {
+      "title": "Kawai",
+      "subtitle": "Trở thành hệ sinh thái hàng đầu trao quyền cho các startup Việt Nam mở rộng toàn cầu thông qua giáo dục, tăng tốc"
+    },
+    "stats": {
+      "followers": {
+        "number": "12.000+",
+        "label": "Người theo dõi"
+      },
+      "devices": {
+        "number": "12.000+",
+        "label": "trên tất cả thiết bị"
+      },
+      "events": {
+        "number": "100",
+        "label": "trên tất cả thiết bị"
+      },
+      "participants": {
+        "number": "200",
+        "label": "trên tất cả thiết bị"
+      }
+    },
+    "about": {
+      "title": "Về",
+      "titleHighlight": "cuộc thi",
+      "description": "Trước thách thức của một thị trường kinh tế đầy biến động và khó khăn, sự xuất hiện của công nghệ mới như Trí tuệ nhân tạo (AI) và Blockchain không chỉ là những cơ hội mới mà còn là những phương tiện quan trọng để thúc đẩy sự đổi mới và phát triển kinh tế. Nhận thấy tầm quan trọng và tiềm năng tác động tới thế hệ tương lai, dưới sự chỉ đạo của Hub Network, mạng lưới Hub Network HCMC đã tổ chức Hub Forum 2024 với mong muốn đưa sự phát triển của công nghệ về những kiến thức thời sự tới thế hệ tương lai."
+    },
+    "organizer": {
+      "title": "Đơn vị tổ chức"
+    },
+    "prizes": {
+      "title": "Giải thưởng",
+      "first": {
+        "title": "1 GIẢI NHẤT",
+        "amount": "30.000.000 VNĐ",
+        "description": "Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện vật"
+      },
+      "second": {
+        "title": "1 GIẢI NHÌ",
+        "amount": "15.000.000 VNĐ",
+        "description": "Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện vật"
+      },
+      "third": {
+        "title": "1 GIẢI BA",
+        "amount": "8.000.000 VNĐ",
+        "description": "Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện vật"
+      },
+      "favorite": {
+        "title": "1 GIẢI Ý TƯỞNG KHỞI NGHIỆP ĐƯỢC YÊU THÍCH NHẤT",
+        "amount": "10.000.000 VNĐ",
+        "description": "Bầu chọn"
+      },
+      "encouragement": {
+        "title": "2 GIẢI KHUYẾN KHÍCH",
+        "amount": "4.000.000 VNĐ",
+        "description": "Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện vật"
+      },
+      "techTrend": {
+        "title": "4 GIẢI XU HƯỚNG CÔNG NGHỆ TƯƠNG LAI",
+        "amount": "4.000.000 VNĐ",
+        "description": "Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện vật"
+      }
+    },
+    "timeline": {
+      "title": "Lịch trình",
+      "opening": {
+        "title": "Khai mạc",
+        "description": "Khai mạc Event, phát biểu của đại diện thành đoàn Hà Nội và nhà trường Tôn Đức Thắng"
+      },
+      "networkLaunch": {
+        "title": "Lễ ra mắt mạng lưới",
+        "description": "Ra mắt Hub Network HCMC - Mạng lưới CLB Khởi nghiệp sinh viên kiến tạo tinh thần doanh nhân dành cho người trẻ"
+      },
+      "workshopStartup": {
+        "title": "Hội thảo: Hành trang khởi nghiệp cho người mới bắt đầu",
+        "description": "Keynote và Panel talk giúp sinh viên tìm được những cơ hội mới trong giai đoạn khủng hoảng, đồng thời đưa ra những cẩm nang phát triển bản thân, chìa khoá khai mở tư duy khởi nghiệp đổi mới sáng tạo"
+      },
+      "workshopAI": {
+        "title": "Hội thảo AI & Blockchain",
+        "description": "Keynote và panel talk chuyên sâu về tiềm năng của công nghệ, AI, Blockchain trong tương lai, những câu chuyện khởi nghiệp thực tế của các Founder và Co-founder từ đa dạng các lĩnh vực"
+      }
+    },
+    "whoCanJoin": {
+      "title": "Ai có thể",
+      "titleHighlight": "tham gia?",
+      "registerButton": "Đăng ký ngay",
+      "allStages": {
+        "title": "Mở cho tất cả các giai đoạn",
+        "description": "Chúng tôi chấp nhận startup ở mọi điểm trong hành trình của họ."
+      },
+      "noRestrictions": {
+        "title": "Không hạn chế về ngành hoặc lĩnh vực—công nghệ",
+        "description": "Tất cả các lĩnh vực đều được chào đón."
+      },
+      "teamStructure": {
+        "title": "Yêu cầu cấu trúc nhóm",
+        "description": "Ít nhất một founder Việt Nam (như đồng sáng lập hoặc trong vai trò lãnh đạo cốt lõi). (Mở cho startup từ Việt Nam hoặc có founder Việt Nam ở nước ngoài.)"
+      }
+    },
+    "partners": {
+      "title": "Đối tác",
+      "titleHighlight": "của chúng tôi",
+      "categories": {
+        "strategic": "Đối tác chiến lược",
+        "media": "Đối tác truyền thông",
+        "community": "Đối tác cộng đồng",
+        "university": "Đại học",
+        "venture": "Vốn mạo hiểm",
+        "state": "Đối tác nhà nước"
+      }
+    },
+    "actions": {
+      "applyNow": "Đăng ký ngay"
+    },
+    "meta": {
+      "title": "Cuộc thi Kawai - Chi tiết cuộc thi",
+      "description": "Tham gia Cuộc thi Kawai - Hệ sinh thái hàng đầu trao quyền cho các startup Việt Nam mở rộng toàn cầu thông qua giáo dục và tăng tốc."
+    }
+  },
+  "news": {
+    "pageTitle": "Tin tức",
+    "breadcrumb": {
+      "home": "Trang chủ",
+      "news": "Tin tức"
+    },
+    "featured": {
+      "title": "Sự lội ngược dòng của của các Công ty khởi nghiệp Đông Nam Á trong các năm vừa qua",
+      "description": "Năm vừa rồi ghi nhận không chỉ một, mà rất nhiều sự kiện làm thiệt hại đến nền kinh tế thị trường, ất...",
+      "date": "30/05/2024"
+    },
+    "sections": {
+      "startupUpdates": {
+        "title": "Cập nhật khởi nghiệp"
+      },
+      "hubUpdates": {
+        "title": "Cập nhật HUB"
+      },
+      "expertSharing": {
+        "title": "Chia sẻ chuyên gia"
+      }
+    },
+    "tags": {
+      "technology": "Công nghệ",
+      "news": "Tin tức",
+      "startup": "Khởi nghiệp",
+      "hub": "HUB"
+    },
+    "search": {
+      "placeholder": "Tìm kiếm..."
+    },
+    "detail": {
+      "relatedTopics": "Chủ đề liên quan",
+      "author": "Tác giả",
+      "noContent": "Không có nội dung cho bài viết này.",
+      "paragraph1": "Trong một diễn biến đáng ngạc nhiên, các tùy chọn liên quan đến bitcoin (BTC) và tỷ giá hối đoái euro-đô la (EUR/USD) đang cho thấy sức mạnh so với đồng đô la Mỹ bất chấp sự suy giảm của thị trường chứng khoán Mỹ. Xu hướng này cho thấy giao dịch \"bán Mỹ\" đang tăng tốc.",
+      "paragraph2": "Hiện tại, các đảo chiều rủi ro ngắn hạn và gần hạn của bitcoin – đo lường nhu cầu về quyền chọn mua so với quyền chọn bán – hơi tích cực, cho thấy xu hướng tăng giá. Dữ liệu, được rút ra từ các nguồn như Deribit và Amberdata, báo hiệu sự phục hồi từ xu hướng trước đó khi có sự ưa chuộng nhất quán cho quyền chọn bán trong các tùy chọn gần hạn.",
+      "paragraph3": "Quyền chọn mua cho phép người mua tiếp xúc bất đối xứng với tài sản cơ bản, trong khi quyền chọn bán bảo vệ chống lại sự sụt giảm giá. Do đó, người mua quyền chọn mua ngầm hiểu là tăng giá, trong khi người mua quyền chọn bán là giảm giá, tìm cách phòng ngừa hoặc kiếm lợi nhuận từ việc giảm giá dự kiến.",
+      "paragraph4": "Sự ưa chuộng quyền chọn mua BTC và EUR so với đô la cho thấy kỳ vọng về việc tiếp tục luân chuyển vốn khỏi tài sản Mỹ, vốn gần đây đã mất lòng tin với các nhà đầu tư, và chuyển vào bitcoin, euro và các tài sản khác như vàng.",
+      "paragraph5": "Vào thứ Hai, Chỉ số Công nghiệp Dow Jones giảm hơn 700 điểm, đưa mức giảm từ đầu tháng lên hơn 9%. Đồng thời, chỉ số đô la—phản ánh hiệu suất của đồng bạc xanh so với các loại tiền tệ fiat chính, bao gồm euro—giảm xuống mức thấp nhất trong ba năm là 98, giảm 10% trong ba tháng qua. Ngoài ra, giá của các trái phiếu Kho bạc dài hạn đã giảm, dẫn đến lợi suất 30 năm tăng hơn năm điểm cơ bản lên 4,90%.",
+      "paragraph6": "Việc bán tháo đồng thời tài sản Mỹ phù hợp với sự không chắc chắn về chính sách ngày càng tăng bắt nguồn từ cuộc chiến thương mại của Tổng thống Donald Trump và ý định được báo cáo của ông về việc sa thải Chủ tịch Fed Jerome Powell và kêu gọi xem xét lại các chiến lược giao dịch.",
+      "paragraph7": "\"Chúng ta đang trong một sự thay đổi phân bổ tài sản CHIẾN LƯỢC khiến tất cả các loại tương quan lật ngược theo cách lịch sử. Đây là thời điểm để nhiều nhà đầu tư lùi lại một bước và suy nghĩ mới mẻ,\"",
+      "linkText": "Nordvig nói trên X",
+      "paragraph8": ".",
+      "paragraph9": "Vào thứ Hai, BTC tăng vượt 88.000 đô la, với EUR/USD tăng lên 1,1575, mức cao nhất kể từ tháng 11 năm 2021. Vàng đạt mốc 3.400 đô la mỗi ounce lần đầu tiên và tăng lên mức cao nhất mọi thời đại mới là 3.495 đô la tại thời điểm báo chí.",
+      "meta": {
+        "title": "Chi tiết tin tức - Mạng lưới 1HUB",
+        "description": "Đọc bài viết tin tức mới nhất từ Mạng lưới 1HUB"
+      }
+    },
+    "meta": {
+      "title": "Tin tức - Mạng lưới 1HUB",
+      "description": "Tin tức và cập nhật mới nhất từ hệ sinh thái Mạng lưới 1HUB"
+    },
+    "controls": {
+      "filter": "Lọc"
+    },
+    "filters": {
+      "tags": "Thẻ",
+      "author": "Tác giả",
+      "all": "Tất cả",
+      "year": "Năm"
+    },
+    "empty": {
+      "noArticles": "Không tìm thấy bài viết"
+    }
+  },
+  "unauthorized": {
+    "title": "Truy cập bị từ chối",
+    "message": "Bạn không có quyền truy cập trang này. Vui lòng liên hệ quản trị viên nếu bạn cho rằng đây là lỗi.",
+    "goHome": "Về trang chủ",
+    "goBack": "Quay lại"
+  },
+  "user": {
+    "account": "Tài khoản",
+    "dashboard": "Bảng điều khiển",
+    "settings": "Cài đặt",
+    "help": "Cần giúp đỡ?",
+    "logout": "Đăng xuất"
+  },
+  "profile": {
+    "personalInformation": "Thông tin cá nhân",
+    "experience": "Kinh nghiệm",
+    "education": "Học vấn",
+    "certifications": "Chứng chỉ",
+    "settings": "Cài đặt",
+    "account": "Tài khoản",
+    "userCorner": "Góc người dùng",
+    "password": "Mật khẩu",
+    "changePassword": "Đổi mật khẩu",
+    "latestChange": "Thay đổi gần nhất",
+    "fullName": "Họ và tên",
+    "title": "Chức danh",
+    "dob": "Ngày sinh",
+    "phoneNumber": "Số điện thoại",
+    "email": "Email",
+    "location": "Địa điểm",
+    "region": "Khu vực",
+    "jobTitle": "Chức danh công việc",
+    "company": "Công ty",
+    "role": "Vai trò",
+    "startDate": "Ngày bắt đầu",
+    "endDate": "Ngày kết thúc",
+    "currentPosition": "Vị trí hiện tại",
+    "companyLogo": "Logo công ty",
+    "institution": "Tổ chức",
+    "university": "Trường đại học",
+    "major": "Chuyên ngành",
+    "degree": "Bằng cấp",
+    "currentEducation": "Đang học",
+    "institutionLogo": "Logo tổ chức",
+    "certificationName": "Tên chứng chỉ",
+    "issuingAuthority": "Cơ quan cấp",
+    "issueDate": "Ngày cấp",
+    "credentialId": "ID chứng chỉ",
+    "authorityLogo": "Logo cơ quan",
+    "currentPassword": "Mật khẩu hiện tại",
+    "newPassword": "Mật khẩu mới",
+    "confirmPassword": "Xác nhận mật khẩu",
+    "editPersonalInfo": "Chỉnh sửa thông tin cá nhân",
+    "editExperience": "Chỉnh sửa kinh nghiệm",
+    "addExperience": "Thêm kinh nghiệm",
+    "editEducation": "Chỉnh sửa học vấn",
+    "addEducation": "Thêm học vấn",
+    "editCertification": "Chỉnh sửa chứng chỉ",
+    "addCertification": "Thêm chứng chỉ",
+    "changeAvatar": "Đổi ảnh đại diện",
+    "changeCoverPhoto": "Đổi ảnh bìa",
+    "editUserCorner": "Chỉnh sửa góc người dùng",
+    "avatarPreview": "Xem trước ảnh đại diện",
+    "coverPhotoPreview": "Xem trước ảnh bìa",
+    "clickToUpload": "Nhấp để tải lên",
+    "avatarUploadHint": "Tải lên ảnh đại diện (JPG, PNG, tối đa 5MB)",
+    "coverPhotoUploadHint": "Tải lên ảnh bìa (JPG, PNG, tối đa 10MB)",
+    "enterFullName": "Nhập họ và tên",
+    "enterTitle": "Nhập chức danh",
+    "enterPhoneNumber": "Nhập số điện thoại",
+    "enterLocation": "Nhập địa điểm",
+    "enterRegion": "Nhập khu vực",
+    "enterJobTitle": "Nhập chức danh công việc",
+    "enterCompany": "Nhập tên công ty",
+    "enterRole": "Nhập vai trò",
+    "enterLogoUrl": "Nhập URL logo",
+    "enterInstitution": "Nhập tên tổ chức",
+    "enterMajor": "Nhập chuyên ngành",
+    "enterDegree": "Nhập bằng cấp",
+    "enterCertificationName": "Nhập tên chứng chỉ",
+    "enterIssuingAuthority": "Nhập cơ quan cấp",
+    "enterCredentialId": "Nhập ID chứng chỉ",
+    "enterEmail": "Nhập email",
+    "enterUsername": "Nhập tên người dùng",
+    "enterCurrentPassword": "Nhập mật khẩu hiện tại",
+    "enterNewPassword": "Nhập mật khẩu mới",
+    "confirmNewPassword": "Xác nhận mật khẩu mới",
+    "passwordValidationError": "Mật khẩu phải khớp và có ít nhất 8 ký tự",
+    "issued": "Đã cấp",
+    "uploadAvatar": "Tải lên ảnh đại diện",
+    "uploadCoverPhoto": "Tải lên ảnh bìa",
+    "createFounderProfile": "Tạo hồ sơ sáng lập",
+    "dateOfBirth": "Ngày sinh",
+    "socialLinks": "Liên kết mạng xã hội",
+    "website": "Website",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "academicInfo": "Thông tin học vấn",
+    "hubInfo": "Thông tin Hub",
+    "currentlyAtUniversity": "Đang học đại học",
+    "isHubMember": "Thành viên Hub",
+    "club": "Câu lạc bộ",
+    "enterWebsite": "Nhập URL website",
+    "enterFacebook": "Nhập URL Facebook",
+    "enterLinkedin": "Nhập URL LinkedIn",
+    "enterUniversity": "Nhập tên trường đại học",
+    "enterClub": "Nhập tên câu lạc bộ",
+    "chooseOption": "Chọn tùy chọn",
+    "honorsRewards": "Danh hiệu & Giải thưởng",
+    "honorTitle": "Tên danh hiệu",
+    "issuer": "Cơ quan cấp",
+    "enterHonorTitle": "Nhập tên danh hiệu",
+    "enterIssuer": "Nhập tên cơ quan cấp",
+    "editHonorReward": "Chỉnh sửa danh hiệu & giải thưởng",
+    "addHonorReward": "Thêm danh hiệu & giải thưởng",
+    "noHonorsRewards": "Chưa có danh hiệu hoặc giải thưởng",
+    "noCertifications": "Chưa có chứng chỉ",
+    "noExperience": "Chưa có kinh nghiệm",
+    "noEducation": "Chưa có học vấn",
+    "cvUpload": "Tải lên CV",
+    "cvFile": "Tệp CV",
+    "uploadCvText": "Tải lên CV",
+    "uploadCvDescription": "Tải lên CV hoặc sơ yếu lý lịch (PDF, tối đa 10MB)"
+  },
+  "notifications": {
+    "title": "Thông báo",
+    "noNotifications": "Không có thông báo",
+    "comingSoon": "Thông báo sẽ sớm có"
+  }
+}

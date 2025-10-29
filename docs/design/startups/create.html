@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles if needed, but tailwind should cover most */
+        @import url('https://rsms.me/inter/inter.css');
+
+        html {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-8">
+                <a href="#" class="flex-shrink-0">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="#14B8A6" />
+                        <path
+                            d="M12 15H17V12H12V15ZM12 28H17V25H12V28ZM23 28H28V25H23V28ZM23 15H28V12H23V15ZM15 23H12V17H15V23ZM28 23H25V17H28V23ZM17 17V20H23V17H17Z"
+                            fill="white" />
+                    </svg>
+                </a>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-sm font-medium text-slate-600 hover:text-slate-900">About HUB</a>
+                    <a href="#" class="text-sm font-medium text-slate-600 hover:text-slate-900">HUB Challenge</a>
+                    <a href="#" class="flex items-center text-sm font-medium text-slate-600 hover:text-slate-900">
+                        For Startups
+                        <svg class="ml-1 w-4 h-4 text-slate-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="flex items-center text-sm font-medium text-slate-600 hover:text-slate-900">
+                        Community
+                        <svg class="ml-1 w-4 h-4 text-slate-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-sm font-medium text-slate-600 hover:text-slate-900">For Investors</a>
+                </div>
+            </div>
+            <a href="#"
+                class="px-5 py-2 bg-teal-500 text-white text-sm font-semibold rounded-lg shadow-sm hover:bg-teal-600">Log
+                in</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Startup profile</h1>
+
+            <!-- Pitch Deck Upload -->
+            <div class="bg-white p-6 rounded-lg shadow-sm mb-6">
+                <h2 class="text-lg font-semibold text-slate-900 mb-2">Upload pitch deck</h2>
+                <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-slate-300 border-dashed rounded-md">
+                    <div class="space-y-1 text-center">
+                        <svg class="mx-auto h-12 w-12 text-slate-400" stroke="currentColor" fill="none"
+                            viewBox="0 0 48 48" aria-hidden="true">
+                            <path
+                                d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-2">See requirement <a href="#"
+                        class="font-medium text-teal-600 hover:underline">here</a></p>
+            </div>
+            <p class="text-center text-sm text-slate-500 mb-8">Key details about your startup will be automatically
+                extracted to complete your profile faster.</p>
+
+            <!-- Form Sections -->
+            <div class="space-y-6">
+
+                <!-- 1. Basic Information -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">1. Basic information</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="col-span-1">
+                            <label class="block text-sm font-medium text-slate-700">Logo <span
+                                    class="text-red-500">*</span></label>
+                            <div
+                                class="mt-1 flex justify-center items-center flex-col w-full h-32 px-6 pt-5 pb-6 border-2 border-slate-300 border-dashed rounded-md">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-slate-400" fill="none"
+                                    viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                </svg>
+                                <p class="text-xs text-slate-500 mt-1">Max: 3mb</p>
+                            </div>
+                        </div>
+                        <div class="col-span-2 space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-slate-700">Name <span
+                                        class="text-red-500">*</span></label>
+                                <input type="text" name="name" id="name" placeholder="/"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="entity-type" class="block text-sm font-medium text-slate-700">Legal
+                                        entity type <span class="text-red-500">*</span></label>
+                                    <select id="entity-type" name="entity-type"
+                                        class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                                        <option>Choose option</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="founding-year" class="block text-sm font-medium text-slate-700">Founding
+                                        year <span class="text-red-500">*</span></label>
+                                    <input type="text" name="founding-year" id="founding-year" placeholder="dd/mm/yyyy"
+                                        class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="md:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="business-reg-no" class="block text-sm font-medium text-slate-700">Official
+                                    Business Registration Number</label>
+                                <input type="text" name="business-reg-no" id="business-reg-no"
+                                    placeholder="xxxxxxxxxxxxxxxxxx"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="location" class="block text-sm font-medium text-slate-700">Location/Region
+                                    <span class="text-red-500">*</span></label>
+                                <input type="text" name="location" id="location" value="Vietnam"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="team-size" class="block text-sm font-medium text-slate-700">Team size <span
+                                        class="text-red-500">*</span></label>
+                                <select id="team-size" name="team-size"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                                    <option>10-20</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="licenses" class="block text-sm font-medium text-slate-700">Business
+                                    Licenses/Certifications</label>
+                                <input type="text" name="licenses" id="licenses" value="Vietnamese"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="funding-stage" class="block text-sm font-medium text-slate-700">Current
+                                    Funding Stage <span class="text-red-500">*</span></label>
+                                <select id="funding-stage" name="funding-stage"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                                    <option>Choose option</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="status" class="block text-sm font-medium text-slate-700">Status <span
+                                        class="text-red-500">*</span></label>
+                                <select id="status" name="status"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                                    <option>Choose option</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="md:col-span-3">
+                            <label for="one-liner" class="block text-sm font-medium text-slate-700">One liner <span
+                                    class="text-red-500">*</span></label>
+                            <textarea id="one-liner" name="one-liner" rows="2"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm"
+                                placeholder="Description here"></textarea>
+                        </div>
+                        <div class="md:col-span-3 grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="md:col-span-1">
+                                <label for="website" class="block text-sm font-medium text-slate-700">Website</label>
+                                <input type="text" name="website" id="website" placeholder="Link website"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                            </div>
+                            <div class="md:col-span-1">
+                                <label for="facebook" class="block text-sm font-medium text-slate-700">Facebook</label>
+                                <input type="text" name="facebook" id="facebook" placeholder="Link Facebook"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                            </div>
+                            <div class="md:col-span-1">
+                                <label for="linkedin" class="block text-sm font-medium text-slate-700">Linkedin</label>
+                                <input type="text" name="linkedin" id="linkedin" placeholder="Link Linkedin"
+                                    class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Ownership Structure -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">2. Ownership Structure</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div class="mt-6 space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700">Founder/Co-founder (eKYC-verified)
+                                <span class="text-red-500">*</span></label>
+                            <div class="mt-1 flex items-center space-x-2">
+                                <input type="text" placeholder="Name"
+                                    class="block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                                <input type="text" placeholder="Role"
+                                    class="block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                                <button type="button" class="p-2 bg-slate-100 rounded-md hover:bg-slate-200">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-600"
+                                        viewBox="0 0 20 20" fill="currentColor">
+                                        <path fill-rule="evenodd"
+                                            d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700">Equity distribution <span
+                                    class="text-red-500">*</span></label>
+                            <div class="mt-1 flex items-center space-x-2">
+                                <input type="text" placeholder="Shareholder name"
+                                    class="block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                                <input type="text" placeholder="% share"
+                                    class="block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                                <button type="button" class="p-2 bg-slate-100 rounded-md hover:bg-slate-200">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-600"
+                                        viewBox="0 0 20 20" fill="currentColor">
+                                        <path fill-rule="evenodd"
+                                            d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Business and Market Information -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">3. Business and Market information</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="industry-field" class="block text-sm font-medium text-slate-700">Industry/field
+                                <span class="text-red-500">*</span></label>
+                            <select id="industry-field" name="industry-field"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                                <option>Choose multi options</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="business-model" class="block text-sm font-medium text-slate-700">Business model
+                                <span class="text-red-500">*</span></label>
+                            <select id="business-model" name="business-model"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm">
+                                <option>Choose multi options</option>
+                            </select>
+                        </div>
+                        <div class="col-span-2">
+                            <label for="product-desc" class="block text-sm font-medium text-slate-700">Product/Service
+                                Description <span class="text-red-500">*</span></label>
+                            <textarea id="product-desc" name="product-desc" rows="3"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm"
+                                placeholder="Description here"></textarea>
+                        </div>
+                        <div class="col-span-2">
+                            <label for="target-market" class="block text-sm font-medium text-slate-700">Target market &
+                                Customer Segments <span class="text-red-500">*</span></label>
+                            <textarea id="target-market" name="target-market" rows="3"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm"
+                                placeholder="Description here"></textarea>
+                        </div>
+                        <div class="col-span-2">
+                            <label for="problem-solution"
+                                class="block text-sm font-medium text-slate-700">Problem-Solution statement <span
+                                    class="text-red-500">*</span></label>
+                            <textarea id="problem-solution" name="problem-solution" rows="3"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm focus:ring-teal-500 focus:border-teal-500 sm:text-sm"
+                                placeholder="What problem the startup solves?"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Traction & Growth Metrics -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">4. Traction & Growth Metrics</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="revenue" class="block text-sm font-medium text-slate-700">Revenue & Business
+                                Performance</label>
+                            <input type="text" name="revenue" id="revenue" placeholder="Annual Revenue, growth rate..."
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                            <p class="mt-2 text-xs text-slate-500">(Optional but useful for funding rounds)</p>
+                        </div>
+                        <div>
+                            <label for="active-users" class="block text-sm font-medium text-slate-700">Active
+                                user/Customer <span class="text-red-500">*</span></label>
+                            <input type="text" name="active-users" id="active-users"
+                                placeholder="Number of user/customer"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                        </div>
+                        <div class="col-span-2">
+                            <label for="product-readiness" class="block text-sm font-medium text-slate-700">Product
+                                readiness <span class="text-red-500">*</span></label>
+                            <select id="product-readiness" name="product-readiness"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                                <option>Choose option</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- And so on for all sections... -->
+                <!-- The following sections are abbreviated to keep the response concise but follow the same pattern -->
+
+                <!-- 5. Funding and investment data -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">5. Funding and investment data</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 6. Support document -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">6. Support document</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 7. Verification & Compliance data -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">7. Verification & Compliance data</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 8. Team & Advisory Board -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">8. Team & Advisory Board</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 9. Expectation & Goals -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">9. Expectation & Goals</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 10. Partners -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">10. Partners</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div class="mt-6">
+                        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+                            <!-- Partner Card -->
+                            <div class="relative p-2 border border-slate-200 rounded-lg">
+                                <button class="absolute top-1 right-1 text-slate-400 hover:text-slate-600">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                                    </svg>
+                                </button>
+                                <p class="text-sm font-medium mb-1">Partner 1</p>
+                                <div
+                                    class="flex justify-center items-center flex-col w-full h-24 bg-slate-50 border-2 border-slate-300 border-dashed rounded-md">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-slate-400" fill="none"
+                                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                    </svg>
+                                    <p class="text-xs text-slate-500 mt-1">Max: 3mb</p>
+                                </div>
+                            </div>
+                            <!-- Repeat Partner Card for 2, 3, 4, 5 -->
+                            <div class="relative p-2 border border-slate-200 rounded-lg">
+                                <p class="text-sm font-medium mb-1">Partner 2</p>
+                                <div
+                                    class="flex justify-center items-center flex-col w-full h-24 bg-slate-50 border-2 border-slate-300 border-dashed rounded-md">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-slate-400" fill="none"
+                                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                    </svg>
+                                    <p class="text-xs text-slate-500 mt-1">Max: 3mb</p>
+                                </div>
+                            </div>
+                            <div class="relative p-2 border border-slate-200 rounded-lg">
+                                <p class="text-sm font-medium mb-1">Partner 3</p>
+                                <div
+                                    class="flex justify-center items-center flex-col w-full h-24 bg-slate-50 border-2 border-slate-300 border-dashed rounded-md">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-slate-400" fill="none"
+                                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                    </svg>
+                                    <p class="text-xs text-slate-500 mt-1">Max: 3mb</p>
+                                </div>
+                            </div>
+                            <div class="relative p-2 border border-slate-200 rounded-lg">
+                                <p class="text-sm font-medium mb-1">Partner 4</p>
+                                <div
+                                    class="flex justify-center items-center flex-col w-full h-24 bg-slate-50 border-2 border-slate-300 border-dashed rounded-md">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-slate-400" fill="none"
+                                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                    </svg>
+                                    <p class="text-xs text-slate-500 mt-1">Max: 3mb</p>
+                                </div>
+                            </div>
+                            <div class="relative p-2 border border-slate-200 rounded-lg">
+                                <p class="text-sm font-medium mb-1">Partner 5</p>
+                                <div
+                                    class="flex justify-center items-center flex-col w-full h-24 bg-slate-50 border-2 border-slate-300 border-dashed rounded-md">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-slate-400" fill="none"
+                                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                    </svg>
+                                    <p class="text-xs text-slate-500 mt-1">Max: 3mb</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex justify-center">
+                            <button
+                                class="flex items-center space-x-2 px-4 py-2 border border-slate-300 rounded-full text-sm font-medium text-slate-700 hover:bg-slate-50">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20"
+                                    fill="currentColor">
+                                    <path fill-rule="evenodd"
+                                        d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                                <span>Add more</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. News and updates -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">11. News and updates</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 11. Agreement & Final submission -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex justify-between items-center cursor-pointer">
+                        <h3 class="text-xl font-semibold text-slate-900">11. Agreement & Final submission</h3>
+                        <svg class="w-6 h-6 text-slate-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div class="mt-6 space-y-6">
+                        <div>
+                            <label for="how-hear" class="block text-sm font-medium text-slate-700">How did you hear
+                                about HUB?</label>
+                            <select id="how-hear" name="how-hear"
+                                class="mt-1 block w-full border-slate-300 rounded-md shadow-sm sm:text-sm">
+                                <option>Choose option</option>
+                            </select>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex items-center h-5">
+                                <input id="confirm-info" name="confirm-info" type="checkbox"
+                                    class="focus:ring-teal-500 h-4 w-4 text-teal-600 border-slate-300 rounded">
+                            </div>
+                            <div class="ml-3 text-sm">
+                                <label for="confirm-info" class="font-medium text-slate-700">I confirm that all provided
+                                    information is accurate</label>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex items-center h-5">
+                                <input id="agree-terms" name="agree-terms" type="checkbox"
+                                    class="focus:ring-teal-500 h-4 w-4 text-teal-600 border-slate-300 rounded">
+                            </div>
+                            <div class="ml-3 text-sm">
+                                <label for="agree-terms" class="font-medium text-slate-700">I agree to the terms &
+                                    conditions of <a href="#" class="text-teal-600 hover:underline">Hub
+                                        Challenge</a></label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mt-10 flex justify-center items-center space-x-4">
+                <button type="button"
+                    class="px-6 py-2 border border-slate-300 bg-white text-slate-700 text-sm font-semibold rounded-lg shadow-sm hover:bg-slate-50">Save
+                    as draft</button>
+                <button type="button"
+                    class="px-6 py-2 border border-transparent bg-slate-300 text-slate-500 text-sm font-semibold rounded-lg cursor-not-allowed">Preview</button>
+                <button type="submit"
+                    class="px-8 py-2 border border-transparent bg-teal-500 text-white text-sm font-semibold rounded-lg shadow-sm hover:bg-teal-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal-500">Submit</button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Col 1: Logo & Copyright -->
+                <div class="space-y-4">
+                    <a href="#">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#14B8A6" />
+                            <path
+                                d="M12 15H17V12H12V15ZM12 28H17V25H12V28ZM23 28H28V25H23V28ZM23 15H28V12H23V15ZM15 23H12V17H15V23ZM28 23H25V17H28V23ZM17 17V20H23V17H17Z"
+                                fill="white" />
+                        </svg>
+                    </a>
+                    <p class="text-sm text-slate-500">© 2025</p>
+                </div>
+                <!-- Col 2: Key Projects -->
+                <div>
+                    <h3 class="text-sm font-semibold text-slate-900 tracking-wider uppercase">Key projects</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">Hub Challenge</a></li>
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">Academy</a></li>
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">Accelerator</a></li>
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">Launchpad</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3: Hub Ecosystem -->
+                <div>
+                    <h3 class="text-sm font-semibold text-slate-900 tracking-wider uppercase">Hub Ecosystem</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">About Hub</a></li>
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">Community</a></li>
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">For Investors</a></li>
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">Careers</a></li>
+                        <li><a href="#" class="text-base text-slate-600 hover:text-slate-900">FAQs</a></li>
+                    </ul>
+                </div>
+                <!-- Col 4: Contact -->
+                <div>
+                    <h3 class="text-sm font-semibold text-slate-900 tracking-wider uppercase">Contact</h3>
+                    <ul class="mt-4 space-y-3">
+                        <li class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 text-slate-500" xmlns="http://www.w3.org/2000/svg"
+                                fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                            </svg>
+                            <span class="ml-3 text-base text-slate-600">Tầng 3, Showtime D12 Giảng Võ, Quận Ba Đình,
+                                Vietnam</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="flex-shrink-0 h-6 w-6 text-slate-500" xmlns="http://www.w3.org/2000/svg"
+                                fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                            </svg>
+                            <span class="ml-3 text-base text-slate-600">0902053898</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="flex-shrink-0 h-6 w-6 text-slate-500" xmlns="http://www.w3.org/2000/svg"
+                                fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                            </svg>
+                            <span class="ml-3 text-base text-slate-600">global@1hub.network</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-slate-200 pt-8 md:flex md:items-center md:justify-between">
+                <div class="flex space-x-6 md:order-2">
+                    <a href="#" class="text-sm text-slate-500 hover:text-slate-600">Privacy Policy</a>
+                    <a href="#" class="text-sm text-slate-500 hover:text-slate-600">Terms of Conditions</a>
+                </div>
+                <p class="mt-8 text-sm text-slate-500 md:mt-0 md:order-1">Reflect App, LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

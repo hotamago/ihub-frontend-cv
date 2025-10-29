@@ -1,0 +1,1966 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "blog": "Blog",
+    "projects": "Projects",
+    "practiceSpeaking": "Practice Speaking",
+    "progress": "Progress",
+    "aboutHub": "About HUB",
+    "hubChallenge": "HUB Challenge",
+    "forStartups": "For Startups",
+    "community": "Community",
+    "forInvestors": "For Investors",
+    "mobile": {
+      "toggleMenu": "Toggle navigation menu",
+      "closeMenu": "Close navigation menu"
+    },
+    "communityDropdown": {
+      "hubAcademy": "HUB Academy",
+      "hubAcademyDescription": "Startup knowledge & skills",
+      "hubAccelerator": "HUB Accelerator",
+      "hubAcceleratorDescription": "Growth-stage startup support",
+      "launchHub": "LaunchHUB",
+      "launchHubDescription": "Global startup gateway",
+      "cofounderMatching": "Co-founder matching",
+      "cofounderMatchingDescription": "Find your perfect co-founder"
+    },
+    "investorsDropdown": {
+      "eventsCompetition": "Events & Competition",
+      "eventsCompetitionDescription": "Networking & startup competitions",
+      "networkShowcase": "Network showcase",
+      "networkShowcaseDescription": "Discover verified startups",
+      "news": "News",
+      "newsDescription": "Latest updates & insights"
+    },
+    "brand": {
+      "name": "1HUB"
+    }
+  },
+  "buttons": {
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "contact": "Contact Us",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "viewAll": "View All",
+    "download": "Download"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "warning": "Warning",
+    "info": "Information",
+    "confirm": "Confirm",
+    "noData": "No data available",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "language": "Language",
+    "close": "Close",
+    "theme": {
+      "label": "Theme",
+      "toggle": "Toggle theme",
+      "light": "Light",
+      "dark": "Dark",
+      "green-hacker": "Green Hacker"
+    },
+    "settings": "Settings",
+    "cancel": "Cancel",
+    "create": "Create",
+    "update": "Update",
+    "edit": "Edit",
+    "save": "Save",
+    "saving": "Saving...",
+    "updating": "Updating...",
+    "upload": "Upload",
+    "uploading": "Uploading...",
+    "addMore": "Add more",
+    "showMore": "Show more",
+    "present": "Present",
+    "profileUpdated": "Profile updated successfully",
+    "passwordUpdated": "Password updated successfully",
+    "avatarUpdated": "Avatar updated successfully",
+    "coverPhotoUpdated": "Cover photo updated successfully",
+    "experienceSaved": "Experience saved successfully",
+    "educationSaved": "Education saved successfully",
+    "certificationSaved": "Certification saved successfully",
+    "errorLoadingProfile": "Error loading profile",
+    "errorUpdatingProfile": "Error updating profile",
+    "errorUpdatingPassword": "Error updating password",
+    "errorUpdatingAvatar": "Error updating avatar",
+    "errorUpdatingCoverPhoto": "Error updating cover photo",
+    "errorSavingExperience": "Error saving experience",
+    "errorSavingEducation": "Error saving education",
+    "errorSavingCertification": "Error saving certification",
+    "updatingProfile": "Updating profile...",
+    "updatingPassword": "Updating password...",
+    "uploadingAvatar": "Uploading avatar...",
+    "uploadingCoverPhoto": "Uploading cover photo...",
+    "savingExperience": "Saving experience...",
+    "savingEducation": "Saving education...",
+    "savingCertification": "Saving certification...",
+    "savingHonorReward": "Saving honor & reward...",
+    "honorRewardSaved": "Honor & reward saved successfully",
+    "errorSavingHonorReward": "Error saving honor & reward",
+    "removingHonorReward": "Removing honor & reward...",
+    "honorRewardRemoved": "Honor & reward removed successfully",
+    "errorRemovingHonorReward": "Error removing honor & reward",
+    "removingCertification": "Removing certification...",
+    "certificationRemoved": "Certification removed successfully",
+    "errorRemovingCertification": "Error removing certification",
+    "removingExperience": "Removing experience...",
+    "experienceRemoved": "Experience removed successfully",
+    "errorRemovingExperience": "Error removing experience",
+    "removingEducation": "Removing education...",
+    "educationRemoved": "Education removed successfully",
+    "errorRemovingEducation": "Error removing education",
+    "retry": "Retry",
+    "yes": "Yes",
+    "no": "No",
+    "delete": "Delete",
+    "deleteUser": "Delete User",
+    "deleteUserWarning": "Are you sure you want to delete this user? This action cannot be undone.",
+    "deletingUser": "Deleting user...",
+    "userDeleted": "User deleted successfully",
+    "errorDeletingUser": "Error deleting user",
+    "remove": "Remove"
+  },
+  "profile": {
+    "account": "Account",
+    "courses": "Courses",
+    "events": "Events",
+    "settings": "Settings",
+    "changeCoverPhoto": "Change cover photo",
+    "createFounderProfile": "Create founder profile",
+    "personalInformation": "Personal information",
+    "userCorner": "User Corner",
+    "password": "Password",
+    "changePassword": "Change password",
+    "latestChange": "Latest change",
+    "dob": "DOB",
+    "phoneNumber": "Phone number",
+    "email": "Email",
+    "username": "User name",
+    "location": "Location/Region",
+    "experience": "Experience",
+    "education": "Education",
+    "certifications": "Licenses & certifications",
+    "fullName": "Full Name",
+    "title": "Title",
+    "dateOfBirth": "Date of Birth",
+    "region": "Region",
+    "jobTitle": "Job Title",
+    "company": "Company",
+    "role": "Role",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "currentPosition": "Current position",
+    "companyLogo": "Company Logo",
+    "institution": "Institution",
+    "university": "University",
+    "major": "Major",
+    "degree": "Degree",
+    "currentEducation": "Current education",
+    "institutionLogo": "Institution Logo",
+    "certificationName": "Certification Name",
+    "issuingAuthority": "Issuing Authority",
+    "issueDate": "Issue Date",
+    "credentialId": "Credential ID",
+    "authorityLogo": "Authority Logo",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "editPersonalInfo": "Edit Personal Information",
+    "editExperience": "Edit Experience",
+    "addExperience": "Add Experience",
+    "editEducation": "Edit Education",
+    "addEducation": "Add Education",
+    "editCertification": "Edit Certification",
+    "addCertification": "Add Certification",
+    "changeAvatar": "Change Avatar",
+    "editUserCorner": "Edit User Corner",
+    "avatarPreview": "Avatar Preview",
+    "coverPhotoPreview": "Cover Photo Preview",
+    "socialLinks": "Social Links",
+    "website": "Website",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "academicInfo": "Academic Information",
+    "hubInfo": "Hub Information",
+    "currentlyAtUniversity": "Currently at University",
+    "isHubMember": "Hub Member",
+    "club": "Club",
+    "enterWebsite": "Enter website URL",
+    "enterFacebook": "Enter Facebook URL",
+    "enterLinkedin": "Enter LinkedIn URL",
+    "enterUniversity": "Enter university name",
+    "enterClub": "Enter club name",
+    "enterRole": "Enter role",
+    "chooseOption": "Choose option",
+    "clickToUpload": "Click to upload",
+    "avatarUploadHint": "Upload a profile picture (JPG, PNG, max 5MB)",
+    "coverPhotoUploadHint": "Upload a cover photo (JPG, PNG, max 10MB)",
+    "enterFullName": "Enter your full name",
+    "enterTitle": "Enter your title",
+    "enterPhoneNumber": "Enter your phone number",
+    "enterLocation": "Enter your location",
+    "enterRegion": "Enter your region",
+    "enterJobTitle": "Enter job title",
+    "enterCompany": "Enter company name",
+    "enterLogoUrl": "Enter logo URL",
+    "enterInstitution": "Enter institution name",
+    "enterMajor": "Enter major/field of study",
+    "enterDegree": "Enter degree",
+    "enterCertificationName": "Enter certification name",
+    "enterIssuingAuthority": "Enter issuing authority",
+    "enterCredentialId": "Enter credential ID",
+    "enterEmail": "Enter your email",
+    "enterUsername": "Enter your username",
+    "enterCurrentPassword": "Enter your current password",
+    "enterNewPassword": "Enter your new password",
+    "confirmNewPassword": "Confirm your new password",
+    "passwordValidationError": "Passwords must match and be at least 8 characters long",
+    "issued": "Issued",
+    "uploadAvatar": "Upload Avatar",
+    "uploadCoverPhoto": "Upload Cover Photo",
+    "honorsRewards": "Honors & Rewards",
+    "honorTitle": "Honor Title",
+    "issuer": "Issuer",
+    "enterHonorTitle": "Enter honor title",
+    "enterIssuer": "Enter issuer name",
+    "editHonorReward": "Edit Honor & Reward",
+    "addHonorReward": "Add Honor & Reward",
+    "noHonorsRewards": "No honors or rewards yet",
+    "noCertifications": "No certifications yet",
+    "noExperience": "No experience yet",
+    "noEducation": "No education yet",
+    "cvUpload": "CV Upload",
+    "cvFile": "CV File",
+    "uploadCvText": "Upload CV",
+    "uploadCvDescription": "Upload your CV or resume (PDF, max 10MB)"
+  },
+  "dashboard": {
+    "competitionManagement": {
+      "recentCompetitions": "Recent Competitions",
+      "participants": "Participants",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "viewAll": "View All",
+        "manageCategories": "Manage Categories",
+        "addCompetition": "Add Competition"
+      },
+      "quickActions": "Quick Actions",
+      "title": "Competition Management",
+      "viewAll": "View All",
+      "noCompetitions": "No competitions found",
+      "status": {
+        "upcoming": "Upcoming",
+        "active": "Active",
+        "completed": "Completed",
+        "draft": "Draft"
+      }
+    },
+    "newsManagement": {
+      "recentNews": "Recent News",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "viewAll": "View All",
+        "manageCategories": "Manage Categories",
+        "addArticle": "Add Article"
+      },
+      "quickActions": "Quick Actions",
+      "title": "News Management",
+      "viewAll": "View All",
+      "noNews": "No news found",
+      "status": {
+        "published": "Published",
+        "draft": "Draft",
+        "archived": "Archived"
+      }
+    },
+    "eventManagement": {
+      "recentEvents": "Recent Events",
+      "participants": "Participants",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "viewAll": "View All",
+        "manageCategories": "Manage Categories",
+        "addEvent": "Add Event"
+      },
+      "quickActions": "Quick Actions",
+      "title": "Event Management",
+      "viewAll": "View All",
+      "noEvents": "No events found",
+      "status": {
+        "upcoming": "Upcoming",
+        "active": "Active",
+        "completed": "Completed",
+        "draft": "Draft"
+      }
+    },
+    "userManagement": {
+      "recentUsers": "Recent Users",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "addUser": "Add User",
+        "viewAll": "View All",
+        "manageRoles": "Manage Roles",
+        "export": "Export Users"
+      },
+      "quickActions": "Quick Actions",
+      "title": "User Management",
+      "viewAll": "View All",
+      "noUsers": "No users found",
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "pending": "Pending"
+      }
+    },
+    "pageContextManagement": {
+      "recentPages": "Recent Pages",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "addPage": "Add Page",
+        "viewAll": "View All",
+        "manageTemplates": "Manage Templates",
+        "preview": "Preview"
+      },
+      "quickActions": "Quick Actions",
+      "title": "Page Context Management",
+      "viewAll": "View All",
+      "lastModified": "Last Modified"
+    },
+    "statistics": {
+      "totalUsers": "Total Users",
+      "totalNews": "Total News",
+      "totalEvents": "Total Events",
+      "totalCompetitions": "Total Competitions",
+      "activeUsers": "Active Users",
+      "publishedNews": "Published News",
+      "upcomingEvents": "Upcoming Events",
+      "ongoingCompetitions": "Ongoing Competitions"
+    },
+    "competitions": {
+      "title": "Competition Management",
+      "subtitle": "Manage and monitor all competitions",
+      "actions": {
+        "addCompetition": "Add Competition",
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "filters": {
+        "searchPlaceholder": "Search competitions...",
+        "categoryPlaceholder": "All Categories",
+        "statusPlaceholder": "All Status",
+        "phasePlaceholder": "All Phases",
+        "difficultyPlaceholder": "All Difficulties"
+      },
+      "table": {
+        "id": "ID",
+        "title": "Title",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "status": "Status",
+        "participants": "Participants",
+        "phase": "Phase",
+        "actions": "Actions",
+        "published": "Published",
+        "type": "Type"
+      },
+      "status": {
+        "published": "Published",
+        "draft": "Draft",
+        "upcoming": "Upcoming",
+        "registration": "Registration",
+        "active": "Active",
+        "judging": "Judging",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      },
+      "dialog": {
+        "createTitle": "Create New Competition",
+        "editTitle": "Edit Competition",
+        "viewTitle": "Competition Details"
+      },
+      "form": {
+        "title": "Title",
+        "titlePlaceholder": "Enter competition title",
+        "category": "Category",
+        "categoryPlaceholder": "Select category",
+        "thumbnail": "Thumbnail",
+        "chooseThumbnail": "Choose thumbnail",
+        "thumbnailHelp": "Upload a thumbnail image (JPG, PNG, max 2MB)",
+        "startDate": "Start Date",
+        "startDatePlaceholder": "Select start date",
+        "endDate": "End Date",
+        "endDatePlaceholder": "Select end date",
+        "phase": "Phase",
+        "phasePlaceholder": "Select phase",
+        "description": "Description",
+        "descriptionPlaceholder": "Enter competition description",
+        "tags": "Tags",
+        "tagsPlaceholder": "Enter tags separated by commas",
+        "tagsHelp": "Add relevant tags to help users find this competition",
+        "publish": "Publish",
+        "basicInfo": "Basic Information",
+        "subtitle": "Subtitle",
+        "subtitlePlaceholder": "Enter subtitle",
+        "shortDescription": "Short Description",
+        "shortDescriptionPlaceholder": "Enter a brief description",
+        "media": "Media",
+        "heroImage": "Hero Image",
+        "chooseHeroImage": "Choose hero image",
+        "heroImageHelp": "Upload a hero image (JPG, PNG, max 5MB)",
+        "competitionDetails": "Competition Details",
+        "difficulty": "Difficulty",
+        "difficultyPlaceholder": "Select difficulty level",
+        "status": "Status",
+        "statusPlaceholder": "Select status",
+        "isOnline": "Is Online",
+        "isOnlineLabel": "This is an online competition",
+        "dates": "Important Dates",
+        "registrationStartDate": "Registration Start Date",
+        "registrationStartDatePlaceholder": "Select registration start date",
+        "registrationEndDate": "Registration End Date",
+        "registrationEndDatePlaceholder": "Select registration end date",
+        "submissionDeadline": "Submission Deadline",
+        "submissionDeadlinePlaceholder": "Select submission deadline",
+        "settings": "Settings",
+        "featured": "Featured",
+        "mediaContent": "Media Content",
+        "video": "Video",
+        "videoPlaceholder": "Enter video URL",
+        "gallery": "Gallery",
+        "chooseImages": "Choose images",
+        "galleryHelp": "Upload gallery images (JPG, PNG, max 5MB each)",
+        "prizes": "Prizes",
+        "prize": "Prize",
+        "prizeTitle": "Prize Title",
+        "prizeTitlePlaceholder": "Enter prize title",
+        "prizeAmount": "Prize Amount",
+        "prizeAmountPlaceholder": "Enter prize amount",
+        "prizeType": "Prize Type",
+        "prizeTypePlaceholder": "Select prize type",
+        "prizeOrder": "Prize Order",
+        "prizeDescription": "Prize Description",
+        "prizeDescriptionPlaceholder": "Enter prize description",
+        "addPrize": "Add Prize",
+        "timeline": "Timeline",
+        "timelineItem": "Timeline Item",
+        "timelineDate": "Date",
+        "timelineDatePlaceholder": "Select date",
+        "timelineTime": "Time",
+        "timelineTimePlaceholder": "Select time",
+        "timelineTitle": "Title",
+        "timelineTitlePlaceholder": "Enter timeline title",
+        "timelineVariant": "Variant",
+        "timelineVariantPlaceholder": "Select variant",
+        "timelineDescription": "Description",
+        "timelineDescriptionPlaceholder": "Enter timeline description",
+        "addTimelineItem": "Add Timeline Item",
+        "additionalInfo": "Additional Information",
+        "requirements": "Requirements",
+        "requirementsPlaceholder": "Enter competition requirements",
+        "rules": "Rules",
+        "rulesPlaceholder": "Enter competition rules",
+        "judging": "Judging Criteria",
+        "judgingPlaceholder": "Enter judging criteria",
+        "eligibility": "Eligibility",
+        "eligibilityPlaceholder": "Enter eligibility criteria",
+        "locationContact": "Location & Contact",
+        "location": "Location",
+        "locationPlaceholder": "Enter location",
+        "venue": "Venue",
+        "venuePlaceholder": "Enter venue details",
+        "contactEmail": "Contact Email",
+        "contactEmailPlaceholder": "Enter contact email",
+        "contactPhone": "Contact Phone",
+        "contactPhonePlaceholder": "Enter contact phone",
+        "contactWebsite": "Contact Website",
+        "contactWebsitePlaceholder": "Enter contact website",
+        "teamOrganizer": "Team & Organizer",
+        "teamSizeMin": "Min Team Size",
+        "teamSizeMax": "Max Team Size",
+        "organizerName": "Organizer Name",
+        "organizerNamePlaceholder": "Enter organizer name",
+        "organizerLogo": "Organizer Logo",
+        "chooseOrganizerLogo": "Choose organizer logo",
+        "organizerLogoHelp": "Upload organizer logo (JPG, PNG, max 2MB)",
+        "organizerDescription": "Organizer Description",
+        "organizerDescriptionPlaceholder": "Enter organizer description",
+        "organizerWebsite": "Organizer Website",
+        "organizerWebsitePlaceholder": "Enter organizer website",
+        "sponsors": "Sponsors",
+        "sponsor": "Sponsor",
+        "sponsorName": "Sponsor Name",
+        "sponsorNamePlaceholder": "Enter sponsor name",
+        "sponsorTier": "Sponsor Tier",
+        "sponsorTierPlaceholder": "Select sponsor tier",
+        "sponsorLogo": "Sponsor Logo",
+        "chooseSponsorLogo": "Choose sponsor logo",
+        "sponsorUrl": "Sponsor URL",
+        "sponsorUrlPlaceholder": "Enter sponsor URL",
+        "addSponsor": "Add Sponsor",
+        "partners": "Partners",
+        "partner": "Partner",
+        "partnerName": "Partner Name",
+        "partnerNamePlaceholder": "Enter partner name",
+        "partnerLogo": "Partner Logo",
+        "choosePartnerLogo": "Choose partner logo",
+        "partnerUrl": "Partner URL",
+        "partnerUrlPlaceholder": "Enter partner URL",
+        "partnerDescription": "Partner Description",
+        "partnerDescriptionPlaceholder": "Enter partner description",
+        "addPartner": "Add Partner",
+        "seoMeta": "SEO Meta",
+        "metaTitle": "Meta Title",
+        "metaTitlePlaceholder": "Enter meta title",
+        "metaDescription": "Meta Description",
+        "metaDescriptionPlaceholder": "Enter meta description",
+        "metaKeywords": "Meta Keywords",
+        "metaKeywordsPlaceholder": "Enter meta keywords"
+      },
+      "details": {
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "description": "Description",
+        "tags": "Tags",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+        "basicInfo": "Basic Information",
+        "shortDescription": "Short Description",
+        "dates": "Important Dates",
+        "registrationStartDate": "Registration Start Date",
+        "registrationEndDate": "Registration End Date",
+        "submissionDeadline": "Submission Deadline",
+        "additionalInfo": "Additional Information",
+        "location": "Location",
+        "venue": "Venue",
+        "teamSize": "Team Size",
+        "participants": "Participants",
+        "requirements": "Requirements",
+        "rules": "Rules",
+        "judging": "Judging Criteria",
+        "eligibility": "Eligibility",
+        "timestamps": "Timestamps"
+      },
+      "phases": {
+        "registration": "Registration",
+        "submission": "Submission",
+        "judging": "Judging",
+        "finished": "Finished",
+        "unknown": "Unknown"
+      },
+      "categories": {
+        "hackathon": "Hackathon",
+        "coding": "Coding",
+        "innovation": "Innovation",
+        "business": "Business",
+        "design": "Design",
+        "ai": "AI/ML",
+        "mobile": "Mobile",
+        "web": "Web Development"
+      },
+      "errors": {
+        "loadFailed": "Failed to load competitions",
+        "deleteFailed": "Failed to delete competition",
+        "saveFailed": "Failed to save competition"
+      },
+      "confirm": {
+        "deleteMessage": "Are you sure you want to delete this competition?",
+        "deleteTitle": "Delete Competition"
+      },
+      "messages": {
+        "deleted": "Competition deleted successfully",
+        "created": "Competition created successfully",
+        "updated": "Competition updated successfully"
+      },
+      "validation": {
+        "titleRequired": "Title is required",
+        "categoryRequired": "Category is required",
+        "startDateRequired": "Start date is required",
+        "endDateRequired": "End date is required",
+        "endDateAfterStart": "End date must be after start date",
+        "phaseRequired": "Phase is required",
+        "descriptionRequired": "Description is required",
+        "heroImageRequired": "Hero image is required",
+        "statusRequired": "Status is required"
+      },
+      "empty": {
+        "title": "No Competitions Found",
+        "description": "There are no competitions to display at the moment."
+      },
+      "difficulty": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "expert": "Expert"
+      },
+      "prizeTypes": {
+        "main": "Main Prize",
+        "special": "Special Prize",
+        "participation": "Participation Prize"
+      },
+      "timelineVariants": {
+        "default": "Default",
+        "success": "Success",
+        "warning": "Warning",
+        "error": "Error",
+        "info": "Info"
+      },
+      "sponsorTiers": {
+        "platinum": "Platinum",
+        "gold": "Gold",
+        "silver": "Silver",
+        "bronze": "Bronze",
+        "partner": "Partner"
+      },
+      "online": "Online",
+      "offline": "Offline",
+      "featured": "Featured"
+    },
+    "events": {
+      "title": "Event Management",
+      "subtitle": "Manage and monitor all events",
+      "actions": {
+        "addEvent": "Add Event",
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "filters": {
+        "searchPlaceholder": "Search events...",
+        "categoryPlaceholder": "All Categories",
+        "statusPlaceholder": "All Status",
+        "typePlaceholder": "All Types"
+      },
+      "table": {
+        "id": "ID",
+        "title": "Title",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "status": "Status",
+        "participants": "Participants",
+        "actions": "Actions"
+      },
+      "status": {
+        "published": "Published",
+        "draft": "Draft"
+      },
+      "dialog": {
+        "createTitle": "Create New Event",
+        "editTitle": "Edit Event",
+        "viewTitle": "Event Details"
+      },
+      "form": {
+        "title": "Title",
+        "titlePlaceholder": "Enter event title",
+        "category": "Category",
+        "categoryPlaceholder": "Select category",
+        "thumbnail": "Thumbnail",
+        "chooseThumbnail": "Choose thumbnail",
+        "thumbnailHelp": "Upload a thumbnail image (JPG, PNG, max 2MB)",
+        "startDate": "Start Date",
+        "startDatePlaceholder": "Select start date",
+        "endDate": "End Date",
+        "endDatePlaceholder": "Select end date",
+        "description": "Description",
+        "descriptionPlaceholder": "Enter event description",
+        "tags": "Tags",
+        "tagsPlaceholder": "Enter tags separated by commas",
+        "tagsHelp": "Add relevant tags to help users find this event",
+        "publish": "Publish",
+        "basicInfo": "Basic Information",
+        "removeThumbnail": "Remove Thumbnail",
+        "dateTime": "Date & Time",
+        "content": "Content",
+        "descriptionHelp": "Provide a detailed description of the event",
+        "settings": "Settings",
+        "publishHelp": "Publish this event to make it visible to users"
+      },
+      "details": {
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "description": "Description",
+        "tags": "Tags",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+        "dateTime": "Date & Time",
+        "metadata": "Metadata",
+        "createdBy": "Created By"
+      },
+      "types": {
+        "event": "Event",
+        "competition": "Competition",
+        "workshop": "Workshop"
+      },
+      "categories": {
+        "technology": "Technology",
+        "business": "Business",
+        "startup": "Startup",
+        "innovation": "Innovation",
+        "competition": "Competition"
+      },
+      "errors": {
+        "loadFailed": "Failed to load events",
+        "deleteFailed": "Failed to delete event",
+        "saveFailed": "Failed to save event"
+      },
+      "confirm": {
+        "deleteMessage": "Are you sure you want to delete this event?",
+        "deleteTitle": "Delete Event"
+      },
+      "messages": {
+        "deleted": "Event deleted successfully",
+        "created": "Event created successfully",
+        "updated": "Event updated successfully"
+      },
+      "validation": {
+        "titleRequired": "Title is required",
+        "categoryRequired": "Category is required",
+        "startDateRequired": "Start date is required",
+        "endDateRequired": "End date is required",
+        "endDateAfterStart": "End date must be after start date",
+        "descriptionRequired": "Description is required"
+      },
+      "empty": {
+        "title": "No Events Found",
+        "description": "There are no events to display at the moment."
+      }
+    },
+    "title": "Dashboard",
+    "subtitle": "Welcome to your admin dashboard",
+    "actions": {
+      "refresh": "Refresh"
+    },
+    "stats": {
+      "users": {
+        "title": "Total Users"
+      },
+      "news": {
+        "title": "Total News"
+      },
+      "competitions": {
+        "title": "Total Competitions"
+      },
+      "pages": {
+        "title": "Total Pages"
+      }
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "addUser": {
+        "title": "Add User",
+        "description": "Create a new user account"
+      },
+      "addNews": {
+        "title": "Add News",
+        "description": "Publish a new article"
+      },
+      "addCompetition": {
+        "title": "Add Competition",
+        "description": "Create a new competition"
+      },
+      "managePages": {
+        "title": "Manage Pages",
+        "description": "Edit website pages"
+      },
+      "addEvent": {
+        "title": "Add Event",
+        "description": "Create a new event"
+      },
+      "addStartup": {
+        "title": "Add Startup",
+        "description": "Add a startup profile"
+      },
+      "addAcademy": {
+        "title": "Add Academy",
+        "description": "Create academy content"
+      },
+      "addWebsite": {
+        "title": "Add Website",
+        "description": "Manage website content"
+      }
+    },
+    "errors": {
+      "loadStatsFailed": "Failed to load dashboard statistics"
+    },
+    "news": {
+      "title": "News Management",
+      "subtitle": "Manage and publish news articles",
+      "actions": {
+        "addNews": "Add News",
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "filters": {
+        "searchPlaceholder": "Search news...",
+        "categoryPlaceholder": "All Categories",
+        "statusPlaceholder": "All Status"
+      },
+      "table": {
+        "id": "ID",
+        "title": "Title",
+        "status": "Status",
+        "likes": "Likes",
+        "comments": "Comments",
+        "createdAt": "Created At",
+        "actions": "Actions"
+      },
+      "status": {
+        "published": "Published",
+        "draft": "Draft"
+      },
+      "dialog": {
+        "createTitle": "Create New Article",
+        "editTitle": "Edit Article",
+        "viewTitle": "Article Details"
+      },
+      "form": {
+        "title": "Title",
+        "titlePlaceholder": "Enter article title",
+        "category": "Category",
+        "categoryPlaceholder": "Select category",
+        "thumbnail": "Thumbnail",
+        "chooseThumbnail": "Choose thumbnail",
+        "thumbnailHelp": "Upload a thumbnail image (JPG, PNG, max 2MB)",
+        "content": "Content",
+        "contentPlaceholder": "Enter article content",
+        "tags": "Tags",
+        "tagsPlaceholder": "Enter tags separated by commas",
+        "tagsHelp": "Add relevant tags to help users find this article",
+        "publish": "Publish"
+      },
+      "details": {
+        "content": "Content",
+        "tags": "Tags",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At"
+      },
+      "categories": {
+        "technology": "Technology",
+        "business": "Business",
+        "startup": "Startup",
+        "innovation": "Innovation"
+      },
+      "errors": {
+        "loadFailed": "Failed to load news",
+        "deleteFailed": "Failed to delete article",
+        "saveFailed": "Failed to save article"
+      },
+      "confirm": {
+        "deleteMessage": "Are you sure you want to delete this article?",
+        "deleteTitle": "Delete Article"
+      },
+      "messages": {
+        "deleted": "Article deleted successfully",
+        "created": "Article created successfully",
+        "updated": "Article updated successfully"
+      },
+      "validation": {
+        "titleRequired": "Title is required",
+        "categoryRequired": "Category is required",
+        "contentRequired": "Content is required"
+      },
+      "empty": {
+        "title": "No Articles Found",
+        "description": "There are no articles to display at the moment."
+      }
+    },
+    "users": {
+      "title": "User Management",
+      "subtitle": "Manage system users and their permissions",
+      "actions": {
+        "addUser": "Add User",
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete",
+        "refresh": "Refresh",
+        "viewProfile": "View Profile"
+      },
+      "filters": {
+        "searchPlaceholder": "Search users by email...",
+        "statusPlaceholder": "Filter by status",
+        "permissionPlaceholder": "Filter by permission",
+        "permission": "Permission",
+        "clear": "Clear Filters"
+      },
+      "table": {
+        "id": "ID",
+        "email": "Email",
+        "permission": "Permission",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+        "actions": {
+          "view": "View",
+          "edit": "Edit",
+          "generateToken": "Generate Token",
+          "delete": "Delete"
+        },
+        "title": "Users",
+        "bulkUpdate": "Bulk Update Permissions",
+        "noEmail": "No email",
+        "googleAuth": "Google Authentication",
+        "facebookAuth": "Facebook Authentication",
+        "emailAuth": "Email Authentication",
+        "columns": {
+          "id": "ID",
+          "email": "Email",
+          "authMethod": "Auth Method",
+          "permission": "Permission",
+          "createdDate": "Created Date",
+          "actions": "Actions"
+        }
+      },
+      "dialog": {
+        "createTitle": "Create New User",
+        "editTitle": "Edit User",
+        "viewTitle": "User Details"
+      },
+      "form": {
+        "email": "Email",
+        "emailPlaceholder": "Enter email address",
+        "password": "Password",
+        "passwordPlaceholder": "Enter password",
+        "permission": "Permission",
+        "permissionPlaceholder": "Select permission level",
+        "info": "User Information",
+        "infoPlaceholder": "Enter user information",
+        "basicInfo": "Basic Information",
+        "personalInfo": "Personal Information",
+        "name": "Name",
+        "namePlaceholder": "Enter full name",
+        "phone": "Phone",
+        "phonePlaceholder": "Enter phone number",
+        "location": "Location",
+        "locationPlaceholder": "Enter location",
+        "title": "Title",
+        "titlePlaceholder": "Enter job title",
+        "newPassword": "New Password",
+        "newPasswordPlaceholder": "Enter new password",
+        "confirmPassword": "Confirm Password",
+        "confirmPasswordPlaceholder": "Confirm new password",
+        "passwordDescription": "Leave blank to keep current password"
+      },
+      "details": {
+        "id": "ID",
+        "email": "Email",
+        "permission": "Permission",
+        "createdAt": "Created At",
+        "updatedAt": "Updated At",
+        "info": "Information",
+        "basicInfo": "Basic Information",
+        "timestamps": "Timestamps",
+        "personalInfo": "Personal Information",
+        "authMethod": "Authentication Method",
+        "name": "Name",
+        "phone": "Phone",
+        "location": "Location",
+        "title": "Title"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "permissions": {
+        "admin": "Administrator",
+        "moderator": "Moderator",
+        "user": "User",
+        "unknown": "Unknown",
+        "none": "None",
+        "basic": "Basic",
+        "news": "News Management",
+        "events": "Events Management",
+        "startups": "Startups Management"
+      },
+      "errors": {
+        "loadFailed": "Failed to load users",
+        "saveFailed": "Failed to save user",
+        "tokenGenerationFailed": "Failed to generate token",
+        "deleteFailed": "Failed to delete user",
+        "bulkPermissionFailed": "Failed to update permissions",
+        "loadUserFailed": "Failed to load user details",
+        "updateFailed": "Failed to update user",
+        "passwordMismatch": "Passwords do not match",
+        "tokenCopyFailed": "Failed to copy token"
+      },
+      "confirm": {
+        "deleteMessage": "Are you sure you want to delete this user?",
+        "deleteTitle": "Delete User",
+        "delete": "Delete User"
+      },
+      "messages": {
+        "deleted": "User deleted successfully",
+        "created": "User created successfully",
+        "updated": "User updated successfully"
+      },
+      "validation": {
+        "emailRequired": "Email is required",
+        "emailInvalid": "Invalid email format",
+        "passwordRequired": "Password is required",
+        "permissionRequired": "Permission is required"
+      },
+      "empty": {
+        "title": "No Users Found",
+        "description": "There are no users to display at the moment."
+      },
+      "stats": {
+        "totalUsers": {
+          "title": "Total Users"
+        },
+        "emailUsers": {
+          "title": "Email Users"
+        },
+        "googleUsers": {
+          "title": "Google Users"
+        },
+        "adminUsers": {
+          "title": "Admin Users"
+        }
+      },
+      "search": {
+        "placeholder": "Search users by email..."
+      },
+      "modals": {
+        "create": {
+          "title": "Create New User",
+          "description": "Add a new user to the system"
+        },
+        "view": {
+          "title": "User Details"
+        },
+        "edit": {
+          "title": "Edit User"
+        },
+        "token": {
+          "title": "Generated Token",
+          "description": "This token can be used for API authentication",
+          "copy": "Copy Token",
+          "expiresIn": "Expires In",
+          "userId": "User ID"
+        },
+        "bulkPermission": {
+          "title": "Bulk Update Permissions",
+          "description": "Update permissions for selected users",
+          "selectPermission": "Select Permission",
+          "apply": "Apply Changes"
+        }
+      },
+      "success": {
+        "tokenGenerated": "Token generated successfully",
+        "userDeleted": "User deleted successfully",
+        "bulkPermissionUpdated": "Permissions updated successfully",
+        "userUpdated": "User updated successfully",
+        "tokenCopied": "Token copied to clipboard"
+      }
+    },
+    "academyManagement": {
+      "recentContent": "Recent Content",
+      "noContent": "No content found",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "addCourse": "Add Course",
+        "viewAll": "View All",
+        "manageCategories": "Manage Categories"
+      },
+      "quickActions": "Quick Actions",
+      "title": "Academy Management",
+      "viewAll": "View All"
+    },
+    "startupManagement": {
+      "recentProfiles": "Recent Profiles",
+      "noProfiles": "No profiles found",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "addProfile": "Add Profile",
+        "viewAll": "View All",
+        "manageCategories": "Manage Categories"
+      },
+      "quickActions": "Quick Actions",
+      "title": "Startup Management",
+      "viewAll": "View All"
+    },
+    "websiteManagement": {
+      "recentPages": "Recent Pages",
+      "noContent": "No content found",
+      "actions": {
+        "edit": "Edit",
+        "view": "View",
+        "addPage": "Add Page",
+        "viewAll": "View All",
+        "manageSettings": "Manage Settings"
+      },
+      "quickActions": "Quick Actions",
+      "title": "Website Management",
+      "viewAll": "View All"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to your account",
+      "email": "Email",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot your password?",
+      "signIn": "Sign In",
+      "or": "Or",
+      "continueWithGoogle": "Continue with Google",
+      "continueWithFacebook": "Continue with Facebook",
+      "dontHaveAccount": "Don't have an account?",
+      "signUp": "Sign up",
+      "errors": {
+        "invalidCredentials": "Invalid email or password",
+        "emailRequired": "Email is required",
+        "passwordRequired": "Password is required",
+        "networkError": "Network error. Please try again."
+      },
+      "loginButton": "Sign In",
+      "emailLabel": "Email Address",
+      "passwordLabel": "Password",
+      "noAccountPrompt": "Don't have an account?",
+      "registerNow": "Sign up now",
+      "validation": {
+        "emailRequired": "Email is required",
+        "emailValid": "Please enter a valid email address",
+        "passwordRequired": "Password is required",
+        "passwordMinLength": "Password must be at least 8 characters"
+      },
+      "successMessage": "Login successful",
+      "failedMessage": "Login failed",
+      "errorMessage": "An error occurred during login"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Sign up for a new account",
+      "fullName": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "agreeToTerms": "I agree to the",
+      "termsOfService": "Terms of Service",
+      "and": "and",
+      "privacyPolicy": "Privacy Policy",
+      "signUp": "Sign Up",
+      "or": "Or",
+      "continueWithGoogle": "Continue with Google",
+      "continueWithFacebook": "Continue with Facebook",
+      "alreadyHaveAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "errors": {
+        "passwordsDoNotMatch": "Passwords do not match",
+        "emailRequired": "Email is required",
+        "passwordRequired": "Password is required",
+        "fullNameRequired": "Full name is required",
+        "termsRequired": "You must agree to the terms",
+        "networkError": "Network error. Please try again.",
+        "cvUploadFailed": "Failed to upload CV",
+        "registrationFailed": "Registration failed",
+        "unexpected": "An unexpected error occurred"
+      },
+      "fields": {
+        "email": "Email",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "name": "Full Name",
+        "phone": "Phone Number",
+        "gender": "Gender",
+        "chooseOption": "Choose an option",
+        "dob": "Date of Birth",
+        "location": "Location",
+        "website": "Website",
+        "websitePlaceholder": "Enter your website URL",
+        "facebook": "Facebook",
+        "facebookPlaceholder": "Enter your Facebook URL",
+        "linkedin": "LinkedIn",
+        "linkedinPlaceholder": "Enter your LinkedIn URL",
+        "uploadCv": "Upload CV",
+        "uploadCvText": "Upload CV",
+        "uploadCvDescription": "Upload your CV or resume (PDF, max 10MB)",
+        "currentlyAtUni": "Currently at University",
+        "university": "University",
+        "majoring": "Majoring in",
+        "hubMember": "Hub Member",
+        "club": "Club",
+        "role": "Role",
+        "workExperience": "Work Experience",
+        "honorReward": "Honors & Rewards",
+        "genderOptions": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other"
+        },
+        "yes": "Yes",
+        "no": "No",
+        "company": "Company",
+        "jobRole": "Job Role",
+        "honorTitle": "Honor Title",
+        "issuer": "Issuer"
+      },
+      "buttons": {
+        "saveAsDraft": "Save as Draft",
+        "submit": "Submit Registration"
+      },
+      "hasAccountPrompt": "Already have an account?",
+      "loginNow": "Sign in now",
+      "sections": {
+        "accountInfo": {
+          "title": "Account Information",
+          "subtitle": "Basic account details"
+        },
+        "personalInfo": {
+          "title": "Personal Information",
+          "subtitle": "Your personal details"
+        },
+        "background": {
+          "title": "Background",
+          "subtitle": "Your educational and professional background"
+        }
+      },
+      "validation": {
+        "emailRequired": "Email is required",
+        "emailValid": "Please enter a valid email address",
+        "passwordRequired": "Password is required",
+        "passwordMinLength": "Password must be at least 8 characters",
+        "confirmPasswordRequired": "Please confirm your password",
+        "passwordMismatch": "Passwords do not match",
+        "phoneRequired": "Phone number is required",
+        "phoneValid": "Please enter a valid phone number",
+        "formInvalid": "Please check your form entries"
+      },
+      "messages": {
+        "success": "Registration successful",
+        "draftSaved": "Draft saved successfully"
+      }
+    },
+    "socialLogin": {
+      "orSignInWith": "Or sign in with",
+      "signInWith": "Sign in with"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Welcome to 1HUB",
+      "subtitle": "Your gateway to startup success",
+      "description": "Connect with investors, mentors, and fellow entrepreneurs. Build, grow, and scale your startup with our comprehensive ecosystem.",
+      "title1": "Empowering",
+      "title2": "Startups",
+      "cta": "Get Started"
+    },
+    "features": {
+      "title": "Why Choose 1HUB?",
+      "subtitle": "Everything you need to succeed",
+      "items": [
+        {
+          "title": "Global Network",
+          "description": "Connect with investors and mentors worldwide"
+        },
+        {
+          "title": "Expert Guidance",
+          "description": "Get advice from experienced entrepreneurs"
+        },
+        {
+          "title": "Resources",
+          "description": "Access tools and resources for growth"
+        }
+      ]
+    },
+    "stats": {
+      "title": "Our Impact",
+      "subtitle": "Numbers that speak",
+      "items": [
+        {
+          "number": "1000+",
+          "label": "Startups"
+        },
+        {
+          "number": "500+",
+          "label": "Investors"
+        },
+        {
+          "number": "50+",
+          "label": "Countries"
+        }
+      ]
+    },
+    "achievements": {
+      "title1": "Our",
+      "title2": "Achievements",
+      "stats": {
+        "regions": {
+          "number": "50+",
+          "label": "Regions"
+        },
+        "members": {
+          "number": "10,000+",
+          "label": "Members"
+        },
+        "startups": {
+          "number": "1,000+",
+          "label": "Startups"
+        },
+        "events": {
+          "number": "500+",
+          "label": "Events"
+        }
+      }
+    },
+    "ecosystems": {
+      "title": "Our Ecosystem",
+      "subtitle": "Comprehensive support for startups",
+      "items": {
+        "network": {
+          "title": "Global Network",
+          "description": "Connect with investors and mentors worldwide"
+        },
+        "startups": {
+          "title": "Startup Support",
+          "description": "Comprehensive resources and guidance"
+        },
+        "academy": {
+          "title": "Academy",
+          "description": "Learn from industry experts"
+        },
+        "challenge": {
+          "title": "Challenges",
+          "description": "Compete and showcase your ideas"
+        }
+      }
+    },
+    "empower": {
+      "title": "Empowering Entrepreneurs",
+      "features": {
+        "verifiedProfiles": "Verified Profiles",
+        "knowledge": "Knowledge Sharing",
+        "globalStage": "Global Stage",
+        "connections": "Strategic Connections",
+        "relationships": "Building Relationships"
+      }
+    },
+    "journey": {
+      "title1": "Your",
+      "title2": "Journey",
+      "roles": {
+        "founder": {
+          "title": "Founders",
+          "description": "Build and scale your startup"
+        },
+        "investors": {
+          "title": "Investors",
+          "description": "Discover promising startups"
+        },
+        "experts": {
+          "title": "Experts",
+          "description": "Share your knowledge and mentor"
+        },
+        "hubRegion": {
+          "title": "Hub Regions",
+          "description": "Local startup communities"
+        },
+        "others": {
+          "title": "Others",
+          "description": "Join our ecosystem"
+        }
+      }
+    },
+    "partners": {
+      "title": "Our",
+      "titleHighlight": "Partners",
+      "categories": {
+        "strategic": "Strategic Partners",
+        "media": "Media Partners",
+        "community": "Community Partners",
+        "venture": "Venture Partners",
+        "state": "State Partners",
+        "university": "University Partners"
+      }
+    },
+    "cta": {
+      "title": "Ready to Start?",
+      "description": "Join thousands of entrepreneurs building the future",
+      "action": "Join Now"
+    }
+  },
+  "news": {
+    "title": "Latest News",
+    "subtitle": "Stay updated with the latest insights",
+    "readMore": "Read More",
+    "publishedOn": "Published on",
+    "author": "Author",
+    "category": "Category",
+    "relatedNews": "Related News",
+    "noNews": "No news available",
+    "loading": "Loading news...",
+    "error": "Error loading news",
+    "search": {
+      "placeholder": "Search news articles..."
+    },
+    "controls": {
+      "filter": "Filter"
+    },
+    "filters": {
+      "tags": "Tags",
+      "author": "Author",
+      "all": "All",
+      "year": "Year"
+    },
+    "empty": {
+      "noArticles": "No articles found"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "news": "News"
+    },
+    "detail": {
+      "paragraph1": "Welcome to our comprehensive news section where we bring you the latest updates from the startup ecosystem.",
+      "paragraph2": "Our team of experts curates the most relevant and impactful stories from around the world.",
+      "paragraph3": "From funding announcements to technological breakthroughs, we cover everything that matters to entrepreneurs.",
+      "paragraph4": "Stay informed about industry trends, market insights, and success stories that can inspire your own journey.",
+      "paragraph5": "We believe that knowledge sharing is key to building a stronger startup community.",
+      "paragraph6": "Each article is carefully selected to provide value to our diverse audience of founders, investors, and enthusiasts.",
+      "paragraph7": "Whether you're just starting out or scaling your business, our news section has something for everyone.",
+      "linkText": "Read more about our mission",
+      "paragraph8": "We're committed to bringing you accurate, timely, and actionable information.",
+      "paragraph9": "Join our community and never miss an important update again.",
+      "relatedTopics": "Related Topics",
+      "author": "Author",
+      "noContent": "No content available for this article."
+    },
+    "tags": {
+      "startup": "Startup",
+      "news": "News"
+    },
+    "pageTitle": "Latest News & Updates",
+    "sections": {
+      "startupUpdates": {
+        "title": "Startup Updates"
+      },
+      "hubUpdates": {
+        "title": "Hub Updates"
+      },
+      "expertSharing": {
+        "title": "Expert Insights"
+      }
+    },
+    "meta": {
+      "title": "Latest News - 1HUB",
+      "description": "Stay updated with the latest news, insights, and updates from the startup ecosystem"
+    }
+  },
+  "events": {
+    "title": "Events & Competitions",
+    "subtitle": "Join exciting events and competitions",
+    "upcoming": "Upcoming Events",
+    "past": "Past Events",
+    "ongoing": "Ongoing Events",
+    "register": "Register",
+    "viewDetails": "View Details",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "location": "Location",
+    "organizer": "Organizer",
+    "participants": "Participants",
+    "maxParticipants": "Max Participants",
+    "category": "Category",
+    "description": "Description",
+    "agenda": "Agenda",
+    "speakers": "Speakers",
+    "sponsors": "Sponsors",
+    "registrationDeadline": "Registration Deadline",
+    "noEvents": "No events available",
+    "loading": "Loading events...",
+    "error": "Error loading events",
+    "competitions": {
+      "title": "Competitions",
+      "subtitle": "Showcase your startup",
+      "prizes": "Prizes",
+      "judges": "Judges",
+      "criteria": "Judging Criteria",
+      "timeline": "Timeline",
+      "rules": "Rules & Guidelines"
+    }
+  },
+  "about": {
+    "title": "About 1HUB",
+    "subtitle": "Empowering startups worldwide",
+    "mission": {
+      "title": "Our Mission",
+      "description": "To connect entrepreneurs with the resources, knowledge, and networks they need to build successful startups.",
+      "backgroundText": "Building the future of entrepreneurship",
+      "mission1": {
+        "title": "Connect",
+        "imageAlt": "Connection illustration"
+      },
+      "mission2": {
+        "title": "Empower",
+        "imageAlt": "Empowerment illustration"
+      },
+      "mission3": {
+        "title": "Scale",
+        "imageAlt": "Scaling illustration"
+      }
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "A world where every entrepreneur has access to the tools and support they need to succeed."
+    },
+    "values": {
+      "title": "Our Values",
+      "items": [
+        {
+          "title": "Innovation",
+          "description": "We embrace new ideas and creative solutions"
+        },
+        {
+          "title": "Collaboration",
+          "description": "We believe in the power of working together"
+        },
+        {
+          "title": "Excellence",
+          "description": "We strive for the highest quality in everything we do"
+        }
+      ]
+    },
+    "team": {
+      "title": "Our Team",
+      "subtitle": "Meet the people behind 1HUB",
+      "members": [
+        {
+          "name": "John Doe",
+          "role": "CEO & Founder",
+          "bio": "Experienced entrepreneur with a passion for helping startups succeed."
+        },
+        {
+          "name": "Jane Smith",
+          "role": "CTO",
+          "bio": "Technology expert focused on building scalable solutions."
+        }
+      ]
+    },
+    "hero": {
+      "title": "About",
+      "titleHighlight": "1HUB",
+      "description": "Empowering startups worldwide through comprehensive support and global connections"
+    },
+    "events": {
+      "title": "Our Events",
+      "event1": {
+        "alt": "Startup pitch competition"
+      },
+      "event2": {
+        "alt": "Innovation workshop",
+        "date": "March 15, 2024",
+        "title": "Innovation Workshop"
+      },
+      "event3": {
+        "alt": "Networking event"
+      }
+    },
+    "ecosystem": {
+      "title": "Our Ecosystem",
+      "description": "A comprehensive platform supporting startups at every stage",
+      "cta": "Join Our Ecosystem",
+      "mapAlt": "Global ecosystem map",
+      "structure": "Ecosystem Structure"
+    },
+    "clubs": {
+      "title": "Our Clubs",
+      "seeAll": "See All Clubs",
+      "club1": {
+        "name": "Tech Innovators",
+        "logoAlt": "Tech Innovators logo",
+        "location": "San Francisco"
+      },
+      "explore": "Explore More",
+      "club2": {
+        "name": "Startup Founders",
+        "logoAlt": "Startup Founders logo",
+        "location": "New York"
+      },
+      "club3": {
+        "name": "Digital Entrepreneurs",
+        "logoAlt": "Digital Entrepreneurs logo",
+        "location": "London"
+      },
+      "club4": {
+        "name": "Innovation Hub",
+        "logoAlt": "Innovation Hub logo",
+        "location": "Singapore"
+      }
+    },
+    "cta": {
+      "title": "Ready to Join?",
+      "titleHighlight": "1HUB",
+      "button": "Get Started"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Message sent successfully!",
+      "error": "Error sending message. Please try again."
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Business Hours"
+    }
+  },
+  "footer": {
+    "description": "1HUB is your gateway to startup success. Connect with investors, mentors, and fellow entrepreneurs.",
+    "links": {
+      "company": "Company",
+      "about": "About",
+      "careers": "Careers",
+      "contact": "Contact",
+      "support": "Support",
+      "help": "Help Center",
+      "faq": "FAQ",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    },
+    "social": {
+      "followUs": "Follow Us",
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram"
+    },
+    "newsletter": {
+      "title": "Stay Updated",
+      "description": "Get the latest news and updates from 1HUB",
+      "placeholder": "Enter your email",
+      "subscribe": "Subscribe",
+      "success": "Successfully subscribed!",
+      "error": "Error subscribing. Please try again."
+    },
+    "copyright": "© 2024 1HUB. All rights reserved.",
+    "keyProjects": {
+      "title": "Key Projects",
+      "hubChallenge": "HUB Challenge",
+      "academy": "Academy",
+      "accelerator": "Accelerator",
+      "launchpad": "Launchpad"
+    },
+    "hubEcosystem": {
+      "title": "HUB Ecosystem",
+      "aboutHub": "About HUB",
+      "community": "Community",
+      "forInvestors": "For Investors",
+      "careers": "Careers",
+      "faqs": "FAQs"
+    },
+    "contact": {
+      "title": "Contact",
+      "address": "123 Innovation Street, Tech City, TC 12345",
+      "phone": "+1 (555) 123-4567",
+      "email": "global{'@'}1hub.network"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "noNotifications": "No notifications",
+    "comingSoon": "Notifications coming soon"
+  },
+  "errors": {
+    "404": {
+      "title": "Page Not Found",
+      "description": "The page you're looking for doesn't exist.",
+      "backHome": "Back to Home"
+    },
+    "500": {
+      "title": "Server Error",
+      "description": "Something went wrong on our end. Please try again later.",
+      "backHome": "Back to Home"
+    },
+    "unauthorized": {
+      "title": "Unauthorized",
+      "description": "You don't have permission to access this page.",
+      "login": "Login",
+      "backHome": "Back to Home"
+    }
+  },
+  "carousel": {
+    "slideImage": "Slide image",
+    "previousSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "goToSlide": "Go to slide",
+    "thumbnailImage": "Thumbnail image"
+  },
+  "listPorts": {
+    "filters": {
+      "location": "Location",
+      "university": "University",
+      "all": "All",
+      "clubs": "Clubs",
+      "time": "Time",
+      "upcoming": "Upcoming",
+      "past": "Past"
+    },
+    "controls": {
+      "filter": "Filter",
+      "searchPlaceholder": "Search..."
+    },
+    "empty": {
+      "noItems": "No items found"
+    },
+    "sections": {
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "all": "All"
+    }
+  },
+  "user": {
+    "account": "Account",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "competitionDetail": {
+    "hero": {
+      "title": "Competition",
+      "subtitle": "Details"
+    },
+    "actions": {
+      "applyNow": "Apply Now"
+    },
+    "stats": {
+      "followers": {
+        "number": "1,234",
+        "label": "Followers"
+      },
+      "devices": {
+        "number": "567",
+        "label": "Devices"
+      },
+      "events": {
+        "number": "89",
+        "label": "Events"
+      },
+      "participants": {
+        "number": "234",
+        "label": "Participants"
+      }
+    },
+    "about": {
+      "title": "About This",
+      "titleHighlight": "Competition",
+      "description": "Learn more about this exciting competition and how you can participate"
+    },
+    "organizer": {
+      "title": "Organizer"
+    },
+    "prizes": {
+      "title": "Prizes",
+      "second": {
+        "title": "Second Place",
+        "amount": "$5,000",
+        "description": "Second place prize"
+      },
+      "first": {
+        "title": "First Place",
+        "amount": "$10,000",
+        "description": "First place prize"
+      },
+      "third": {
+        "title": "Third Place",
+        "amount": "$2,500",
+        "description": "Third place prize"
+      },
+      "favorite": {
+        "title": "People's Choice",
+        "amount": "$1,000",
+        "description": "People's choice award"
+      },
+      "encouragement": {
+        "title": "Encouragement",
+        "amount": "$500",
+        "description": "Encouragement prize"
+      },
+      "techTrend": {
+        "title": "Tech Trend",
+        "amount": "$750",
+        "description": "Tech trend award"
+      }
+    },
+    "timeline": {
+      "title": "Timeline",
+      "opening": {
+        "title": "Opening Ceremony",
+        "description": "Competition kickoff event"
+      },
+      "networkLaunch": {
+        "title": "Network Launch",
+        "description": "Networking session launch"
+      },
+      "workshopStartup": {
+        "title": "Startup Workshop",
+        "description": "Workshop for startup teams"
+      },
+      "workshopAI": {
+        "title": "AI Workshop",
+        "description": "AI and machine learning workshop"
+      }
+    },
+    "whoCanJoin": {
+      "title": "Who Can",
+      "titleHighlight": "Join",
+      "registerButton": "Register Now",
+      "allStages": {
+        "title": "All Stages Welcome",
+        "description": "From idea to scale-up, all stages are welcome"
+      },
+      "noRestrictions": {
+        "title": "No Restrictions",
+        "description": "Open to all passionate entrepreneurs"
+      },
+      "teamStructure": {
+        "title": "Team Structure",
+        "description": "Individual or team participation allowed"
+      }
+    },
+    "partners": {
+      "title": "Our",
+      "titleHighlight": "Partners",
+      "categories": {
+        "strategic": "Strategic Partners",
+        "media": "Media Partners",
+        "community": "Community Partners",
+        "university": "University Partners",
+        "venture": "Venture Partners",
+        "state": "State Partners"
+      }
+    },
+    "meta": {
+      "title": "Competition Details - 1HUB",
+      "description": "Learn about this exciting competition and how to participate"
+    }
+  },
+  "eventDetail": {
+    "hero": {
+      "title": "Event",
+      "subtitle": "Details",
+      "glowText": "Join Us",
+      "description": "Discover all the details about this exciting event"
+    },
+    "about": {
+      "title": "About This Event",
+      "description": "Learn more about what this event has to offer"
+    },
+    "organizer": {
+      "title": "Organizer",
+      "name": "Event Organizer"
+    },
+    "partners": {
+      "title": "Partners"
+    },
+    "timeline": {
+      "title": "Event Timeline",
+      "opening": {
+        "title": "Opening",
+        "description": "Event opening ceremony"
+      },
+      "networkLaunch": {
+        "title": "Networking",
+        "description": "Networking session"
+      },
+      "workshopStartup": {
+        "title": "Startup Workshop",
+        "description": "Workshop session"
+      },
+      "workshopAI": {
+        "title": "AI Workshop",
+        "description": "AI workshop session"
+      },
+      "closing": {
+        "title": "Closing",
+        "description": "Event closing ceremony"
+      }
+    },
+    "speakers": {
+      "title": "Speakers",
+      "placeholder": "Featured speakers",
+      "photoPlaceholder": "Speaker photo",
+      "featured": {
+        "name": "John Doe",
+        "role": "CEO & Founder",
+        "achievement1": "10+ years experience",
+        "achievement2": "Successful exits",
+        "achievement3": "Industry expert"
+      }
+    },
+    "countdown": {
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Minutes"
+    },
+    "actions": {
+      "signUp": "Sign Up",
+      "share": "Share"
+    },
+    "info": {
+      "title": "Event Information",
+      "date": "Date",
+      "location": "Location"
+    },
+    "meta": {
+      "title": "Event Details - 1HUB",
+      "description": "Learn about this exciting event and how to participate"
+    }
+  },
+  "eventsCompetition": {
+    "hero": {
+      "title": "Events &",
+      "accent": "Competitions",
+      "location": "Global",
+      "date": "2024",
+      "challenge": "Join the Challenge"
+    },
+    "competition": {
+      "title": "Competitions"
+    },
+    "events": {
+      "title": "Events"
+    }
+  },
+  "unauthorized": {
+    "title": "Unauthorized Access",
+    "message": "You don't have permission to access this page",
+    "goHome": "Go Home",
+    "goBack": "Go Back"
+  }
+}

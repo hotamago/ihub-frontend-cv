@@ -1,0 +1,376 @@
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:400,700,900&display=swap">
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+    <!-- Header -->
+    <header class="flex items-center justify-between px-8 py-4 bg-white shadow-sm">
+        <div class="flex items-center space-x-2">
+            <div class="w-8 h-8 bg-teal-500 rounded flex items-center justify-center">
+                <span class="text-white font-bold text-xl">H</span>
+            </div>
+            <span class="font-bold text-lg">HUB</span>
+        </div>
+        <nav class="hidden md:flex space-x-8 text-sm">
+            <a href="#" class="hover:text-teal-500">About HUB</a>
+            <a href="#" class="hover:text-teal-500">HUB Challenge</a>
+            <div class="relative group">
+                <button class="hover:text-teal-500 flex items-center">For Startups <svg class="w-3 h-3 ml-1" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 9l-7 7-7-7"></path>
+                    </svg></button>
+                <!-- Dropdown here if needed -->
+            </div>
+            <div class="relative group">
+                <button class="hover:text-teal-500 flex items-center">Community <svg class="w-3 h-3 ml-1" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 9l-7 7-7-7"></path>
+                    </svg></button>
+            </div>
+            <a href="#" class="hover:text-teal-500">For Investors</a>
+        </nav>
+        <button class="bg-teal-100 text-teal-700 px-4 py-1 rounded-full font-semibold text-sm">Log in</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="px-8 pt-12 pb-8">
+        <h1 class="text-5xl font-black leading-tight">
+            Events &<br>
+            <span class="text-teal-400">Competitions</span>
+        </h1>
+        <div class="flex items-center mt-8 space-x-2">
+            <div class="flex space-x-2">
+                <div class="w-16 h-28 bg-gray-200 rounded"></div>
+                <div class="w-16 h-28 bg-gray-300 rounded"></div>
+                <div class="w-16 h-28 bg-gray-100 rounded"></div>
+                <div class="w-16 h-28 bg-gray-200 rounded"></div>
+            </div>
+            <div class="flex-1 mx-4">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80"
+                    alt="Hub Challenge" class="w-full h-28 object-cover rounded-lg shadow-md">
+            </div>
+            <div class="flex space-x-2">
+                <div class="w-16 h-28 bg-gray-300 rounded"></div>
+                <div class="w-16 h-28 bg-gray-200 rounded"></div>
+                <div class="w-16 h-28 bg-gray-100 rounded"></div>
+                <div class="w-16 h-28 bg-gray-300 rounded"></div>
+            </div>
+        </div>
+        <div class="mt-4 flex items-center justify-between">
+            <div>
+                <span class="text-xs text-gray-400">Hanoi</span>
+                <span class="mx-2 text-xs text-gray-400">10-05-2025</span>
+            </div>
+            <a href="#" class="flex items-center text-lg font-bold">Hub Challenge <svg class="w-5 h-5 ml-1" fill="none"
+                    stroke="currentColor" viewBox="0 0 24 24">
+                    <path d="M17 7l-10 10M17 7H7m10 0v10" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg></a>
+        </div>
+    </section>
+
+    <!-- Competition Section -->
+    <section class="px-8 py-8 bg-white">
+        <h2 class="text-4xl font-black mb-2">Competition</h2>
+        <div class="flex flex-col md:flex-row md:space-x-8">
+            <!-- Sidebar Filters -->
+            <aside class="w-full md:w-48 mb-6 md:mb-0">
+                <div class="mb-4">
+                    <label class="block font-semibold mb-1">Location</label>
+                    <ul class="space-y-1 text-sm">
+                        <li><input type="checkbox" id="hanoi"><label for="hanoi" class="ml-2">Hanoi</label></li>
+                        <li><input type="checkbox" id="danang"><label for="danang" class="ml-2">Danang</label></li>
+                        <li><input type="checkbox" id="hcmc"><label for="hcmc" class="ml-2">Ho Chi Minh City</label>
+                        </li>
+                        <li><input type="checkbox" id="uk"><label for="uk" class="ml-2">UK</label></li>
+                        <li><input type="checkbox" id="usa"><label for="usa" class="ml-2">USA</label></li>
+                        <li><input type="checkbox" id="china"><label for="china" class="ml-2">China</label></li>
+                        <li><input type="checkbox" id="singapore"><label for="singapore" class="ml-2">Singapore</label>
+                        </li>
+                        <li><input type="checkbox" id="australia"><label for="australia" class="ml-2">Australia</label>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold mb-1">University</label>
+                    <select class="w-full border border-gray-200 rounded px-2 py-1 text-sm">
+                        <option>All</option>
+                        <option>HUST</option>
+                        <option>FTU</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold mb-1">Clubs</label>
+                    <select class="w-full border border-gray-200 rounded px-2 py-1 text-sm">
+                        <option>All</option>
+                        <option>Tech Club</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block font-semibold mb-1">Time</label>
+                    <select class="w-full border border-gray-200 rounded px-2 py-1 text-sm">
+                        <option>All</option>
+                        <option>Upcoming</option>
+                        <option>Past</option>
+                    </select>
+                </div>
+            </aside>
+            <!-- Main Content -->
+            <div class="flex-1">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="font-bold text-lg">Up coming</div>
+                    <div class="flex items-center space-x-2">
+                        <button class="text-gray-400 hover:text-teal-500"><svg class="w-5 h-5" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 6h18M3 12h18M3 18h18" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg> Filter</button>
+                        <div class="relative">
+                            <input type="text" placeholder="Search"
+                                class="border border-gray-200 rounded px-2 py-1 text-sm pl-8">
+                            <svg class="w-4 h-4 absolute left-2 top-2 text-gray-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="M21 21l-4.35-4.35" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <!-- Card Example -->
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <!-- Repeat above card for more items as needed -->
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                </div>
+                <div class="font-bold text-lg mb-4">During</div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="px-8 py-8">
+        <h2 class="text-4xl font-black mb-2">Events</h2>
+        <div class="flex flex-col md:flex-row md:space-x-8">
+            <!-- Sidebar Filters (repeat for events) -->
+            <aside class="w-full md:w-48 mb-6 md:mb-0">
+                <div class="mb-4">
+                    <label class="block font-semibold mb-1">Location</label>
+                    <ul class="space-y-1 text-sm">
+                        <li><input type="checkbox" id="hanoi2"><label for="hanoi2" class="ml-2">Hanoi</label></li>
+                        <li><input type="checkbox" id="danang2"><label for="danang2" class="ml-2">Danang</label></li>
+                        <li><input type="checkbox" id="hcmc2"><label for="hcmc2" class="ml-2">Ho Chi Minh City</label>
+                        </li>
+                        <li><input type="checkbox" id="uk2"><label for="uk2" class="ml-2">UK</label></li>
+                        <li><input type="checkbox" id="usa2"><label for="usa2" class="ml-2">USA</label></li>
+                        <li><input type="checkbox" id="china2"><label for="china2" class="ml-2">China</label></li>
+                        <li><input type="checkbox" id="singapore2"><label for="singapore2"
+                                class="ml-2">Singapore</label></li>
+                        <li><input type="checkbox" id="australia2"><label for="australia2"
+                                class="ml-2">Australia</label></li>
+                    </ul>
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold mb-1">University</label>
+                    <select class="w-full border border-gray-200 rounded px-2 py-1 text-sm">
+                        <option>All</option>
+                        <option>HUST</option>
+                        <option>FTU</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold mb-1">Clubs</label>
+                    <select class="w-full border border-gray-200 rounded px-2 py-1 text-sm">
+                        <option>All</option>
+                        <option>Tech Club</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block font-semibold mb-1">Time</label>
+                    <select class="w-full border border-gray-200 rounded px-2 py-1 text-sm">
+                        <option>All</option>
+                        <option>Upcoming</option>
+                        <option>Past</option>
+                    </select>
+                </div>
+            </aside>
+            <!-- Main Content -->
+            <div class="flex-1">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="font-bold text-lg">Up coming</div>
+                    <div class="flex items-center space-x-2">
+                        <button class="text-gray-400 hover:text-teal-500"><svg class="w-5 h-5" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 6h18M3 12h18M3 18h18" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg> Filter</button>
+                        <div class="relative">
+                            <input type="text" placeholder="Search"
+                                class="border border-gray-200 rounded px-2 py-1 text-sm pl-8">
+                            <svg class="w-4 h-4 absolute left-2 top-2 text-gray-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="M21 21l-4.35-4.35" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <!-- Card Example -->
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <!-- Repeat above card for more items as needed -->
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                </div>
+                <div class="font-bold text-lg mb-4">During</div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-3">
+                        <img src="https://i.imgur.com/1Q9Z1Zm.png" alt="I-Startup 2024"
+                            class="w-full h-32 object-cover rounded">
+                        <div class="mt-2 text-xs text-gray-400">Hanoi &nbsp; 10-05-2025</div>
+                        <div class="font-bold mt-1">CUỘC THI KHỞI NGHIỆP I-STARTUP</div>
+                        <div class="text-xs text-gray-500 mt-1">Được tổ chức bởi Đoàn Thanh niên và Hội sinh viên Đại
+                            học Bách khoa Hà Nội, cuộc thi TECHS...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t mt-12 py-8 px-8">
+        <div class="flex flex-col md:flex-row md:justify-between md:items-end">
+            <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                <div class="w-14 h-14 bg-teal-100 rounded flex items-center justify-center">
+                    <span class="text-teal-500 font-black text-3xl">H</span>
+                </div>
+                <span class="font-bold text-lg">© 2025</span>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-sm text-gray-500">
+                <div>
+                    <div class="font-bold text-gray-900 mb-2">Key projects</div>
+                    <div>Hub Challenge</div>
+                    <div>Academy</div>
+                    <div>Accelerator</div>
+                    <div>Launchpad</div>
+                </div>
+                <div>
+                    <div class="font-bold text-gray-900 mb-2">Hub Ecosystem</div>
+                    <div>About Hub</div>
+                    <div>Community</div>
+                    <div>For Investors</div>
+                    <div>Careers</div>
+                    <div>FAQs</div>
+                </div>
+                <div>
+                    <div class="font-bold text-gray-900 mb-2">Contact</div>
+                    <div>Tầng 3, Showtime D12 Giảng Võ, Đống Đa, Hà Nội, Vietnam</div>
+                    <div>0906258888</div>
+                    <div>global@hub.the.network</div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 flex flex-col md:flex-row justify-between text-xs text-gray-400">
+            <div>
+                <a href="#" class="hover:underline">Privacy Policy</a> &nbsp;·&nbsp;
+                <a href="#" class="hover:underline">Terms of Conditions</a>
+            </div>
+            <div>
+                Reflect App, LLC. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+import type { ThemeTypes } from "@/types/themeTypes/ThemeType";
+
+export const GreenHackerTheme: ThemeTypes = {
+  name: "GreenHackerTheme",
+  dark: true,
+  variables: {
+    "border-color": "#00ff00",
+    "carousel-control-size": 10,
+  },
+  colors: {
+    primary: "#00ff00" /* Matrix green primary color */,
+    secondary: "#000000" /* Terminal black secondary color */,
+    info: "#00ff41",
+    success: "#00cc00" /* Green success color */,
+    accent: "#00ff41",
+    warning: "#66cc00",
+    error: "#ff0000",
+    muted: "#006600",
+    lightprimary: "#00ff41" /* Light matrix green */,
+    lightsecondary: "#0a0a0a" /* Dark background */,
+    lightsuccess: "#00cc00" /* Light success color */,
+    lighterror: "#330000",
+    lightwarning: "#1a2d00",
+    textPrimary: "#00ff00" /* Matrix green text */,
+    textSecondary: "#00cc00" /* Secondary green text */,
+    borderColor: "#006600" /* Dark green border */,
+    inputBorder: "#00ff00" /* Matrix green input border */,
+    containerBg: "#000000" /* Black container background */,
+    hoverColor: "#0a0a0a" /* Dark hover color */,
+    surface: "#000000" /* Black surface */,
+    "on-surface-variant": "#00ff00" /* Matrix green on surface variant */,
+    grey100: "#1a1a1a" /* Dark grey */,
+    grey200: "#333333" /* Lighter dark grey */,
+  },
+};

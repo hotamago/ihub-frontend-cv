@@ -1,0 +1,58 @@
+---
+description: Rules for big project
+globs:
+alwaysApply: true
+---
+## Technical requirements
+- Project using nuxt
+- UI/UX: Nuxt + vuetify + modernize + primevue + tailwindcss
+- If using only tailwindcss, You need to make sure it is compatible with the theme switcher feature.
+- Icon using @nuxt/icon
+- Image using @nuxt/image
+- Need to arrange components according to nuxt standards
+- This is a large project so need to arrange components appropriately for inheritance and upgrade later
+- This project will only include frontend ssr, and will connect to another API on fastapi
+- Read folder Project Structure and README.md and README_I18N.md to understand
+- Read nuxt.config.ts for understand plugin, modules
+
+## Task requirements
+- Before do task, make a list todos then follow it, you can update task and todos list while do the task
+
+## Types data requirements
+- Types data will be in types folder
+- If interface (type data) is may globel or need to use multi time then add it to folder types/ for use later
+- Every time api call by user from UI, need to use apiTypes.ts for type data
+- API types will be in types/apiTypes.ts
+
+## CSS requirements
+- Use tailwindcss
+- Use variables.css for color and theme
+- Use --shadow-sm, --shadow-md, --shadow-lg, --shadow-xl, --shadow-2xl for shadow
+- Use --color-bg-primary, --color-bg-secondary, --color-bg-tertiary, --color-bg-inverse for background color
+- Use --color-text-primary, --color-text-secondary, --color-text-tertiary, --color-text-inverse, --color-text-disabled for text color
+- Use --color-border-primary, --color-border-secondary, --color-border-tertiary for border color
+- Use --color-success-500, --color-warning-500, --color-error-500, --color-info-500 for success, warning, error, info color
+- Use --color-cyan-custom, --color-cyan-text, --color-cyan-custom-hover, --color-cyan-text-custom for cyan color
+- Do not use --color-gray-50, --color-gray-100, --color-gray-200, --color-gray-300, --color-gray-400, --color-gray-500, --color-gray-600, --color-gray-700, --color-gray-800, --color-gray-900 for gray color
+- Do not use --color-white, --color-black for white and black color
+- Do not use color not in variables.css
+
+## Component requirements
+- Components will not auto import by nuxt if it in a folder which child of Components
+- Components will not auto import by nuxt if it in a folder which child of Components
+- Components only auto import by nuxt if it in a folder which child of components/common or on components/
+- Check in components folder, check if component can be used or you can add new component if needed, good component is reusable and can be used in other pages
+- Check if any component in @components/common can be use, prioritize use component exits in @components/common
+
+## i18n requirements
+- Project using vue-i18n@10 to integrate multi-language for website
+- For i18n, don't edit in i18n folder. Using auto add missing key by ci `npm run i18n:add`
+- When have new key with empty value, add content for key
+
+## Mistake to avoid
+- Do not add example without permission
+- Do not add example data on a api call
+
+## API requirements
+- Every time api call by user from UI, need to popup a toast to show status response from api, if success, show success message, if error, show error message
+- Every time api call by user from UI, need to show loading indicator (Can use @components/common/BaseLoading or composables/useLoading.ts)

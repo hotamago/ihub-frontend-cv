@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "1hub-fastapi-mcp": {
+      "url": "http://localhost:8580/mcp"
+    }
+  }
+}

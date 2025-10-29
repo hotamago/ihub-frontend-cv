@@ -1,0 +1,29 @@
+/* =============================================
+   GLOBAL STYLES
+   ============================================= */
+
+@import "tailwindcss";
+
+/* Base styles for consistent theming */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Disable transitions on theme init to prevent flash */
+.theme-transition-disabled * {
+  transition: none !important;
+}

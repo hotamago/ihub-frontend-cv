@@ -1,0 +1,1973 @@
+{
+  "navigation": {
+    "home": "ホーム",
+    "about": "会社概要",
+    "services": "サービス",
+    "contact": "お問い合わせ",
+    "blog": "ブログ",
+    "projects": "プロジェクト",
+    "practiceSpeaking": "スピーキング練習",
+    "progress": "進捗",
+    "aboutHub": "HUBについて",
+    "hubChallenge": "HUBチャレンジ",
+    "forStartups": "スタートアップ向け",
+    "community": "コミュニティ",
+    "forInvestors": "投資家向け",
+    "mobile": {
+      "toggleMenu": "ナビゲーションメニューを開閉",
+      "closeMenu": "ナビゲーションメニューを閉じる"
+    },
+    "communityDropdown": {
+      "hubAcademy": "HUBアカデミー",
+      "hubAcademyDescription": "スタートアップの知識とスキル",
+      "hubAccelerator": "HUBアクセラレーター",
+      "hubAcceleratorDescription": "成長段階のスタートアップサポート",
+      "launchHub": "LaunchHUB",
+      "launchHubDescription": "グローバルスタートアップゲートウェイ",
+      "cofounderMatching": "共同創業者マッチング",
+      "cofounderMatchingDescription": "完璧な共同創業者を見つける"
+    },
+    "investorsDropdown": {
+      "eventsCompetition": "イベント・コンペティション",
+      "eventsCompetitionDescription": "ネットワーキング・スタートアップコンペティション",
+      "networkShowcase": "ネットワークショーケース",
+      "networkShowcaseDescription": "検証済みスタートアップを発見",
+      "news": "ニュース",
+      "newsDescription": "最新のアップデートと洞察"
+    },
+    "brand": {
+      "name": "1HUB"
+    }
+  },
+  "buttons": {
+    "learnMore": "詳しく見る",
+    "getStarted": "始める",
+    "contact": "お問い合わせ",
+    "submit": "送信",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "edit": "編集",
+    "delete": "削除",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる",
+    "viewAll": "すべて表示",
+    "download": "ダウンロード"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "success": "成功！",
+    "warning": "警告",
+    "info": "情報",
+    "confirm": "確認",
+    "noData": "データがありません",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "language": "言語",
+    "theme": {
+      "label": "テーマ",
+      "toggle": "テーマを切り替え",
+      "light": "ライト",
+      "dark": "ダーク",
+      "green-hacker": "グリーンハッカー"
+    },
+    "settings": "設定",
+    "cancel": "キャンセル",
+    "create": "作成",
+    "update": "更新",
+    "edit": "編集",
+    "save": "保存",
+    "saving": "保存中...",
+    "updating": "更新中...",
+    "upload": "アップロード",
+    "uploading": "アップロード中...",
+    "addMore": "追加",
+    "showMore": "もっと見る",
+    "present": "現在",
+    "profileUpdated": "プロフィールが正常に更新されました",
+    "passwordUpdated": "パスワードが正常に更新されました",
+    "avatarUpdated": "アバターが正常に更新されました",
+    "coverPhotoUpdated": "カバー写真が正常に更新されました",
+    "experienceSaved": "経験が正常に保存されました",
+    "educationSaved": "学歴が正常に保存されました",
+    "certificationSaved": "資格が正常に保存されました",
+    "errorLoadingProfile": "プロフィールの読み込みエラー",
+    "errorUpdatingProfile": "プロフィールの更新エラー",
+    "errorUpdatingPassword": "パスワードの更新エラー",
+    "errorUpdatingAvatar": "アバターの更新エラー",
+    "errorUpdatingCoverPhoto": "カバー写真の更新エラー",
+    "errorSavingExperience": "経験の保存エラー",
+    "errorSavingEducation": "学歴の保存エラー",
+    "errorSavingCertification": "資格の保存エラー",
+    "updatingProfile": "プロフィールを更新中...",
+    "updatingPassword": "パスワードを更新中...",
+    "uploadingAvatar": "アバターをアップロード中...",
+    "uploadingCoverPhoto": "カバー写真をアップロード中...",
+    "savingExperience": "経験を保存中...",
+    "savingEducation": "学歴を保存中...",
+    "savingCertification": "資格を保存中...",
+    "savingHonorReward": "栄誉・賞を保存中...",
+    "honorRewardSaved": "栄誉・賞が正常に保存されました",
+    "errorSavingHonorReward": "栄誉・賞の保存エラー",
+    "removingHonorReward": "栄誉・賞を削除中...",
+    "honorRewardRemoved": "栄誉・賞が正常に削除されました",
+    "errorRemovingHonorReward": "栄誉・賞の削除エラー",
+    "removingCertification": "資格を削除中...",
+    "certificationRemoved": "資格が正常に削除されました",
+    "errorRemovingCertification": "資格の削除エラー",
+    "removingExperience": "経験を削除中...",
+    "experienceRemoved": "経験が正常に削除されました",
+    "errorRemovingExperience": "経験の削除エラー",
+    "removingEducation": "学歴を削除中...",
+    "educationRemoved": "学歴が正常に削除されました",
+    "errorRemovingEducation": "学歴の削除エラー",
+    "retry": "再試行",
+    "close": "閉じる",
+    "yes": "はい",
+    "no": "いいえ",
+    "delete": "削除",
+    "deleteUser": "ユーザーを削除",
+    "deleteUserWarning": "このユーザーを削除してもよろしいですか？この操作は元に戻せません。",
+    "deletingUser": "ユーザーを削除中...",
+    "userDeleted": "ユーザーが正常に削除されました",
+    "errorDeletingUser": "ユーザーの削除エラー",
+    "remove": "削除"
+  },
+  "dashboard": {
+    "competitionManagement": {
+      "recentCompetitions": "最近のコンペティション",
+      "participants": "参加者",
+      "actions": {
+        "edit": "編集",
+        "view": "表示",
+        "addCompetition": "コンペティションを追加",
+        "viewAll": "すべて表示",
+        "manageCategories": "カテゴリを管理"
+      },
+      "quickActions": "クイックアクション",
+      "title": "コンペティション管理",
+      "viewAll": "すべて表示",
+      "noCompetitions": "コンペティションが見つかりません",
+      "status": {
+        "upcoming": "予定",
+        "active": "進行中",
+        "completed": "完了",
+        "draft": "下書き"
+      }
+    },
+    "newsManagement": {
+      "recentNews": "最近のニュース",
+      "actions": {
+        "edit": "編集",
+        "view": "表示",
+        "addArticle": "記事を追加",
+        "viewAll": "すべて表示",
+        "manageCategories": "カテゴリを管理"
+      },
+      "quickActions": "クイックアクション",
+      "title": "ニュース管理",
+      "viewAll": "すべて表示",
+      "noNews": "ニュースが見つかりません",
+      "status": {
+        "published": "公開済み",
+        "draft": "下書き",
+        "archived": "アーカイブ"
+      }
+    },
+    "eventManagement": {
+      "recentEvents": "最近のイベント",
+      "participants": "参加者",
+      "actions": {
+        "edit": "編集",
+        "view": "表示",
+        "addEvent": "イベントを追加",
+        "viewAll": "すべて表示",
+        "manageCategories": "カテゴリを管理"
+      },
+      "quickActions": "クイックアクション",
+      "title": "イベント管理",
+      "viewAll": "すべて表示",
+      "noEvents": "イベントが見つかりません",
+      "status": {
+        "upcoming": "予定",
+        "active": "進行中",
+        "completed": "完了",
+        "draft": "下書き"
+      }
+    },
+    "pageContextManagement": {
+      "recentPages": "最近のページ",
+      "lastModified": "最終更新日",
+      "actions": {
+        "edit": "編集",
+        "preview": "プレビュー",
+        "addPage": "ページを追加",
+        "viewAll": "すべて表示",
+        "manageTemplates": "テンプレートを管理"
+      },
+      "quickActions": "クイックアクション",
+      "title": "ページ管理",
+      "viewAll": "すべて表示"
+    },
+    "userManagement": {
+      "recentUsers": "最近のユーザー",
+      "quickActions": "クイックアクション",
+      "actions": {
+        "addUser": "ユーザーを追加",
+        "viewAll": "すべて表示",
+        "export": "エクスポート"
+      },
+      "title": "ユーザー管理",
+      "viewAll": "すべて表示",
+      "noUsers": "ユーザーが見つかりません",
+      "status": {
+        "active": "アクティブ",
+        "inactive": "非アクティブ",
+        "pending": "保留中"
+      }
+    },
+    "title": "ダッシュボード",
+    "subtitle": "ダッシュボードへようこそ！",
+    "actions": {
+      "refresh": "更新"
+    },
+    "stats": {
+      "users": {
+        "title": "ユーザー"
+      },
+      "news": {
+        "title": "ニュース"
+      },
+      "competitions": {
+        "title": "コンペティション"
+      },
+      "pages": {
+        "title": "ページ"
+      }
+    },
+    "quickActions": {
+      "title": "クイックアクション",
+      "addUser": {
+        "title": "ユーザーを追加",
+        "description": "新しいユーザーアカウントを作成します。"
+      },
+      "addNews": {
+        "title": "ニュースを追加",
+        "description": "新しいニュース記事を公開します。"
+      },
+      "addCompetition": {
+        "title": "コンペティションを追加",
+        "description": "新しいコンペティションを作成します。"
+      },
+      "managePages": {
+        "title": "ページ管理",
+        "description": "ページを編集・整理します。"
+      },
+      "addEvent": {
+        "title": "イベントを追加",
+        "description": "新しいイベントを作成します。"
+      },
+      "addStartup": {
+        "title": "スタートアップを追加",
+        "description": "スタートアッププロフィールを追加します。"
+      },
+      "addAcademy": {
+        "title": "アカデミーを追加",
+        "description": "アカデミーコンテンツを作成します。"
+      },
+      "addWebsite": {
+        "title": "ウェブサイトを追加",
+        "description": "ウェブサイトコンテンツを管理します。"
+      }
+    },
+    "competitions": {
+      "title": "コンペティション管理",
+      "subtitle": "すべてのコンペティションを管理・監視",
+      "actions": {
+        "addCompetition": "コンペティションを追加",
+        "view": "表示",
+        "edit": "編集",
+        "delete": "削除"
+      },
+      "filters": {
+        "searchPlaceholder": "コンペティションを検索...",
+        "categoryPlaceholder": "すべてのカテゴリ",
+        "statusPlaceholder": "すべてのステータス",
+        "phasePlaceholder": "すべてのフェーズ",
+        "difficultyPlaceholder": "すべての難易度"
+      },
+      "table": {
+        "id": "ID",
+        "title": "タイトル",
+        "startDate": "開始日",
+        "endDate": "終了日",
+        "status": "ステータス",
+        "participants": "参加者",
+        "phase": "フェーズ",
+        "actions": "操作",
+        "published": "公開済み",
+        "type": "タイプ"
+      },
+      "status": {
+        "published": "公開済み",
+        "draft": "下書き",
+        "upcoming": "予定",
+        "registration": "登録中",
+        "active": "進行中",
+        "judging": "審査中",
+        "completed": "完了",
+        "cancelled": "キャンセル"
+      },
+      "dialog": {
+        "createTitle": "新しいコンペティションを作成",
+        "editTitle": "コンペティションを編集",
+        "viewTitle": "コンペティション詳細"
+      },
+      "form": {
+        "title": "タイトル",
+        "titlePlaceholder": "コンペティションタイトルを入力",
+        "category": "カテゴリ",
+        "categoryPlaceholder": "カテゴリを選択",
+        "thumbnail": "サムネイル",
+        "chooseThumbnail": "サムネイルを選択",
+        "thumbnailHelp": "サムネイル画像をアップロード（JPG、PNG、最大2MB）",
+        "startDate": "開始日",
+        "startDatePlaceholder": "開始日を選択",
+        "endDate": "終了日",
+        "endDatePlaceholder": "終了日を選択",
+        "phase": "フェーズ",
+        "phasePlaceholder": "フェーズを選択",
+        "description": "説明",
+        "descriptionPlaceholder": "コンペティションの説明を入力",
+        "tags": "タグ",
+        "tagsPlaceholder": "カンマ区切りでタグを入力",
+        "tagsHelp": "関連するタグを追加してユーザーがこのコンペティションを見つけやすくします",
+        "publish": "公開",
+        "basicInfo": "基本情報",
+        "subtitle": "サブタイトル",
+        "subtitlePlaceholder": "サブタイトルを入力",
+        "shortDescription": "短い説明",
+        "shortDescriptionPlaceholder": "簡単な説明を入力",
+        "media": "メディア",
+        "heroImage": "ヒーロー画像",
+        "chooseHeroImage": "ヒーロー画像を選択",
+        "heroImageHelp": "ヒーロー画像をアップロード（JPG、PNG、最大5MB）",
+        "competitionDetails": "コンペティション詳細",
+        "difficulty": "難易度",
+        "difficultyPlaceholder": "難易度レベルを選択",
+        "status": "ステータス",
+        "statusPlaceholder": "ステータスを選択",
+        "isOnline": "オンライン",
+        "isOnlineLabel": "これはオンラインコンペティションです",
+        "dates": "重要な日付",
+        "registrationStartDate": "登録開始日",
+        "registrationStartDatePlaceholder": "登録開始日を選択",
+        "registrationEndDate": "登録終了日",
+        "registrationEndDatePlaceholder": "登録終了日を選択",
+        "submissionDeadline": "提出期限",
+        "submissionDeadlinePlaceholder": "提出期限を選択",
+        "settings": "設定",
+        "featured": "注目",
+        "mediaContent": "メディアコンテンツ",
+        "video": "動画",
+        "videoPlaceholder": "動画URLを入力",
+        "gallery": "ギャラリー",
+        "chooseImages": "画像を選択",
+        "galleryHelp": "ギャラリー画像をアップロード（JPG、PNG、各最大5MB）",
+        "prizes": "賞品",
+        "prize": "賞品",
+        "prizeTitle": "賞品タイトル",
+        "prizeTitlePlaceholder": "賞品タイトルを入力",
+        "prizeAmount": "賞品金額",
+        "prizeAmountPlaceholder": "賞品金額を入力",
+        "prizeType": "賞品タイプ",
+        "prizeTypePlaceholder": "賞品タイプを選択",
+        "prizeOrder": "賞品順序",
+        "prizeDescription": "賞品説明",
+        "prizeDescriptionPlaceholder": "賞品説明を入力",
+        "addPrize": "賞品を追加",
+        "timeline": "タイムライン",
+        "timelineItem": "タイムライン項目",
+        "timelineDate": "日付",
+        "timelineDatePlaceholder": "日付を選択",
+        "timelineTime": "時間",
+        "timelineTimePlaceholder": "時間を選択",
+        "timelineTitle": "タイトル",
+        "timelineTitlePlaceholder": "タイムラインタイトルを入力",
+        "timelineVariant": "バリアント",
+        "timelineVariantPlaceholder": "バリアントを選択",
+        "timelineDescription": "説明",
+        "timelineDescriptionPlaceholder": "タイムライン説明を入力",
+        "addTimelineItem": "タイムライン項目を追加",
+        "additionalInfo": "追加情報",
+        "requirements": "要件",
+        "requirementsPlaceholder": "コンペティション要件を入力",
+        "rules": "ルール",
+        "rulesPlaceholder": "コンペティションルールを入力",
+        "judging": "審査基準",
+        "judgingPlaceholder": "審査基準を入力",
+        "eligibility": "参加資格",
+        "eligibilityPlaceholder": "参加資格を入力",
+        "locationContact": "場所・連絡先",
+        "location": "場所",
+        "locationPlaceholder": "場所を入力",
+        "venue": "会場",
+        "venuePlaceholder": "会場詳細を入力",
+        "contactEmail": "連絡先メール",
+        "contactEmailPlaceholder": "連絡先メールを入力",
+        "contactPhone": "連絡先電話",
+        "contactPhonePlaceholder": "連絡先電話を入力",
+        "contactWebsite": "連絡先ウェブサイト",
+        "contactWebsitePlaceholder": "連絡先ウェブサイトを入力",
+        "teamOrganizer": "チーム・主催者",
+        "teamSizeMin": "最小チームサイズ",
+        "teamSizeMax": "最大チームサイズ",
+        "organizerName": "主催者名",
+        "organizerNamePlaceholder": "主催者名を入力",
+        "organizerLogo": "主催者ロゴ",
+        "chooseOrganizerLogo": "主催者ロゴを選択",
+        "organizerLogoHelp": "主催者ロゴをアップロード（JPG、PNG、最大2MB）",
+        "organizerDescription": "主催者説明",
+        "organizerDescriptionPlaceholder": "主催者説明を入力",
+        "organizerWebsite": "主催者ウェブサイト",
+        "organizerWebsitePlaceholder": "主催者ウェブサイトを入力",
+        "sponsors": "スポンサー",
+        "sponsor": "スポンサー",
+        "sponsorName": "スポンサー名",
+        "sponsorNamePlaceholder": "スポンサー名を入力",
+        "sponsorTier": "スポンサー階層",
+        "sponsorTierPlaceholder": "スポンサー階層を選択",
+        "sponsorLogo": "スポンサーロゴ",
+        "chooseSponsorLogo": "スポンサーロゴを選択",
+        "sponsorUrl": "スポンサーURL",
+        "sponsorUrlPlaceholder": "スポンサーURLを入力",
+        "addSponsor": "スポンサーを追加",
+        "partners": "パートナー",
+        "partner": "パートナー",
+        "partnerName": "パートナー名",
+        "partnerNamePlaceholder": "パートナー名を入力",
+        "partnerLogo": "パートナーロゴ",
+        "choosePartnerLogo": "パートナーロゴを選択",
+        "partnerUrl": "パートナーURL",
+        "partnerUrlPlaceholder": "パートナーURLを入力",
+        "partnerDescription": "パートナー説明",
+        "partnerDescriptionPlaceholder": "パートナー説明を入力",
+        "addPartner": "パートナーを追加",
+        "seoMeta": "SEOメタ",
+        "metaTitle": "メタタイトル",
+        "metaTitlePlaceholder": "メタタイトルを入力",
+        "metaDescription": "メタ説明",
+        "metaDescriptionPlaceholder": "メタ説明を入力",
+        "metaKeywords": "メタキーワード",
+        "metaKeywordsPlaceholder": "メタキーワードを入力"
+      },
+      "details": {
+        "startDate": "開始日",
+        "endDate": "終了日",
+        "description": "説明",
+        "tags": "タグ",
+        "createdAt": "作成日",
+        "updatedAt": "更新日",
+        "basicInfo": "基本情報",
+        "shortDescription": "短い説明",
+        "dates": "重要な日付",
+        "registrationStartDate": "登録開始日",
+        "registrationEndDate": "登録終了日",
+        "submissionDeadline": "提出期限",
+        "additionalInfo": "追加情報",
+        "location": "場所",
+        "venue": "会場",
+        "teamSize": "チームサイズ",
+        "participants": "参加者",
+        "requirements": "要件",
+        "rules": "ルール",
+        "judging": "審査基準",
+        "eligibility": "参加資格",
+        "timestamps": "タイムスタンプ"
+      },
+      "phases": {
+        "registration": "登録",
+        "submission": "提出",
+        "judging": "審査",
+        "finished": "完了",
+        "unknown": "不明"
+      },
+      "categories": {
+        "hackathon": "ハッカソン",
+        "coding": "コーディング",
+        "innovation": "イノベーション",
+        "business": "ビジネス",
+        "design": "デザイン",
+        "ai": "AI/ML",
+        "mobile": "モバイル",
+        "web": "Web開発"
+      },
+      "errors": {
+        "loadFailed": "コンペティションの読み込みに失敗しました",
+        "deleteFailed": "コンペティションの削除に失敗しました",
+        "saveFailed": "コンペティションの保存に失敗しました"
+      },
+      "confirm": {
+        "deleteMessage": "このコンペティションを削除してもよろしいですか？",
+        "deleteTitle": "コンペティションを削除"
+      },
+      "messages": {
+        "deleted": "コンペティションが正常に削除されました",
+        "created": "コンペティションが正常に作成されました",
+        "updated": "コンペティションが正常に更新されました"
+      },
+      "validation": {
+        "titleRequired": "タイトルは必須です",
+        "categoryRequired": "カテゴリは必須です",
+        "startDateRequired": "開始日は必須です",
+        "endDateRequired": "終了日は必須です",
+        "endDateAfterStart": "終了日は開始日より後である必要があります",
+        "phaseRequired": "フェーズは必須です",
+        "descriptionRequired": "説明は必須です",
+        "heroImageRequired": "ヒーロー画像は必須です",
+        "statusRequired": "ステータスは必須です"
+      },
+      "empty": {
+        "title": "コンペティションが見つかりません",
+        "description": "現在表示するコンペティションがありません。"
+      },
+      "difficulty": {
+        "beginner": "初級",
+        "intermediate": "中級",
+        "advanced": "上級",
+        "expert": "エキスパート"
+      },
+      "prizeTypes": {
+        "main": "メイン賞",
+        "special": "特別賞",
+        "participation": "参加賞"
+      },
+      "timelineVariants": {
+        "default": "デフォルト",
+        "success": "成功",
+        "warning": "警告",
+        "error": "エラー",
+        "info": "情報"
+      },
+      "sponsorTiers": {
+        "platinum": "プラチナ",
+        "gold": "ゴールド",
+        "silver": "シルバー",
+        "bronze": "ブロンズ",
+        "partner": "パートナー"
+      },
+      "online": "オンライン",
+      "offline": "オフライン",
+      "featured": "注目"
+    },
+    "events": {
+      "title": "イベント管理",
+      "subtitle": "すべてのイベントを管理・監視",
+      "actions": {
+        "addEvent": "イベントを追加",
+        "view": "表示",
+        "edit": "編集",
+        "delete": "削除"
+      },
+      "filters": {
+        "searchPlaceholder": "イベントを検索...",
+        "categoryPlaceholder": "すべてのカテゴリ",
+        "statusPlaceholder": "すべてのステータス",
+        "typePlaceholder": "すべてのタイプ"
+      },
+      "table": {
+        "id": "ID",
+        "title": "タイトル",
+        "startDate": "開始日",
+        "endDate": "終了日",
+        "status": "ステータス",
+        "participants": "参加者",
+        "actions": "操作"
+      },
+      "status": {
+        "published": "公開済み",
+        "draft": "下書き"
+      },
+      "dialog": {
+        "createTitle": "新しいイベントを作成",
+        "editTitle": "イベントを編集",
+        "viewTitle": "イベント詳細"
+      },
+      "form": {
+        "title": "タイトル",
+        "titlePlaceholder": "イベントタイトルを入力",
+        "category": "カテゴリ",
+        "categoryPlaceholder": "カテゴリを選択",
+        "thumbnail": "サムネイル",
+        "chooseThumbnail": "サムネイルを選択",
+        "thumbnailHelp": "サムネイル画像をアップロード（JPG、PNG、最大2MB）",
+        "startDate": "開始日",
+        "startDatePlaceholder": "開始日を選択",
+        "endDate": "終了日",
+        "endDatePlaceholder": "終了日を選択",
+        "description": "説明",
+        "descriptionPlaceholder": "イベントの説明を入力",
+        "tags": "タグ",
+        "tagsPlaceholder": "カンマ区切りでタグを入力",
+        "tagsHelp": "関連するタグを追加してユーザーがこのイベントを見つけやすくします",
+        "publish": "公開",
+        "basicInfo": "基本情報",
+        "removeThumbnail": "サムネイルを削除",
+        "dateTime": "日時",
+        "content": "コンテンツ",
+        "descriptionHelp": "イベントの詳細な説明を提供してください",
+        "settings": "設定",
+        "publishHelp": "このイベントを公開してユーザーに表示します"
+      },
+      "details": {
+        "startDate": "開始日",
+        "endDate": "終了日",
+        "description": "説明",
+        "tags": "タグ",
+        "createdAt": "作成日",
+        "updatedAt": "更新日",
+        "dateTime": "日時",
+        "metadata": "メタデータ",
+        "createdBy": "作成者"
+      },
+      "types": {
+        "event": "イベント",
+        "competition": "コンペティション",
+        "workshop": "ワークショップ"
+      },
+      "categories": {
+        "technology": "テクノロジー",
+        "business": "ビジネス",
+        "startup": "スタートアップ",
+        "innovation": "イノベーション",
+        "competition": "コンペティション"
+      },
+      "errors": {
+        "loadFailed": "イベントの読み込みに失敗しました",
+        "deleteFailed": "イベントの削除に失敗しました",
+        "saveFailed": "イベントの保存に失敗しました"
+      },
+      "confirm": {
+        "deleteMessage": "このイベントを削除してもよろしいですか？",
+        "deleteTitle": "イベントを削除"
+      },
+      "messages": {
+        "deleted": "イベントが正常に削除されました",
+        "created": "イベントが正常に作成されました",
+        "updated": "イベントが正常に更新されました"
+      },
+      "validation": {
+        "titleRequired": "タイトルは必須です",
+        "categoryRequired": "カテゴリは必須です",
+        "startDateRequired": "開始日は必須です",
+        "endDateRequired": "終了日は必須です",
+        "endDateAfterStart": "終了日は開始日より後である必要があります",
+        "descriptionRequired": "説明は必須です"
+      },
+      "empty": {
+        "title": "イベントが見つかりません",
+        "description": "現在表示するイベントがありません。"
+      }
+    },
+    "news": {
+      "title": "ニュース管理",
+      "subtitle": "ニュース記事を管理・公開",
+      "actions": {
+        "addNews": "ニュースを追加",
+        "view": "表示",
+        "edit": "編集",
+        "delete": "削除"
+      },
+      "filters": {
+        "searchPlaceholder": "ニュースを検索...",
+        "categoryPlaceholder": "すべてのカテゴリ",
+        "statusPlaceholder": "すべてのステータス"
+      },
+      "table": {
+        "id": "ID",
+        "title": "タイトル",
+        "status": "ステータス",
+        "likes": "いいね",
+        "comments": "コメント",
+        "createdAt": "作成日",
+        "actions": "操作"
+      },
+      "status": {
+        "published": "公開済み",
+        "draft": "下書き"
+      },
+      "dialog": {
+        "createTitle": "新しい記事を作成",
+        "editTitle": "記事を編集",
+        "viewTitle": "記事詳細"
+      },
+      "form": {
+        "title": "タイトル",
+        "titlePlaceholder": "記事タイトルを入力",
+        "category": "カテゴリ",
+        "categoryPlaceholder": "カテゴリを選択",
+        "thumbnail": "サムネイル",
+        "chooseThumbnail": "サムネイルを選択",
+        "thumbnailHelp": "サムネイル画像をアップロード（JPG、PNG、最大2MB）",
+        "content": "コンテンツ",
+        "contentPlaceholder": "記事コンテンツを入力",
+        "tags": "タグ",
+        "tagsPlaceholder": "カンマ区切りでタグを入力",
+        "tagsHelp": "関連するタグを追加してユーザーがこの記事を見つけやすくします",
+        "publish": "公開"
+      },
+      "details": {
+        "content": "コンテンツ",
+        "tags": "タグ",
+        "createdAt": "作成日",
+        "updatedAt": "更新日"
+      },
+      "categories": {
+        "technology": "テクノロジー",
+        "business": "ビジネス",
+        "startup": "スタートアップ",
+        "innovation": "イノベーション"
+      },
+      "errors": {
+        "loadFailed": "ニュースの読み込みに失敗しました",
+        "deleteFailed": "記事の削除に失敗しました",
+        "saveFailed": "記事の保存に失敗しました"
+      },
+      "confirm": {
+        "deleteMessage": "この記事を削除してもよろしいですか？",
+        "deleteTitle": "記事を削除"
+      },
+      "messages": {
+        "deleted": "記事が正常に削除されました",
+        "created": "記事が正常に作成されました",
+        "updated": "記事が正常に更新されました"
+      },
+      "validation": {
+        "titleRequired": "タイトルは必須です",
+        "categoryRequired": "カテゴリは必須です",
+        "contentRequired": "コンテンツは必須です"
+      },
+      "empty": {
+        "title": "記事が見つかりません",
+        "description": "現在表示する記事がありません。"
+      }
+    },
+    "users": {
+      "title": "ユーザー管理",
+      "subtitle": "システムユーザーとその権限を管理",
+      "actions": {
+        "addUser": "ユーザーを追加",
+        "view": "表示",
+        "edit": "編集",
+        "delete": "削除",
+        "refresh": "更新",
+        "viewProfile": "プロフィールを表示"
+      },
+      "filters": {
+        "searchPlaceholder": "メールアドレスでユーザーを検索...",
+        "statusPlaceholder": "ステータスでフィルター",
+        "permissionPlaceholder": "権限でフィルター",
+        "permission": "権限",
+        "clear": "フィルターをクリア"
+      },
+      "table": {
+        "id": "ID",
+        "email": "メールアドレス",
+        "permission": "権限",
+        "createdAt": "作成日",
+        "updatedAt": "更新日",
+        "actions": {
+          "view": "表示",
+          "edit": "編集",
+          "generateToken": "トークン生成",
+          "delete": "削除"
+        },
+        "title": "ユーザー",
+        "bulkUpdate": "一括権限更新",
+        "noEmail": "メールアドレスなし",
+        "googleAuth": "Google認証",
+        "facebookAuth": "Facebook認証",
+        "emailAuth": "メール認証",
+        "columns": {
+          "id": "ID",
+          "email": "メールアドレス",
+          "authMethod": "認証方法",
+          "permission": "権限",
+          "createdDate": "作成日",
+          "actions": "操作"
+        }
+      },
+      "dialog": {
+        "createTitle": "新規ユーザー作成",
+        "editTitle": "ユーザー編集",
+        "viewTitle": "ユーザー詳細"
+      },
+      "form": {
+        "email": "メールアドレス",
+        "emailPlaceholder": "メールアドレスを入力",
+        "password": "パスワード",
+        "passwordPlaceholder": "パスワードを入力",
+        "permission": "権限",
+        "permissionPlaceholder": "権限レベルを選択",
+        "info": "ユーザー情報",
+        "infoPlaceholder": "ユーザー情報を入力",
+        "basicInfo": "基本情報",
+        "personalInfo": "個人情報",
+        "name": "名前",
+        "namePlaceholder": "フルネームを入力",
+        "phone": "電話番号",
+        "phonePlaceholder": "電話番号を入力",
+        "location": "場所",
+        "locationPlaceholder": "場所を入力",
+        "title": "タイトル",
+        "titlePlaceholder": "職位を入力",
+        "newPassword": "新しいパスワード",
+        "newPasswordPlaceholder": "新しいパスワードを入力",
+        "confirmPassword": "パスワード確認",
+        "confirmPasswordPlaceholder": "新しいパスワードを確認",
+        "passwordDescription": "現在のパスワードを保持する場合は空白のままにしてください"
+      },
+      "details": {
+        "id": "ID",
+        "email": "メールアドレス",
+        "permission": "権限",
+        "createdAt": "作成日",
+        "updatedAt": "更新日",
+        "info": "情報",
+        "basicInfo": "基本情報",
+        "timestamps": "タイムスタンプ",
+        "personalInfo": "個人情報",
+        "authMethod": "認証方法",
+        "name": "名前",
+        "phone": "電話番号",
+        "location": "場所",
+        "title": "タイトル"
+      },
+      "status": {
+        "active": "アクティブ",
+        "inactive": "非アクティブ"
+      },
+      "permissions": {
+        "admin": "管理者",
+        "moderator": "モデレーター",
+        "user": "ユーザー",
+        "unknown": "不明",
+        "none": "なし",
+        "basic": "基本",
+        "news": "ニュース管理",
+        "events": "イベント管理",
+        "startups": "スタートアップ管理"
+      },
+      "errors": {
+        "loadFailed": "ユーザーの読み込みに失敗しました",
+        "saveFailed": "ユーザーの保存に失敗しました",
+        "deleteFailed": "ユーザーの削除に失敗しました",
+        "tokenGenerationFailed": "トークンの生成に失敗しました",
+        "bulkPermissionFailed": "権限の更新に失敗しました",
+        "loadUserFailed": "ユーザー詳細の読み込みに失敗しました",
+        "updateFailed": "ユーザーの更新に失敗しました",
+        "passwordMismatch": "パスワードが一致しません",
+        "tokenCopyFailed": "トークンのコピーに失敗しました"
+      },
+      "confirm": {
+        "deleteMessage": "このユーザーを削除してもよろしいですか？",
+        "deleteTitle": "ユーザーを削除",
+        "delete": "ユーザーを削除"
+      },
+      "messages": {
+        "deleted": "ユーザーが正常に削除されました",
+        "created": "ユーザーが正常に作成されました",
+        "updated": "ユーザーが正常に更新されました"
+      },
+      "validation": {
+        "emailRequired": "メールアドレスは必須です",
+        "emailInvalid": "無効なメールアドレス形式です",
+        "passwordRequired": "パスワードは必須です",
+        "permissionRequired": "権限は必須です"
+      },
+      "stats": {
+        "totalUsers": {
+          "title": "総ユーザー数"
+        },
+        "emailUsers": {
+          "title": "メールユーザー"
+        },
+        "googleUsers": {
+          "title": "Googleユーザー"
+        },
+        "adminUsers": {
+          "title": "管理者ユーザー"
+        }
+      },
+      "search": {
+        "placeholder": "メールアドレスでユーザーを検索..."
+      },
+      "modals": {
+        "create": {
+          "title": "新規ユーザー作成",
+          "description": "システムに新しいユーザーを追加"
+        },
+        "view": {
+          "title": "ユーザー詳細"
+        },
+        "edit": {
+          "title": "ユーザー編集"
+        },
+        "token": {
+          "title": "生成されたトークン",
+          "description": "このトークンはAPI認証に使用できます",
+          "copy": "トークンをコピー",
+          "expiresIn": "有効期限",
+          "userId": "ユーザーID"
+        },
+        "bulkPermission": {
+          "title": "一括権限更新",
+          "description": "選択されたユーザーの権限を更新",
+          "selectPermission": "権限を選択",
+          "apply": "変更を適用"
+        }
+      },
+      "success": {
+        "tokenGenerated": "トークンが正常に生成されました",
+        "userDeleted": "ユーザーが正常に削除されました",
+        "bulkPermissionUpdated": "権限が正常に更新されました",
+        "userUpdated": "ユーザーが正常に更新されました",
+        "tokenCopied": "トークンがクリップボードにコピーされました"
+      },
+      "empty": {
+        "title": "ユーザーが見つかりません",
+        "description": "現在表示するユーザーがありません。"
+      }
+    },
+    "errors": {
+      "loadStatsFailed": "ダッシュボード統計の読み込みに失敗しました"
+    },
+    "academyManagement": {
+      "recentContent": "最近のコンテンツ",
+      "noContent": "コンテンツが見つかりません",
+      "actions": {
+        "edit": "編集",
+        "view": "表示",
+        "addCourse": "コースを追加",
+        "viewAll": "すべて表示",
+        "manageCategories": "カテゴリを管理"
+      },
+      "quickActions": "クイックアクション",
+      "title": "アカデミー管理",
+      "viewAll": "すべて表示"
+    },
+    "startupManagement": {
+      "recentProfiles": "最近のプロフィール",
+      "noProfiles": "プロフィールが見つかりません",
+      "actions": {
+        "edit": "編集",
+        "view": "表示",
+        "addProfile": "プロフィールを追加",
+        "viewAll": "すべて表示",
+        "manageCategories": "カテゴリを管理"
+      },
+      "quickActions": "クイックアクション",
+      "title": "スタートアップ管理",
+      "viewAll": "すべて表示"
+    },
+    "websiteManagement": {
+      "recentPages": "最近のページ",
+      "noContent": "コンテンツが見つかりません",
+      "actions": {
+        "edit": "編集",
+        "view": "表示",
+        "addPage": "ページを追加",
+        "viewAll": "すべて表示",
+        "manageSettings": "設定を管理"
+      },
+      "quickActions": "クイックアクション",
+      "title": "ウェブサイト管理",
+      "viewAll": "すべて表示"
+    }
+  },
+  "timeline": {
+    "title": "タイムライン",
+    "variants": {
+      "default": "デフォルト",
+      "vertical": "縦",
+      "horizontal": "横"
+    },
+    "alignments": {
+      "left": "左",
+      "center": "中央",
+      "right": "右"
+    },
+    "sizes": {
+      "sm": "小",
+      "md": "中",
+      "lg": "大"
+    },
+    "events": {
+      "opening": "開会",
+      "networkLaunch": "ネットワークローンチ",
+      "workshopStartup": "ワークショップ：初心者向けスタートアップ基礎",
+      "workshopAI": "AI・ブロックチェーンワークショップ",
+      "closing": "閉会"
+    }
+  },
+  "carousel": {
+    "previousSlide": "前のスライド",
+    "nextSlide": "次のスライド",
+    "goToSlide": "スライド {slide} / {total} に移動",
+    "slideImage": "スライド {index} の画像",
+    "thumbnailImage": "サムネイル {index} の画像"
+  },
+  "error": {
+    "titles": {
+      "400": "無効なリクエスト",
+      "401": "認証が必要",
+      "403": "アクセス禁止",
+      "404": "ページが見つかりません",
+      "408": "リクエストタイムアウト",
+      "500": "内部サーバーエラー",
+      "502": "不正なゲートウェイ",
+      "503": "サービス利用不可",
+      "default": "問題が発生しました"
+    },
+    "messages": {
+      "400": "サーバーがリクエストを理解できませんでした。入力を確認してもう一度お試しください。",
+      "401": "このリソースにアクセスするには認証が必要です。ログインしてもう一度お試しください。",
+      "403": "このリソースにアクセスする権限がありません。エラーと思われる場合はサポートにお問い合わせください。",
+      "404": "お探しのページは削除されたか、名前が変更されたか、一時的に利用できない可能性があります。",
+      "408": "サーバーの応答時間が長すぎました。接続を確認してもう一度お試しください。",
+      "500": "技術的な問題が発生しています。チームに通知済みで、修正に取り組んでいます。",
+      "502": "サーバーが無効な応答を受信しました。後でもう一度お試しください。",
+      "503": "メンテナンスのためサービスが一時的に利用できません。しばらくしてからもう一度お試しください。",
+      "default": "予期しないエラーが発生しました。もう一度お試しいただくか、問題が続く場合はサポートにお問い合わせください。"
+    },
+    "actions": {
+      "retry": "もう一度試す",
+      "home": "ホームに戻る",
+      "back": "戻る"
+    },
+    "details": {
+      "title": "技術的詳細"
+    },
+    "help": {
+      "text": "ヘルプが必要ですか？以下のリソースが役に立つかもしれません：",
+      "support": "サポートセンター",
+      "docs": "ドキュメント",
+      "contact": "お問い合わせ"
+    },
+    "footer": {
+      "rights": "全著作権所有。"
+    }
+  },
+  "home": {
+    "title": "私たちのウェブサイトへようこそ",
+    "subtitle": "素晴らしいデジタル体験を構築",
+    "description": "私たちは情熱的な開発者チームで、現代企業向けの革新的なソリューションを作成しています。Web開発、モバイルアプリケーション、デジタルトランスフォーメーションにわたる専門知識を持っています。",
+    "features": {
+      "title": "私たちの特徴",
+      "responsive": {
+        "title": "レスポンシブデザイン",
+        "description": "すべてのデバイスで完璧に動作する美しいデザイン"
+      },
+      "performance": {
+        "title": "高性能",
+        "description": "速度とユーザーエクスペリエンスに最適化"
+      },
+      "secure": {
+        "title": "安全で信頼性が高い",
+        "description": "セキュリティと信頼性を念頭に構築"
+      },
+      "support": {
+        "title": "24/7サポート",
+        "description": "すべてのニーズに24時間体制でサポート"
+      }
+    },
+    "stats": {
+      "projects": "完了プロジェクト",
+      "clients": "満足したクライアント",
+      "experience": "年の経験",
+      "team": "チームメンバー"
+    },
+    "cta": {
+      "title": "始める準備はできましたか？",
+      "description": "デジタルニーズを私たちに信頼する数千の満足したお客様に参加してください。",
+      "action": "プロジェクトを開始"
+    },
+    "achievements": {
+      "title1": "私たちの",
+      "title2": "実績",
+      "stats": {
+        "regions": {
+          "number": "8",
+          "label": "地域"
+        },
+        "members": {
+          "number": "10,000+",
+          "label": "ネットワークメンバー"
+        },
+        "startups": {
+          "number": "2000+",
+          "label": "データスタートアップ"
+        },
+        "events": {
+          "number": "100+",
+          "label": "イベント"
+        }
+      }
+    },
+    "ecosystems": {
+      "title": "HUBエコシステム",
+      "subtitle": "HUBエコシステム - スタートアップエクセレンスのための統合エコシステム",
+      "items": {
+        "network": {
+          "title": "HUBネットワーク",
+          "description": "スタートアップムーブメントを推進するベトナム人イノベーターのグローバルコミュニティ。"
+        },
+        "startups": {
+          "title": "スタートアップ",
+          "description": "HUBのエコシステムに参加し、サポートを開放するゲートウェイとして機能するグローバルスタートアップコンペティション。"
+        },
+        "academy": {
+          "title": "HUBアカデミー",
+          "description": "チームを結成しアイデアを立ち上げるためのスタートアップ知識と実践的スキルを個人に提供。"
+        },
+        "challenge": {
+          "title": "HUBチャレンジ",
+          "description": "成長段階のスタートアップが運営を改善し、トラクションを構築し、資金調達の準備をするのを支援。"
+        }
+      }
+    },
+    "hero": {
+      "title1": "1HUB",
+      "title2": "ネットワーク",
+      "subtitle": "ベトナムのスタートアップをグローバル成功へ導く",
+      "cta": "今すぐ登録"
+    },
+    "empower": {
+      "title": "ベトナム起業家を<br><span class='text-cyan-custom'>グローバルに</span><br>エンパワーメント",
+      "features": {
+        "verifiedProfiles": "検証済みスタートアップ<br>プロフィールとデータ",
+        "knowledge": "専門知識<br>とリソース",
+        "globalStage": "イノベーションの<br>グローバルステージ",
+        "connections": "意味のあるビジネス<br>コネクション",
+        "relationships": "長期的な戦略的<br>パートナーシップ"
+      }
+    },
+    "journey": {
+      "title1": "もしあなたが",
+      "title2": "なら",
+      "roles": {
+        "founder": {
+          "title": "スタートアップ<br>創業者",
+          "description": "あなたの成功が私たちの使命です。より速く構築し、よりスマートに接続し、より良い資金調達を。"
+        },
+        "investors": {
+          "title": "投資家",
+          "description": "検証済みスタートアップを発見し、私たちのエコシステム内で有望な創業者とつながりましょう。"
+        },
+        "experts": {
+          "title": "エキスパート",
+          "description": "知識を共有し、次世代のベトナム起業家をメンターしましょう。"
+        },
+        "hubRegion": {
+          "title": "HUB<br>地域",
+          "description": "地域のスタートアップコミュニティをリードし、ローカルイノベーションエコシステムを推進します。"
+        },
+        "others": {
+          "title": "その他",
+          "description": "サポーター、パートナー、またはスタートアップ愛好家として私たちのコミュニティに参加しましょう。"
+        }
+      }
+    },
+    "partners": {
+      "title": "私たちの",
+      "titleHighlight": "パートナー",
+      "categories": {
+        "strategic": "戦略的パートナー",
+        "media": "メディアパートナー",
+        "community": "コミュニティパートナー",
+        "venture": "ベンチャーパートナー",
+        "state": "政府パートナー",
+        "university": "大学パートナー"
+      }
+    }
+  },
+  "about": {
+    "title": "会社概要",
+    "description": "私たちの会社とミッションについて詳しく学ぶ",
+    "hero": {
+      "title": "について",
+      "titleHighlight": "HUB",
+      "description": "ベトナムのスタートアップエコシステムをリードし、起業家精神を持つ若者をサポートするグローバルネットワークを構築しています。"
+    },
+    "mission": {
+      "backgroundText": "私たちのミッション",
+      "mission1": {
+        "title": "基本的なスタートアップ知識を持つ個人を教育する",
+        "imageAlt": "教育セッション"
+      },
+      "mission2": {
+        "title": "資金調達と投資機会でスタートアップをインキュベート・加速する",
+        "imageAlt": "スタートアップチームの作業"
+      },
+      "mission3": {
+        "title": "持続可能なコミュニティとデータ駆動型プラットフォームを構築する",
+        "imageAlt": "チームワークとコミュニティ"
+      }
+    },
+    "events": {
+      "title": "イベント",
+      "event1": {
+        "alt": "チェスゲーム"
+      },
+      "event2": {
+        "title": "HUBチャレンジ",
+        "date": "ハノイ、2025年5月10日",
+        "alt": "メダル"
+      },
+      "event3": {
+        "alt": "ランナー"
+      }
+    },
+    "ecosystem": {
+      "title": "HUBのエコシステム",
+      "description": "インタラクティブマップを探索して、HUBが世界中の地域、クラブ、メンバーをどのように接続しているかを発見しましょう！",
+      "cta": "各HUB地域をクリックして詳細を確認",
+      "mapAlt": "HUBエコシステムの世界地図",
+      "structure": "HUBの構造は、8つの地域HUBを監督する中央執行部で構成され、各HUBが地域のメンバークラブを管理しています。このフレームワークは、地域コミュニティをサポートしながらグローバルな調整を確保します。"
+    },
+    "clubs": {
+      "title": "エコシステム内のクラブ",
+      "seeAll": "すべて表示",
+      "explore": "探索",
+      "club1": {
+        "name": "TEC FTU – 未来起業家クラブ",
+        "location": "ハノイ",
+        "logoAlt": "TEC FTUロゴ"
+      },
+      "club2": {
+        "name": "SAT - 起業とテクノロジークラブ",
+        "location": "ハノイ",
+        "logoAlt": "SATロゴ"
+      },
+      "club3": {
+        "name": "ハノイ医科大学イノベーション・起業支援クラブ",
+        "location": "ハノイ",
+        "logoAlt": "SISCロゴ"
+      },
+      "club4": {
+        "name": "USH-USLA起業・イノベーションクラブ",
+        "location": "ハノイ",
+        "logoAlt": "ULSA START-UP HUBロゴ"
+      }
+    },
+    "cta": {
+      "title": "私たちの一員になりたいですか？",
+      "titleHighlight": "インパクトを与える準備はできていますか？",
+      "button": "今すぐ登録"
+    }
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "description": "私たちのチームにご連絡ください",
+    "form": {
+      "name": "氏名",
+      "email": "メールアドレス",
+      "phone": "電話番号",
+      "subject": "件名",
+      "message": "メッセージ",
+      "send": "メッセージを送信"
+    },
+    "info": {
+      "address": "住所",
+      "phone": "電話",
+      "email": "メール",
+      "hours": "営業時間"
+    }
+  },
+  "footer": {
+    "company": "会社",
+    "products": "製品",
+    "resources": "リソース",
+    "support": "サポート",
+    "legal": {
+      "privacy": "プライバシーポリシー",
+      "terms": "利用規約"
+    },
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copyright": "© 2024 あなたの会社。全著作権所有。",
+    "social": "フォローする",
+    "keyProjects": {
+      "title": "主要プロジェクト",
+      "hubChallenge": "HUBチャレンジ",
+      "academy": "アカデミー",
+      "accelerator": "アクセラレーター",
+      "launchpad": "ローンチパッド"
+    },
+    "hubEcosystem": {
+      "title": "HUBエコシステム",
+      "aboutHub": "HUBについて",
+      "community": "コミュニティ",
+      "forInvestors": "投資家向け",
+      "careers": "キャリア",
+      "faqs": "よくある質問"
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "address": "Tầng 3, Showtime D12 Giảng Võ, Quận Ba Đình, Vietnam",
+      "phone": "0902053898",
+      "email": "global{'@'}1hub.network"
+    }
+  },
+  "login": {
+    "title": "ログイン",
+    "email": "メールアドレス",
+    "emailPlaceholder": "メールアドレスを入力してください",
+    "password": "パスワード",
+    "passwordPlaceholder": "パスワードを入力してください",
+    "submit": "ログイン",
+    "validation": {
+      "emailRequired": "メールアドレスは必須です。",
+      "emailInvalid": "有効なメールアドレスを入力してください。",
+      "passwordRequired": "パスワードは必須です。",
+      "passwordMinLength": "パスワードは6文字以上である必要があります。"
+    },
+    "error": {
+      "invalidCredentials": "無効なメールアドレスまたはパスワードです。もう一度お試しください。",
+      "networkError": "ネットワークエラーです。後でもう一度お試しください。",
+      "general": "予期せぬエラーが発生しました。もう一度お試しください。"
+    }
+  },
+  "meta": {
+    "home": {
+      "title": "ホーム - あなたのウェブサイト",
+      "description": "私たちのウェブサイトへようこそ - 素晴らしいデジタル体験を構築"
+    },
+    "about": {
+      "title": "会社概要 - あなたのウェブサイト",
+      "description": "私たちの会社とミッションについて詳しく学ぶ"
+    },
+    "contact": {
+      "title": "お問い合わせ - あなたのウェブサイト",
+      "description": "私たちのチームにご連絡ください"
+    },
+    "login": {
+      "title": "ログイン - あなたのウェブサイト",
+      "description": "アカウントにログイン"
+    }
+  },
+  "listPorts": {
+    "filters": {
+      "location": "場所",
+      "university": "大学",
+      "clubs": "クラブ",
+      "time": "時間",
+      "all": "すべて",
+      "upcoming": "予定",
+      "past": "過去"
+    },
+    "controls": {
+      "filter": "フィルター",
+      "searchPlaceholder": "検索"
+    },
+    "sections": {
+      "upcoming": "予定",
+      "during": "進行中",
+      "past": "過去",
+      "all": "すべて"
+    },
+    "empty": {
+      "noItems": "アイテムが見つかりません"
+    }
+  },
+  "pages": {
+    "practice": {
+      "topic": {
+        "virtualSpeakingRoomTitle": "バーチャルスピーキングルーム",
+        "speakingRoomDescription": "没入型バーチャルスピーキングルーム 🌱 {completed}/{total} シチュエーション完了",
+        "searchPlaceholder": "🔍 学習したいトピックを検索",
+        "mascotAlt": "マスコット",
+        "createCustomTopicButton": "カスタムトピックを作成",
+        "forYouSectionTitle": "あなたへ",
+        "lessonIllustrationAlt": "レッスンイラスト",
+        "tabs": {
+          "forYou": "あなたへ",
+          "hotTopics": "人気トピック",
+          "greetingsAndIntroductions": "挨拶と自己紹介",
+          "situationHandling": "状況対応",
+          "dailyConversation": "日常会話"
+        },
+        "speakingRoomBadge": "スピーキングルーム",
+        "intro": {
+          "lessonContentTitle": "レッスン内容",
+          "knowledgeTitle": "知識",
+          "tasksTitle": "タスク",
+          "backToList": "リストに戻る",
+          "lessonDefaultTitle": "練習セッション",
+          "roleGuideLabel": "ガイド",
+          "roleTouristLabel": "観光客",
+          "startButton": "練習を開始"
+        }
+      },
+      "speaking": {
+        "scenario": {
+          "descriptionTitle": "シナリオ説明",
+          "description": "友人が健康的なライフスタイルについてアドバイスを求めています。バランスの取れた食事と定期的な運動の利点について話し合います。会話が終わったら、友人に感謝し、幸運を祈ります。"
+        },
+        "microphone": {
+          "doneButton": "完了（仮）",
+          "recordingAlert": "録音機能は近日公開予定です！"
+        },
+        "feedback": {
+          "lessonTitle": "健康的なライフスタイルチャット",
+          "overallFeedback": "健康的なライフスタイルの習慣について話し合うのは素晴らしい仕事でした！あなたの回答は明確で、トピックに関連していました。バランスの取れた食事と定期的な運動についてのヒントを効果的に共有しました。",
+          "detailedFeedback": "発音は一般的に良好でしたが、「healthy」と「through」の「th」音に注意してください。フィットネスに関連する語彙は豊富ですが、より多様な文構造を使用してみてください。例えば、「I eat a lot of vegetables」の代わりに、「My diet is rich in vegetables」や「I incorporate many vegetables into my meals」と言うことができます。自然な会話の流れを練習し続けてください。",
+          "suggestion1": "「th」音を練習する。",
+          "suggestion2": "文構造を拡張する。",
+          "suggestion3": "より多くのフォローアップ質問に取り組む。"
+        }
+      }
+    }
+  },
+  "auth": {
+    "socialLogin": {
+      "orSignUpWith": "またはサインアップ",
+      "signIn": "サインイン",
+      "signUp": "サインアップ",
+      "orSignInWith": "またはサインイン",
+      "signInWith": "サインイン"
+    },
+    "login": {
+      "validation": {
+        "emailRequired": "メールアドレスは必須です。",
+        "emailValid": "有効なメールアドレスを入力してください。",
+        "passwordRequired": "パスワードは必須です。",
+        "passwordMinLength": "パスワードは6文字以上である必要があります。"
+      },
+      "successTitle": "ログイン成功",
+      "successMessage": "ログインに成功しました！",
+      "errorMessage": "ログイン中にエラーが発生しました。もう一度お試しください。",
+      "errorTitle": "ログインエラー",
+      "welcomeTitle": "GeCoAIへようこそ！",
+      "emailLabel": "メール",
+      "passwordLabel": "パスワード",
+      "forgotPassword": "パスワードをお忘れですか？",
+      "loginButton": "ログイン",
+      "noAccountPrompt": "アカウントをお持ちでない方は",
+      "registerNow": "今すぐ登録",
+      "failedMessage": "ログインに失敗しました"
+    },
+    "register": {
+      "validation": {
+        "fullNameRequired": "フルネームは必須です。",
+        "nameRequired": "名前は必須です。",
+        "emailRequired": "メールアドレスは必須です。",
+        "emailValid": "メールアドレスは有効である必要があります。",
+        "phoneRequired": "電話番号は必須です。",
+        "phoneValid": "電話番号は10桁または11桁である必要があります。",
+        "genderRequired": "性別は必須です。",
+        "dateOfBirthRequired": "生年月日は必須です。",
+        "locationRequired": "所在地/地域は必須です。",
+        "currentlyAtUniversityRequired": "現在大学に在籍しているかお答えください。",
+        "universityRequired": "大学は必須です。",
+        "majorRequired": "専攻は必須です。",
+        "isHubMemberRequired": "HUBメンバーかどうかお答えください。",
+        "fieldRequired": "このフィールドは必須です。",
+        "passwordRequired": "パスワードは必須です。",
+        "passwordMinLength": "パスワードは6文字以上である必要があります。",
+        "rePasswordRequired": "パスワードの再入力は必須です。",
+        "passwordsDoNotMatch": "パスワードが一致しません。",
+        "formInvalid": "フォームが無効です。フィールドを確認してください。",
+        "confirmPasswordRequired": "パスワード確認は必須です",
+        "passwordMismatch": "パスワードが一致しません"
+      },
+      "successTitle": "登録成功",
+      "successMessage": "登録が成功しました！",
+      "errorMessage": "登録に失敗しました。もう一度お試しください。",
+      "errorTitle": "登録エラー",
+      "welcomeTitle": "GeCoAIへようこそ",
+      "fullNameLabel": "フルネーム",
+      "emailLabel": "メールアドレス",
+      "phoneNumberLabel": "電話番号",
+      "passwordLabel": "パスワード",
+      "rePasswordLabel": "パスワード再入力",
+      "registerButton": "登録",
+      "hasAccountPrompt": "すでにアカウントをお持ちですか？",
+      "loginNow": "今すぐログイン",
+      "title": "サインアップ",
+      "sections": {
+        "personalInfo": {
+          "title": "1. 個人情報",
+          "subtitle": "あなたの基本的な情報"
+        },
+        "background": {
+          "title": "2. 経歴",
+          "subtitle": "あなたの教育および職歴"
+        },
+        "accountInfo": {
+          "title": "3. アカウント情報",
+          "subtitle": "アカウントの詳細"
+        }
+      },
+      "fields": {
+        "name": "名前",
+        "email": "メール",
+        "phone": "電話番号",
+        "gender": "性別",
+        "chooseOption": "オプションを選択",
+        "genderOptions": {
+          "male": "男性",
+          "female": "女性",
+          "other": "その他"
+        },
+        "dob": "生年月日",
+        "location": "所在地/地域",
+        "website": "ウェブサイト",
+        "websitePlaceholder": "ウェブサイトリンク",
+        "facebook": "Facebook",
+        "facebookPlaceholder": "Facebookリンク",
+        "linkedin": "LinkedIn",
+        "linkedinPlaceholder": "LinkedInリンク",
+        "uploadCv": "CV アップロード",
+        "uploadCvText": "CVをここにアップロード",
+        "uploadCvDescription": "主要なプロフィール項目が自動入力され、時間を節約し、データの正確性を確保します。",
+        "fileSelected": "ファイルが選択されました",
+        "currentlyAtUni": "現在大学に在籍していますか？",
+        "yes": "はい",
+        "no": "いいえ",
+        "university": "大学",
+        "majoring": "専攻",
+        "hubMember": "HUB ネットワークまたはクラブのメンバーですか",
+        "club": "クラブ",
+        "role": "役割",
+        "workExperience": "職歴",
+        "company": "会社",
+        "jobRole": "役割",
+        "honorReward": "表彰/報酬",
+        "honorTitle": "タイトル",
+        "issuer": "発行者",
+        "password": "パスワード",
+        "confirmPassword": "パスワード確認"
+      },
+      "buttons": {
+        "saveAsDraft": "下書きとして保存",
+        "submit": "送信"
+      },
+      "errors": {
+        "cvUploadFailed": "CVのアップロードに失敗しました",
+        "registrationFailed": "登録に失敗しました",
+        "unexpected": "予期しないエラーが発生しました"
+      },
+      "messages": {
+        "success": "登録が成功しました",
+        "draftSaved": "下書きが正常に保存されました"
+      }
+    }
+  },
+  "eventsCompetition": {
+    "hero": {
+      "title": "イベント＆",
+      "accent": "コンペティション",
+      "location": "ハノイ",
+      "date": "2025-05-10",
+      "challenge": "ハブチャレンジ"
+    },
+    "competition": {
+      "title": "コンペティション"
+    },
+    "events": {
+      "title": "イベント"
+    }
+  },
+  "eventDetail": {
+    "hero": {
+      "title": "HUB Forum",
+      "subtitle": "ベトナムのスタートアップが教育とアクセラレーションを通じてグローバルに拡大できるよう支援する主要なエコシステムになる",
+      "glowText": "HUB FORUM",
+      "description": "新しいフロンティアを探る宇宙飛行士"
+    },
+    "about": {
+      "title": "イベントについて",
+      "description": "動的で困難な経済市場の文脈において、AIやブロックチェーンなどの新技術の出現とともに、Hub Network HCMCは、ベトナムのスタートアップがグローバルに発展できるよう接続と支援のプラットフォームを作成することを目的としてHub Forum 2024を開催します。"
+    },
+    "organizer": {
+      "title": "主催者",
+      "name": "HUB NETWORK"
+    },
+    "partners": {
+      "title": "パートナー"
+    },
+    "timeline": {
+      "title": "タイムライン",
+      "opening": {
+        "title": "開会式",
+        "description": "パートナーとゲストの参加によるHub Forum 2024の正式な開会式。"
+      },
+      "networkLaunch": {
+        "title": "ネットワークローンチ",
+        "description": "戦略的パートナーとのHub Networkの紹介とローンチ。"
+      },
+      "workshopStartup": {
+        "title": "ワークショップ：初心者向け起業家精神の基本",
+        "description": "新しいスタートアップに必要な経験と知識の共有。"
+      },
+      "workshopAI": {
+        "title": "AI＆ブロックチェーンワークショップ",
+        "description": "スタートアップにおけるAIとブロックチェーンのトレンドと応用について議論。"
+      },
+      "closing": {
+        "title": "閉会式",
+        "description": "Hub Forum 2024の閉会式と総括。"
+      }
+    },
+    "speakers": {
+      "title": "スピーカー",
+      "placeholder": "スピーカー{number}",
+      "photoPlaceholder": "写真",
+      "featured": {
+        "name": "ファム・ティ・ホン・ハ",
+        "role": "副社長",
+        "achievement1": "• スタートアップ開発の専門家",
+        "achievement2": "• 多くの成功プロジェクトのアドバイザー",
+        "achievement3": "• 国際会議でのスピーカー"
+      }
+    },
+    "countdown": {
+      "days": "日",
+      "hours": "時間",
+      "minutes": "分"
+    },
+    "actions": {
+      "signUp": "登録",
+      "share": "共有"
+    },
+    "info": {
+      "title": "一般情報",
+      "date": "2024年4月13日 13:00",
+      "location": "トン・ドゥック・タン大学 10階ホール"
+    },
+    "meta": {
+      "title": "HUB Forum - イベント詳細",
+      "description": "HUB Forum 2024に参加 - 教育とアクセラレーションを通じてベトナムのスタートアップがグローバルに発展できるよう接続と支援するプラットフォーム。"
+    }
+  },
+  "competitionDetail": {
+    "hero": {
+      "title": "Kawai",
+      "subtitle": "ベトナムのスタートアップが教育とアクセラレーションを通じてグローバルに拡大できるよう支援する主要なエコシステムになる"
+    },
+    "stats": {
+      "followers": {
+        "number": "12.000+",
+        "label": "フォロワー"
+      },
+      "devices": {
+        "number": "12.000+",
+        "label": "すべてのデバイスを通じて"
+      },
+      "events": {
+        "number": "100",
+        "label": "すべてのデバイスを通じて"
+      },
+      "participants": {
+        "number": "200",
+        "label": "すべてのデバイスを通じて"
+      }
+    },
+    "about": {
+      "title": "コンペティションについて",
+      "titleHighlight": "コンペティション",
+      "description": "変動的で困難な経済市場の課題に直面し、AIやブロックチェーンなどの新技術の出現は、新しい機会であるだけでなく、イノベーションと経済発展を促進する重要な手段でもあります。将来の世代への重要性と影響力の可能性を認識し、Hub Networkの指導の下、Hub Network HCMCネットワークは、技術の発展を将来の世代に最新の知識としてもたらしたいという願いを込めてHub Forum 2024を開催しました。"
+    },
+    "organizer": {
+      "title": "主催者"
+    },
+    "prizes": {
+      "title": "賞品",
+      "first": {
+        "title": "1位 1名",
+        "amount": "30.000.000 VND",
+        "description": "3ラウンドを通じて蓄積された賞金と現物賞品"
+      },
+      "second": {
+        "title": "2位 1名",
+        "amount": "15.000.000 VND",
+        "description": "3ラウンドを通じて蓄積された賞金と現物賞品"
+      },
+      "third": {
+        "title": "3位 1名",
+        "amount": "8.000.000 VND",
+        "description": "3ラウンドを通じて蓄積された賞金と現物賞品"
+      },
+      "favorite": {
+        "title": "最も人気のある起業アイデア賞 1名",
+        "amount": "10.000.000 VND",
+        "description": "投票"
+      },
+      "encouragement": {
+        "title": "奨励賞 2名",
+        "amount": "4.000.000 VND",
+        "description": "3ラウンドを通じて蓄積された賞金と現物賞品"
+      },
+      "techTrend": {
+        "title": "未来技術トレンド賞 4名",
+        "amount": "4.000.000 VND",
+        "description": "3ラウンドを通じて蓄積された賞金と現物賞品"
+      }
+    },
+    "timeline": {
+      "title": "タイムライン",
+      "opening": {
+        "title": "開会式",
+        "description": "イベント開会、ハノイ青年団代表とトン・ドゥック・タン大学代表のスピーチ"
+      },
+      "networkLaunch": {
+        "title": "ネットワークローンチ",
+        "description": "Hub Network HCMCのローンチ - 若者の起業家精神を創造する学生起業クラブのネットワーク"
+      },
+      "workshopStartup": {
+        "title": "ワークショップ：初心者向け起業家精神の基本",
+        "description": "学生が危機の時期に新しい機会を見つけ、自己開発のハンドブックと革新的な起業家精神を開く鍵を提供するキーノートとパネルトーク"
+      },
+      "workshopAI": {
+        "title": "AI＆ブロックチェーンワークショップ",
+        "description": "技術、AI、ブロックチェーンの将来の可能性についての専門的なキーノートとパネルトーク、多様な分野からの創設者と共同創設者の実際の起業ストーリー"
+      }
+    },
+    "whoCanJoin": {
+      "title": "参加資格",
+      "titleHighlight": "は？",
+      "registerButton": "今すぐ登録",
+      "allStages": {
+        "title": "すべての段階に開放",
+        "description": "私たちは彼らの旅のあらゆる段階でスタートアップを受け入れます。"
+      },
+      "noRestrictions": {
+        "title": "業界やセクターに制限なし—テクノロジー",
+        "description": "すべての分野が歓迎されます。"
+      },
+      "teamStructure": {
+        "title": "チーム構造要件",
+        "description": "少なくとも1人のベトナム人創設者（共同創設者または中核的リーダーシップ役割として）。（ベトナムからのスタートアップまたは海外にベトナム人創設者がいるスタートアップに開放。）"
+      }
+    },
+    "partners": {
+      "title": "私たちの",
+      "titleHighlight": "パートナー",
+      "categories": {
+        "strategic": "戦略的パートナー",
+        "media": "メディアパートナー",
+        "community": "コミュニティパートナー",
+        "university": "大学",
+        "venture": "ベンチャーキャピタル",
+        "state": "政府パートナー"
+      }
+    },
+    "actions": {
+      "applyNow": "今すぐ応募"
+    },
+    "meta": {
+      "title": "Kawaiコンペティション - コンペティション詳細",
+      "description": "Kawaiコンペティションに参加 - 教育とアクセラレーションを通じてベトナムのスタートアップがグローバルに拡大できるよう支援する主要なエコシステム。"
+    }
+  },
+  "news": {
+    "pageTitle": "ニュース",
+    "breadcrumb": {
+      "home": "ホーム",
+      "news": "ニュース"
+    },
+    "featured": {
+      "title": "東南アジアのスタートアップ企業の近年の逆流現象",
+      "description": "昨年は、市場経済に損害を与える多くのイベントが記録されました...",
+      "date": "2024/05/30"
+    },
+    "sections": {
+      "startupUpdates": {
+        "title": "スタートアップ更新"
+      },
+      "hubUpdates": {
+        "title": "HUB更新"
+      },
+      "expertSharing": {
+        "title": "専門家の共有"
+      }
+    },
+    "tags": {
+      "technology": "テクノロジー",
+      "news": "ニュース",
+      "startup": "スタートアップ",
+      "hub": "HUB"
+    },
+    "search": {
+      "placeholder": "検索..."
+    },
+    "detail": {
+      "relatedTopics": "関連トピック",
+      "author": "著者",
+      "noContent": "この記事のコンテンツがありません。",
+      "paragraph1": "驚くべき展開で、ビットコイン（BTC）とユーロ・ドル（EUR/USD）為替レートに関連するオプションは、米国株式市場の低迷にもかかわらず、米ドルに対して強さを示しています。この傾向は「アメリカ売り」トレードが勢いを増していることを示唆しています。",
+      "paragraph2": "現在、ビットコインの短期および近接リスクリバーサル（コールオプションに対するプットオプションの需要を測定）はわずかにプラスで、強気のバイアスを示しています。DeribitやAmberdataなどのソースから得られたデータは、近接オプションでプットへの一貫した選好があった以前の傾向からの回復を示しています。",
+      "paragraph3": "コールオプションは買い手に基礎資産への非対称的な上昇エクスポージャーを与え、プットオプションは価格下落から保護します。したがって、コール買い手は暗黙的に強気で、プット買い手は弱気で、予想される価格下落からヘッジまたは利益を得ようとします。",
+      "paragraph4": "ドルに対するBTCとEURコールオプションの選好は、最近投資家の信頼を失った米国資産からの継続的な資本回転と、ビットコイン、ユーロ、金などの他の資産への移行への期待を示しています。",
+      "paragraph5": "月曜日、ダウ・ジョーンズ工業平均は700ポイント以上急落し、月初からの下落率は9％を超えました。同時に、ユーロを含む主要な法定通貨に対するグリーンバックのパフォーマンスを反映するドル指数は、過去3ヶ月で10％下落して98の3年ぶりの低値に達しました。さらに、長期国債の価格が下落し、30年債利回りが5ベーシスポイント以上上昇して4.90％になりました。",
+      "paragraph6": "米国資産の同時売却は、トランプ大統領の貿易戦争とFRB議長ジェローム・パウエルを解任するという彼の報告された意図から生じる政策の不確実性の増加と一致し、取引戦略の再考を求めています。",
+      "paragraph7": "「私たちは歴史的な方法であらゆる種類の相関関係を反転させる戦略的資産配分シフトの中にいます。多くの投資家が一歩下がって、新鮮に考える時です」",
+      "linkText": "NordvigがXで言及",
+      "paragraph8": "。",
+      "paragraph9": "月曜日、BTCは88,000ドルを超えて上昇し、EUR/USDは2021年11月以来の最高値である1.1575に上昇しました。金は初めて1オンスあたり3,400ドルの価格マークを達成し、プレス時点で3,495ドルの新しい生涯最高値に上昇しました。",
+      "meta": {
+        "title": "ニュース詳細 - 1HUBネットワーク",
+        "description": "1HUBネットワークからの最新ニュース記事をお読みください"
+      }
+    },
+    "meta": {
+      "title": "ニュース - 1HUBネットワーク",
+      "description": "1HUBネットワークエコシステムからの最新ニュースとアップデート"
+    },
+    "controls": {
+      "filter": "フィルター"
+    },
+    "filters": {
+      "tags": "タグ",
+      "author": "著者",
+      "all": "すべて",
+      "year": "年"
+    },
+    "empty": {
+      "noArticles": "記事が見つかりません"
+    }
+  },
+  "unauthorized": {
+    "title": "アクセス拒否",
+    "message": "このページにアクセスする権限がありません。これがエラーだと思われる場合は、管理者にお問い合わせください。",
+    "goHome": "ホームに戻る",
+    "goBack": "戻る"
+  },
+  "user": {
+    "account": "アカウント",
+    "dashboard": "ダッシュボード",
+    "settings": "設定",
+    "help": "ヘルプが必要ですか？",
+    "logout": "ログアウト"
+  },
+  "profile": {
+    "personalInformation": "個人情報",
+    "experience": "経験",
+    "education": "学歴",
+    "certifications": "資格",
+    "settings": "設定",
+    "account": "アカウント",
+    "userCorner": "ユーザーコーナー",
+    "password": "パスワード",
+    "changePassword": "パスワード変更",
+    "latestChange": "最終変更",
+    "fullName": "氏名",
+    "title": "役職",
+    "dob": "生年月日",
+    "phoneNumber": "電話番号",
+    "email": "メールアドレス",
+    "location": "所在地",
+    "region": "地域",
+    "jobTitle": "職位",
+    "company": "会社",
+    "role": "役割",
+    "startDate": "開始日",
+    "endDate": "終了日",
+    "currentPosition": "現在の職位",
+    "companyLogo": "会社ロゴ",
+    "institution": "機関",
+    "university": "大学",
+    "major": "専攻",
+    "degree": "学位",
+    "currentEducation": "現在の教育",
+    "institutionLogo": "機関ロゴ",
+    "certificationName": "資格名",
+    "issuingAuthority": "発行機関",
+    "issueDate": "発行日",
+    "credentialId": "資格ID",
+    "authorityLogo": "機関ロゴ",
+    "currentPassword": "現在のパスワード",
+    "newPassword": "新しいパスワード",
+    "confirmPassword": "パスワード確認",
+    "editPersonalInfo": "個人情報編集",
+    "editExperience": "経験編集",
+    "addExperience": "経験追加",
+    "editEducation": "学歴編集",
+    "addEducation": "学歴追加",
+    "editCertification": "資格編集",
+    "addCertification": "資格追加",
+    "changeAvatar": "アバター変更",
+    "changeCoverPhoto": "カバー写真変更",
+    "editUserCorner": "ユーザーコーナー編集",
+    "avatarPreview": "アバタープレビュー",
+    "coverPhotoPreview": "カバー写真プレビュー",
+    "clickToUpload": "クリックしてアップロード",
+    "avatarUploadHint": "プロフィール画像をアップロード（JPG、PNG、最大5MB）",
+    "coverPhotoUploadHint": "カバー写真をアップロード（JPG、PNG、最大10MB）",
+    "enterFullName": "氏名を入力",
+    "enterTitle": "役職を入力",
+    "enterPhoneNumber": "電話番号を入力",
+    "enterLocation": "所在地を入力",
+    "enterRegion": "地域を入力",
+    "enterJobTitle": "職位を入力",
+    "enterCompany": "会社名を入力",
+    "enterRole": "役割を入力",
+    "enterLogoUrl": "ロゴURLを入力",
+    "enterInstitution": "機関名を入力",
+    "enterMajor": "専攻を入力",
+    "enterDegree": "学位を入力",
+    "enterCertificationName": "資格名を入力",
+    "enterIssuingAuthority": "発行機関を入力",
+    "enterCredentialId": "資格IDを入力",
+    "enterEmail": "メールアドレスを入力",
+    "enterUsername": "ユーザー名を入力",
+    "enterCurrentPassword": "現在のパスワードを入力",
+    "enterNewPassword": "新しいパスワードを入力",
+    "confirmNewPassword": "新しいパスワードを確認",
+    "passwordValidationError": "パスワードは一致し、8文字以上である必要があります",
+    "issued": "発行済み",
+    "uploadAvatar": "アバターアップロード",
+    "uploadCoverPhoto": "カバー写真アップロード",
+    "createFounderProfile": "創業者プロフィール作成",
+    "dateOfBirth": "生年月日",
+    "socialLinks": "ソーシャルリンク",
+    "website": "ウェブサイト",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "academicInfo": "学歴情報",
+    "hubInfo": "ハブ情報",
+    "currentlyAtUniversity": "現在大学在学中",
+    "isHubMember": "ハブメンバー",
+    "club": "クラブ",
+    "enterWebsite": "ウェブサイトURLを入力",
+    "enterFacebook": "Facebook URLを入力",
+    "enterLinkedin": "LinkedIn URLを入力",
+    "enterUniversity": "大学名を入力",
+    "enterClub": "クラブ名を入力",
+    "chooseOption": "オプションを選択",
+    "honorsRewards": "栄誉・賞",
+    "honorTitle": "栄誉タイトル",
+    "issuer": "発行機関",
+    "enterHonorTitle": "栄誉タイトルを入力",
+    "enterIssuer": "発行機関名を入力",
+    "editHonorReward": "栄誉・賞を編集",
+    "addHonorReward": "栄誉・賞を追加",
+    "noHonorsRewards": "栄誉や賞はまだありません",
+    "noCertifications": "資格はまだありません",
+    "noExperience": "経験はまだありません",
+    "noEducation": "学歴はまだありません",
+    "cvUpload": "CVアップロード",
+    "cvFile": "CVファイル",
+    "uploadCvText": "CVをアップロード",
+    "uploadCvDescription": "CVまたは履歴書をアップロード（PDF、最大10MB）"
+  },
+  "notifications": {
+    "title": "通知",
+    "noNotifications": "通知はありません",
+    "comingSoon": "通知は近日公開予定"
+  }
+}

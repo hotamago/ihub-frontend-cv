@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawai Hub Forum</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .text-cyan-brand {
+            color: #00D1C5;
+        }
+
+        .bg-cyan-brand {
+            background-color: #00D1C5;
+        }
+
+        .border-cyan-brand {
+            border-color: #00D1C5;
+        }
+
+        /* Custom style for the bracketed apply button */
+        .apply-brackets {
+            position: relative;
+            padding: 8px 16px;
+        }
+
+        .apply-brackets::before,
+        .apply-brackets::after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-style: solid;
+            border-color: #00D1C5;
+        }
+
+        .apply-brackets::before {
+            top: 0;
+            left: 0;
+            border-width: 2px 0 0 2px;
+        }
+
+        .apply-brackets::after {
+            bottom: 0;
+            right: 0;
+            border-width: 0 2px 2px 0;
+        }
+
+        .partner-logo-pyramid {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .partner-logo-pyramid>div {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .partner-logo {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-8">
+                <div class="w-10 h-10 bg-cyan-brand flex items-center justify-center">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16">
+                        </path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 4v16M16 4v16">
+                        </path>
+                    </svg>
+                </div>
+                <ul class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+                    <li><a href="#" class="hover:text-cyan-brand transition-colors">About HUB</a></li>
+                    <li><a href="#" class="hover:text-cyan-brand transition-colors">HUB Challenge</a></li>
+                    <li><a href="#" class="hover:text-cyan-brand transition-colors">For Startups</a></li>
+                    <li class="flex items-center gap-1">
+                        <a href="#" class="hover:text-cyan-brand transition-colors">Community</a>
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                    </li>
+                    <li><a href="#" class="hover:text-cyan-brand transition-colors">For Investors</a></li>
+                </ul>
+            </div>
+            <a href="#"
+                class="bg-cyan-brand text-white px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity">Log
+                in</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative text-center text-white py-20 md:py-32 bg-gray-800">
+            <div class="absolute inset-0">
+                <img src="https://i.imgur.com/r629t4s.jpeg" alt="Astronaut in space"
+                    class="w-full h-full object-cover opacity-50">
+            </div>
+            <div class="relative z-10 container mx-auto px-6">
+                <h1 class="text-6xl md:text-8xl font-black text-cyan-brand">Kawai</h1>
+                <p class="mt-4 max-w-3xl mx-auto text-lg md:text-xl font-light">Become the leading ecosystem empowering
+                    Vietnamese startups to expand globally through education, acceleration,</p>
+                <a href="#" class="apply-brackets inline-block mt-8 text-cyan-brand font-semibold tracking-wider">
+                    Apply now
+                </a>
+                <div class="mt-16 md:mt-24 flex justify-center">
+                    <img src="https://i.imgur.com/xV6B0vY.png" alt="HUB FORUM" class="w-full max-w-2xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="bg-white py-12 md:py-20">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold text-gray-800">12.000+</p>
+                        <p class="text-gray-500 mt-2">Followers</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold text-gray-800">12.000+</p>
+                        <p class="text-gray-500 mt-2">through all devices</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold text-gray-800">100</p>
+                        <p class="text-gray-500 mt-2">through all devices</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold text-gray-800">200</p>
+                        <p class="text-gray-500 mt-2">through all devices</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Contest Section -->
+        <section class="bg-gray-50 py-16 md:py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold">About <span class="text-cyan-brand">contest</span></h2>
+                <div class="mt-12">
+                    <h3 class="text-lg font-semibold text-gray-700">Organizer</h3>
+                    <img src="https://i.imgur.com/7123L5F.png" alt="Hub Network Logo" class="h-10 mx-auto mt-4">
+                    <p class="max-w-3xl mx-auto mt-6 text-gray-600 leading-relaxed">
+                        Trước thách thức của một thị trường kinh tế đầy biến động và khó khăn, sự xuất hiện của công
+                        nghệ mới như Trí tuệ nhân tạo (AI) và Blockchain không chỉ là những cơ hội mới mà còn là những
+                        phương tiện quan trọng để thúc đẩy sự đổi mới và phát triển kinh tế. Nhận thấy tầm quan trọng và
+                        tiềm năng tác động tới thế hệ tương lai, dưới sự chỉ đạo của Hub Network, mạng lưới Hub Network
+                        HCMC đã tổ chức Hub Forum 2024 với mong muốn đưa sự phát triển của công nghệ về những kiến thức
+                        thời sự tới thế hệ tương lai.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prizes Section -->
+        <section class="bg-gray-900 text-white py-16 md:py-24"
+            style="background-image: url('https://www.transparenttextures.com/patterns/low-contrast-linen.png');">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl md:text-5xl font-bold text-center">Prizes</h2>
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <div>
+                        <img src="https://i.imgur.com/r8B2dY8.png" alt="Silver Trophy" class="h-24 mx-auto">
+                        <h3 class="mt-4 text-xl font-semibold text-gray-400">1 GIẢI NHÌ</h3>
+                        <p class="mt-2 text-3xl font-bold">15.000.000 VNĐ</p>
+                        <p class="mt-2 text-sm text-gray-500">Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện
+                            vật</p>
+                    </div>
+                    <div class="transform md:-translate-y-8">
+                        <img src="https://i.imgur.com/39hJ6oK.png" alt="Gold Trophy" class="h-32 mx-auto">
+                        <h3 class="mt-4 text-xl font-semibold text-yellow-400">1 GIẢI NHẤT</h3>
+                        <p class="mt-2 text-4xl font-bold text-yellow-300">30.000.000 VNĐ</p>
+                        <p class="mt-2 text-sm text-gray-500">Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện
+                            vật</p>
+                    </div>
+                    <div>
+                        <img src="https://i.imgur.com/h5Tq6dC.png" alt="Bronze Trophy" class="h-24 mx-auto">
+                        <h3 class="mt-4 text-xl font-semibold text-yellow-600">1 GIẢI BA</h3>
+                        <p class="mt-2 text-3xl font-bold">8.000.000 VNĐ</p>
+                        <p class="mt-2 text-sm text-gray-500">Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện
+                            vật</p>
+                    </div>
+                </div>
+                <div class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 text-center max-w-4xl mx-auto">
+                    <div>
+                        <img src="https://i.imgur.com/3Wb0z9q.png" alt="Star Icon" class="h-24 mx-auto">
+                        <h3 class="mt-4 text-lg font-semibold">1 GIẢI Ý TƯỞNG KHỞI NGHIỆP ĐƯỢC YÊU THÍCH NHẤT</h3>
+                        <p class="mt-2 text-2xl font-bold">10.000.000 VNĐ</p>
+                        <p class="mt-2 text-sm text-gray-500">Bầu chọn</p>
+                    </div>
+                    <div>
+                        <img src="https://i.imgur.com/13m34jP.png" alt="Ribbon Icon" class="h-24 mx-auto">
+                        <h3 class="mt-4 text-lg font-semibold">2 GIẢI KHUYẾN KHÍCH</h3>
+                        <p class="mt-2 text-2xl font-bold">4.000.000 VNĐ</p>
+                        <p class="mt-2 text-sm text-gray-500">Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện
+                            vật</p>
+                    </div>
+                    <div>
+                        <img src="https://i.imgur.com/rM1q5mR.png" alt="Tech Ribbon" class="h-24 mx-auto">
+                        <h3 class="mt-4 text-lg font-semibold">4 GIẢI XU HƯỚNG CÔNG NGHỆ TƯƠNG LAI</h3>
+                        <p class="mt-2 text-2xl font-bold">4.000.000 VNĐ</p>
+                        <p class="mt-2 text-sm text-gray-500">Tiền thưởng tích luỹ qua 3 vòng, cùng các giải thưởng hiện
+                            vật</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Timeline</h2>
+                <div class="relative max-w-3xl mx-auto">
+                    <!-- The vertical line -->
+                    <div class="absolute left-4 top-2 h-full w-0.5 bg-cyan-brand opacity-30" aria-hidden="true"></div>
+
+                    <div class="space-y-12">
+                        <!-- Timeline Item 1 -->
+                        <div class="relative pl-12">
+                            <div
+                                class="absolute left-4 top-2 -translate-x-1/2 w-4 h-4 bg-cyan-brand rounded-full border-4 border-white">
+                            </div>
+                            <p class="text-sm text-gray-500">13:00 - 13:35 13/04/2024</p>
+                            <div class="mt-4 p-6 bg-white border border-gray-200 rounded-lg shadow-sm">
+                                <h3 class="text-xl font-bold">Khai mạc</h3>
+                                <p class="mt-2 text-gray-600">Khai mạc Event, phát biểu của đại diện thành đoàn Hà Nội
+                                    và nhà trường Tôn Đức Thắng</p>
+                            </div>
+                        </div>
+                        <!-- Timeline Item 2 -->
+                        <div class="relative pl-12">
+                            <div
+                                class="absolute left-4 top-2 -translate-x-1/2 w-4 h-4 bg-cyan-brand rounded-full border-4 border-white">
+                            </div>
+                            <p class="text-sm text-gray-500">13:35 - 15:00 13/04/2024</p>
+                            <div class="mt-4 p-6 bg-white border border-gray-200 rounded-lg shadow-sm">
+                                <h3 class="text-xl font-bold">Lễ ra mắt mạng lưới</h3>
+                                <p class="mt-2 text-gray-600">Ra mắt Hub Network HCMC - Mạng lưới CLB Khởi nghiệp sinh
+                                    viên kiến tạo tinh thần doanh nhân dành cho người trẻ</p>
+                            </div>
+                        </div>
+                        <!-- Timeline Item 3 -->
+                        <div class="relative pl-12">
+                            <div
+                                class="absolute left-4 top-2 -translate-x-1/2 w-4 h-4 bg-cyan-brand rounded-full border-4 border-white">
+                            </div>
+                            <p class="text-sm text-gray-500">15:00 - 16:15 13/04/2024</p>
+                            <div class="mt-4 p-6 bg-white border border-gray-200 rounded-lg shadow-sm">
+                                <h3 class="text-xl font-bold">Hội thảo: Hành trang khởi nghiệp cho người mới bắt đầu
+                                </h3>
+                                <p class="mt-2 text-gray-600">Keynote và Panel talk giúp sinh viên tìm được những cơ hội
+                                    mới trong giai đoạn khủng hoảng, đồng thời đưa ra những cẩm nang phát triển bản
+                                    thân, chìa khoá khai mở tư duy khởi nghiệp đổi mới sáng tạo</p>
+                            </div>
+                        </div>
+                        <!-- Timeline Item 4 -->
+                        <div class="relative pl-12">
+                            <div
+                                class="absolute left-4 top-2 -translate-x-1/2 w-4 h-4 bg-cyan-brand rounded-full border-4 border-white">
+                            </div>
+                            <p class="text-sm text-gray-500">16:15 - 17:10 13/04/2024</p>
+                            <div class="mt-4 p-6 bg-white border border-gray-200 rounded-lg shadow-sm">
+                                <h3 class="text-xl font-bold">Hội thảo AI & Blockchain</h3>
+                                <p class="mt-2 text-gray-600">Keynote và panel talk chuyên sâu về tiềm năng của công
+                                    nghệ, AI, Blockchain trong tương lai, những câu chuyện khởi nghiệp thực tế của các
+                                    Founder và Co-founder từ đa dạng các lĩnh vực</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who can join Section -->
+        <section class="bg-white py-16 md:py-24">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold leading-tight">Who can <br><span
+                            class="text-cyan-brand">join?</span></h2>
+                    <a href="#"
+                        class="mt-8 inline-flex items-center gap-3 bg-cyan-brand text-white px-8 py-3 rounded-full text-lg font-semibold hover:opacity-90 transition-opacity">
+                        Register now
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold">Open to All Stages</h3>
+                        <p class="mt-2 text-gray-600">We accept startups at every point of their journey.</p>
+                    </div>
+                    <hr>
+                    <div>
+                        <h3 class="text-2xl font-bold">No restrictions on industry or sector—tech</h3>
+                        <p class="mt-2 text-gray-600">All verticals are welcome.</p>
+                    </div>
+                    <hr>
+                    <div>
+                        <h3 class="text-2xl font-bold">Team Structure Requirements</h3>
+                        <p class="mt-2 text-gray-600">At least one Vietnamese founder (as co-founder or in a core
+                            leadership role). (Open to startups from Vietnam or with Vietnamese founders abroad.)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Section -->
+        <section class="bg-gray-50 py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl md:text-5xl font-bold text-center">Our <span class="text-cyan-brand">partners</span>
+                </h2>
+                <div class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-0.5 bg-gray-200">
+                    <div class="bg-gray-50 p-8">
+                        <h3 class="text-xl font-semibold mb-6 text-center">Strategic partner</h3>
+                        <div class="partner-logo-pyramid">
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-8">
+                        <h3 class="text-xl font-semibold mb-6 text-center">Media partner</h3>
+                        <div class="partner-logo-pyramid">
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-8">
+                        <h3 class="text-xl font-semibold mb-6 text-center">Community partner</h3>
+                        <div class="partner-logo-pyramid">
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-8">
+                        <h3 class="text-xl font-semibold mb-6 text-center">University</h3>
+                        <div class="partner-logo-pyramid">
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-8">
+                        <h3 class="text-xl font-semibold mb-6 text-center">Venture Capital</h3>
+                        <div class="partner-logo-pyramid">
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-8">
+                        <h3 class="text-xl font-semibold mb-6 text-center">State partner</h3>
+                        <div class="partner-logo-pyramid">
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee" class="partner-logo">
+                            </div>
+                            <div><img src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"><img
+                                    src="https://i.imgur.com/ePFr111.png" alt="Highlands Coffee"
+                                    class="partner-logo"><img src="https://i.imgur.com/ePFr111.png"
+                                    alt="Highlands Coffee" class="partner-logo"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200">
+        <div class="container mx-auto px-6 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 text-sm">
+                <div class="lg:col-span-2">
+                    <div class="w-12 h-12 bg-cyan-brand flex items-center justify-center">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16">
+                            </path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 4v16M16 4v16">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="mt-4 text-gray-500">© 2025</p>
+                    <div class="mt-2 text-gray-500">
+                        <a href="#" class="hover:text-cyan-brand">Privacy Policy</a>
+                        <span class="mx-2">·</span>
+                        <a href="#" class="hover:text-cyan-brand">Terms of Conditions</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold tracking-wider mb-4">Key projects</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><a href="#" class="hover:text-cyan-brand">Hub Challenge</a></li>
+                        <li><a href="#" class="hover:text-cyan-brand">Academy</a></li>
+                        <li><a href="#" class="hover:text-cyan-brand">Accelerator</a></li>
+                        <li><a href="#" class="hover:text-cyan-brand">Launchpad</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold tracking-wider mb-4">Hub Ecosystem</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><a href="#" class="hover:text-cyan-brand">About Hub</a></li>
+                        <li><a href="#" class="hover:text-cyan-brand">Community</a></li>
+                        <li><a href="#" class="hover:text-cyan-brand">For Investors</a></li>
+                        <li><a href="#" class="hover:text-cyan-brand">Careers</a></li>
+                        <li><a href="#" class="hover:text-cyan-brand">FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold tracking-wider mb-4">Contact</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>Tầng 3, Showtime D12 Giảng Võ, Quận Ba Đình, Vietnam</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            <span>0902053898</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <span>global@1hub.network</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-200 text-center text-xs text-gray-500">
+                <p>Reflect App, LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

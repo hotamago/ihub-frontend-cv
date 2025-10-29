@@ -1,0 +1,116 @@
+name: Deploy nuxt frontend to Production
+
+on:
+  push:
+    branches: [release]
+  workflow_dispatch: # Allow manual trigger
+
+jobs:
+  deploy:
+    runs-on: ubuntu-22.04
+    # Removed environment: production to fix linter error - this can be added back if the GitHub repository has a production environment configured
+
+    steps:
+      # 1. Checkout code from GitHub
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Fetch full history for better git operations
+
+      # 2. Connect to Tailscale for secure server access
+      - name: Connect to Tailscale
+        uses: tailscale/github-action@v3
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          tags: tag:ci
+
+      # 3. Deploy to production server via SSH
+      - name: Deploy nuxt frontend via SSH
+        uses: appleboy/ssh-action@v0.1.8
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          password: ${{ secrets.SERVER_PASSWORD }}
+          port: 22
+          timeout: 300s # 5 minute timeout for deployment
+          script: |
+            set -e  # Exit on any error
+
+            echo "🚀 Starting nuxt frontend deployment..."
+
+            # 1. Source profile to load environment variables and PATH
+            source ~/.profile || true
+            source ~/.bashrc || true
+
+            # 2. Setup PATH for Node.js and global binaries (pm2, node, npm)
+            export PATH="$HOME/.nvm/versions/node/v22.6.0/bin:/usr/local/bin:$HOME/.local/bin:$PATH"
+
+            # 3. Navigate to project directory
+            cd ${{ vars.PROJECT_PATH }}
+
+            echo "📂 Current directory: $(pwd)"
+
+            # 4. Configure Git authentication and pull latest changes
+            echo "🔄 Pulling latest changes from release branch..."
+            git remote set-url origin https://x-access-token:${{ secrets._GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+            git fetch origin
+            git checkout release
+            git pull origin release
+
+            echo "✅ Code updated to latest release"
+
+            # 5. Install Node.js dependencies
+            echo "📦 Installing Node.js dependencies..."
+            if command -v npm >/dev/null 2>&1; then
+                npm ci --production=false
+            else
+                echo "❌ npm not found in PATH"
+                exit 1
+            fi
+
+            echo "✅ Dependencies installed"
+
+            # 7. Build Nuxt application
+            echo "🏗️ Building Nuxt application..."
+            npm run build
+
+            echo "✅ Nuxt application built successfully"
+
+            # 8. Restart PM2 application
+            echo "🔄 Restarting PM2 application..."
+            PM2_BIN="$HOME/.nvm/versions/node/v22.6.0/bin/pm2"
+
+            # Create logs directory if it doesn't exist
+            mkdir -p logs
+
+            # Check if PM2 process exists
+            if $PM2_BIN list | grep -q "${{ vars.NAME_PM2 }}"; then
+                echo "♻️ Restarting existing PM2 process..."
+                $PM2_BIN restart ${{ vars.NAME_PM2 }}
+            else
+                echo "🆕 Starting new PM2 process..."
+                # Start Nuxt server using ecosystem.config.cjs
+                $PM2_BIN start ecosystem.config.cjs --env production
+            fi
+
+            echo "🎉 Deployment completed successfully!"
+
+      # 4. Notify deployment status
+      - name: Deployment Success Notification
+        if: success()
+        run: |
+          echo "✅ nuxt frontend deployed successfully to production"
+          echo "🌍 Branch: ${{ github.ref_name }}"
+          echo "📝 Commit: ${{ github.sha }}"
+          echo "👤 Triggered by: ${{ github.actor }}"
+
+      # 5. Notify deployment failure
+      - name: Deployment Failure Notification
+        if: failure()
+        run: |
+          echo "❌ nuxt frontend deployment failed"
+          echo "🌍 Branch: ${{ github.ref_name }}"
+          echo "📝 Commit: ${{ github.sha }}"
+          echo "👤 Triggered by: ${{ github.actor }}"
+          echo "Please check the logs and fix the issues."

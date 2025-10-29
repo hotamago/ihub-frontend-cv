@@ -1,0 +1,391 @@
+/* =============================================
+   CSS VARIABLES - COLOR SCHEME & DESIGN TOKENS
+   ============================================= */
+
+:root {
+  --v-theme-background: #ffffff;
+
+  /* 1HUB Brand Colors */
+  --color-cyan-custom: #43dad8;
+  --color-cyan-text: #2e9290;
+  --color-cyan-custom-hover: #24a7a4;
+  --color-cyan-text-custom: #000000;
+  /* Green Hacker Theme Colors */
+  --color-hacker-black: #000000;
+  --color-hacker-dark: #0a0a0a;
+  --color-hacker-darker: #050505;
+  --color-hacker-green-primary: #00ff00;
+  --color-hacker-green-secondary: #00cc00;
+  --color-hacker-green-tertiary: #009900;
+  --color-hacker-green-dark: #006600;
+  --color-hacker-green-matrix: #00ff41;
+  --color-hacker-green-glow: #00ff0080;
+  --color-hacker-gray: #333333;
+  --color-hacker-gray-light: #555555;
+  --color-hacker-gray-dark: #1a1a1a;
+
+  /* Semantic colors */
+  --color-success-50: #f0fdf4;
+  --color-success-100: #dcfce7;
+  --color-success-200: #bbf7d0;
+  --color-success-300: #86efac;
+  --color-success-400: #4ade80;
+  --color-success-500: #22c55e;
+  --color-success-600: #16a34a;
+  --color-success-700: #15803d;
+  --color-success-800: #166534;
+  --color-success-900: #14532d;
+
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-200: #fde68a;
+  --color-warning-300: #fcd34d;
+  --color-warning-400: #fbbf24;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+  --color-warning-700: #b45309;
+  --color-warning-800: #92400e;
+  --color-warning-900: #78350f;
+
+  --color-error-50: #fef2f2;
+  --color-error-100: #fee2e2;
+  --color-error-200: #fecaca;
+  --color-error-300: #fca5a5;
+  --color-error-400: #f87171;
+  --color-error-500: #ef4444;
+  --color-error-600: #dc2626;
+  --color-error-700: #b91c1c;
+  --color-error-800: #991b1b;
+  --color-error-900: #7f1d1d;
+
+  --color-info-50: #ecfeff;
+  --color-info-100: #cffafe;
+  --color-info-200: #a5f3fc;
+  --color-info-300: #67e8f9;
+  --color-info-400: #22d3ee;
+  --color-info-500: #06b6d4;
+  --color-info-600: #0891b2;
+  --color-info-700: #0e7490;
+  --color-info-800: #155e75;
+  --color-info-900: #164e63;
+
+  /* Default Light Theme Variables */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: var(--color-gray-50);
+  --color-bg-tertiary: var(--color-gray-100);
+  --color-bg-inverse: var(--color-gray-900);
+
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-600);
+  --color-text-tertiary: var(--color-gray-500);
+  --color-text-inverse: #ffffff;
+  --color-text-disabled: var(--color-gray-400);
+
+  --color-border-primary: var(--color-gray-200);
+  --color-border-secondary: var(--color-gray-300);
+  --color-border-tertiary: var(--color-gray-400);
+
+  /* Tags */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-text-primary);
+  }
+  p {
+    color: var(--color-text-secondary);
+  }
+  a {
+    color: var(--color-text-secondary);
+  }
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  /* 4px */
+  --spacing-sm: 0.5rem;
+  /* 8px */
+  --spacing-md: 0.75rem;
+  /* 12px */
+  --spacing-lg: 1rem;
+  /* 16px */
+  --spacing-xl: 1.5rem;
+  /* 24px */
+  --spacing-2xl: 2rem;
+  /* 32px */
+  --spacing-3xl: 3rem;
+  /* 48px */
+  --spacing-4xl: 4rem;
+  /* 64px */
+  --spacing-5xl: 6rem;
+  /* 96px */
+
+  /* Typography */
+  --font-family-sans:
+    "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-family-serif:
+    ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-family-mono:
+    ui-monospace, SFMono-Regular, "Cascadia Code", "Roboto Mono", Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-family-hacker: "Courier New", monospace;
+
+  --font-size-xs: 0.75rem;
+  /* 12px */
+  --font-size-sm: 0.875rem;
+  /* 14px */
+  --font-size-base: 1rem;
+  /* 16px */
+  --font-size-lg: 1.125rem;
+  /* 18px */
+  --font-size-xl: 1.25rem;
+  /* 20px */
+  --font-size-2xl: 1.5rem;
+  /* 24px */
+  --font-size-3xl: 1.875rem;
+  /* 30px */
+  --font-size-4xl: 2.25rem;
+  /* 36px */
+  --font-size-5xl: 3rem;
+  /* 48px */
+  --font-size-6xl: 3.75rem;
+  /* 60px */
+
+  --font-weight-thin: 100;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+
+  /* Border Radius */
+  --border-radius-none: 0;
+  --border-radius-sm: 0.125rem;
+  /* 2px */
+  --border-radius-md: 0.375rem;
+  /* 6px */
+  --border-radius-lg: 0.5rem;
+  /* 8px */
+  --border-radius-xl: 0.75rem;
+  /* 12px */
+  --border-radius-2xl: 1rem;
+  /* 16px */
+  --border-radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* Dark theme shadows */
+  --shadow-dark-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-dark-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-dark-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+  --shadow-dark-xl:
+    0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4);
+  --shadow-dark-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+
+  /* Green Hacker theme shadows */
+  --shadow-hacker-sm: 0 1px 2px 0 rgba(0, 255, 0, 0.2);
+  --shadow-hacker-md:
+    0 4px 6px -1px rgba(0, 255, 0, 0.3), 0 2px 4px -1px rgba(0, 255, 0, 0.2);
+  --shadow-hacker-lg:
+    0 10px 15px -3px rgba(0, 255, 0, 0.3), 0 4px 6px -2px rgba(0, 255, 0, 0.2);
+  --shadow-hacker-xl:
+    0 20px 25px -5px rgba(0, 255, 0, 0.4), 0 10px 10px -5px rgba(0, 255, 0, 0.3);
+  --shadow-hacker-glow:
+    0 0 10px rgba(0, 255, 0, 0.5), 0 0 20px rgba(0, 255, 0, 0.3),
+    0 0 30px rgba(0, 255, 0, 0.2);
+
+  /* Z-Index */
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+
+  /* Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+/* =============================================
+   DARK THEME — FULL PALETTE OVERRIDES
+   ============================================= */
+:root[data-theme="dark"] {
+  --v-theme-background: #121212;
+  /* Base backgrounds */
+  --color-bg-primary: #121212;
+  --color-bg-secondary: #1e1e1e;
+  --color-bg-tertiary: #2a2a2a;
+  --color-bg-inverse: #ffffff;
+
+  /* Text */
+  --color-text-primary: #e1e1e1;
+  --color-text-secondary: #b0b0b0;
+  --color-text-tertiary: #888888;
+  --color-text-inverse: #121212;
+  --color-text-disabled: #555555;
+
+  /* Borders */
+  --color-border-primary: rgba(255, 255, 255, 0.1);
+  --color-border-secondary: rgba(255, 255, 255, 0.05);
+  --color-border-tertiary: rgba(255, 255, 255, 0.02);
+
+  /* Semantic colors */
+  --color-success-500: #4ade80;
+  --color-warning-500: #fbbf24;
+  --color-error-500: #f87171;
+  --color-info-500: #38bdf8;
+
+  /* 1HUB Brand Colors */
+  --color-cyan-custom: #22d3ee;
+  --color-cyan-text: #22d3ee;
+  --color-cyan-custom-hover: #06b6d4;
+  --color-cyan-text-custom: #000000;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.7);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.8);
+  --shadow-2xl: 0 25px 50px rgba(0, 0, 0, 0.9);
+
+  /* Tags */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-text-primary);
+  }
+
+  p {
+    color: var(--color-text-secondary);
+  }
+
+  a {
+    color: var(--color-text-secondary);
+  }
+
+  /* span {
+    color: var(--color-text-secondary);
+  } */
+}
+
+/* =============================================
+   GREEN HACKER THEME — FULL PALETTE OVERRIDES
+   ============================================= */
+:root[data-theme="green-hacker"] {
+  --v-theme-background: #000000;
+  /* Base backgrounds */
+  --color-bg-primary: #000000;
+  --color-bg-secondary: #050505;
+  --color-bg-tertiary: #0a0a0a;
+  --color-bg-inverse: #00ff41;
+
+  /* Text */
+  --color-text-primary: #00ff41;
+  --color-text-secondary: #00cc30;
+  --color-text-tertiary: #009920;
+  --color-text-inverse: #000000;
+  --color-text-disabled: #004d00;
+
+  /* Borders */
+  --color-border-primary: #003300;
+  --color-border-secondary: #005500;
+  --color-border-tertiary: #007700;
+
+  /* Semantic colors */
+  --color-success-500: #4ade80;
+  --color-warning-500: #fbbf24;
+  --color-error-500: #f87171;
+  --color-info-500: #38bdf8;
+
+  /* 1HUB Brand Colors */
+  --color-cyan-custom: #00ff41;
+  --color-cyan-text: #00b02c;
+  --color-cyan-custom-hover: #00cc30;
+  --color-cyan-text-custom: #000000;
+
+  /* Neutral greys */
+  --color-gray-50: #000000;
+  --color-gray-100: #050505;
+  --color-gray-200: #0a0a0a;
+  --color-gray-300: #0f0f0f;
+  --color-gray-400: #141414;
+  --color-gray-500: #191919;
+  --color-gray-600: #1e1e1e;
+  --color-gray-700: #232323;
+  --color-gray-800: #282828;
+  --color-gray-900: #2d2d2d;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 255, 65, 0.2);
+  --shadow-md: 0 4px 6px rgba(0, 255, 65, 0.3);
+  --shadow-lg: 0 10px 15px rgba(0, 255, 65, 0.4);
+  --shadow-xl: 0 20px 25px rgba(0, 255, 65, 0.5);
+  --shadow-2xl: 0 0 20px rgba(0, 255, 65, 0.8), 0 0 40px rgba(0, 255, 65, 0.6);
+
+  /* Font */
+  --font-family-sans: var(--font-family-hacker);
+
+  /* Tags */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-text-primary);
+  }
+
+  p {
+    color: var(--color-text-secondary);
+  }
+
+  a {
+    color: var(--color-text-secondary);
+  }
+
+  /* span {
+    color: var(--color-text-secondary);
+  } */
+}
+
+.bg-white {
+  background-color: var(--color-bg-primary);
+}
+
+.text-gray-500 {
+  color: var(--color-text-tertiary);
+}

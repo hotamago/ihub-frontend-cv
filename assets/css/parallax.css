@@ -1,0 +1,396 @@
+/* =============================================
+   PARALLAX EFFECTS & ANIMATIONS
+   ============================================= */
+
+/* Base parallax container */
+.parallax-container {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Global parallax scene */
+.parallax-scene {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Parallax layers */
+.parallax-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  will-change: transform;
+}
+
+.parallax-layer--back {
+  transform: translateZ(-1px) scale(2);
+}
+
+.parallax-layer--base {
+  transform: translateZ(0);
+}
+
+.parallax-layer--front {
+  transform: translateZ(1px) scale(0.5);
+}
+
+/* Scroll-based parallax elements */
+.parallax-element {
+  will-change: transform;
+  transition: transform 0.1s ease-out;
+}
+
+.parallax-element--slow {
+  transform: translateY(var(--scroll-offset-slow, 0px));
+}
+
+.parallax-element--medium {
+  transform: translateY(var(--scroll-offset-medium, 0px));
+}
+
+.parallax-element--fast {
+  transform: translateY(var(--scroll-offset-fast, 0px));
+}
+
+/* Background parallax */
+.parallax-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  will-change: transform;
+  transform: translateY(var(--parallax-bg-offset, 0px));
+}
+
+/* Floating elements */
+.parallax-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.parallax-float--slow {
+  animation: float 8s ease-in-out infinite;
+}
+
+.parallax-float--fast {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Stagger animation for groups */
+.parallax-stagger {
+  animation: staggerIn 0.6s ease-out forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.parallax-stagger:nth-child(1) { animation-delay: 0.1s; }
+.parallax-stagger:nth-child(2) { animation-delay: 0.2s; }
+.parallax-stagger:nth-child(3) { animation-delay: 0.3s; }
+.parallax-stagger:nth-child(4) { animation-delay: 0.4s; }
+.parallax-stagger:nth-child(5) { animation-delay: 0.5s; }
+.parallax-stagger:nth-child(6) { animation-delay: 0.6s; }
+
+@keyframes staggerIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Deep scroll effects */
+.deep-scroll {
+  position: relative;
+  overflow: hidden;
+}
+
+.deep-scroll::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 211, 238, 0.1) 0%,
+    rgba(38, 50, 56, 0.1) 100%
+  );
+  transform: translateY(var(--deep-scroll-offset, 0px));
+  will-change: transform;
+}
+
+.deep-scroll-content {
+  position: relative;
+  z-index: 1;
+  transform: translateY(var(--deep-scroll-content-offset, 0px));
+  will-change: transform;
+}
+
+/* Magnetic effect */
+.magnetic-element {
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: transform;
+}
+
+.magnetic-element:hover {
+  transform: translateZ(0) scale(1.05);
+}
+
+/* Reveal animations */
+.reveal-up {
+  transform: translateY(60px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.reveal-up.is-revealed {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.reveal-left {
+  transform: translateX(-60px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.reveal-left.is-revealed {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.reveal-right {
+  transform: translateX(60px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.reveal-right.is-revealed {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.reveal-scale {
+  transform: scale(0.8);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.reveal-scale.is-revealed {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* On-load animations */
+.onload-fade-in {
+  opacity: 0;
+  transition: opacity 0.8s ease-out;
+}
+
+.onload-fade-in.is-loaded {
+  opacity: 1;
+}
+
+.onload-slide-up {
+  transform: translateY(40px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.onload-slide-up.is-loaded {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.onload-slide-down {
+  transform: translateY(-40px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.onload-slide-down.is-loaded {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.onload-slide-left {
+  transform: translateX(40px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.onload-slide-left.is-loaded {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.onload-slide-right {
+  transform: translateX(-40px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.onload-slide-right.is-loaded {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.onload-scale {
+  transform: scale(0.8);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.onload-scale.is-loaded {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.onload-rotate {
+  transform: rotate(-10deg);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.onload-rotate.is-loaded {
+  transform: rotate(0deg);
+  opacity: 1;
+}
+
+/* Ecosystem specific effects */
+.ecosystem-parallax {
+  position: relative;
+  overflow: hidden;
+}
+
+.ecosystem-parallax::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(34, 211, 238, 0.1) 0%,
+    rgba(34, 211, 238, 0.05) 30%,
+    transparent 50%
+  );
+  transform: rotate(var(--ecosystem-rotation, 0deg));
+  will-change: transform;
+  animation: ecosystemRotate 20s linear infinite;
+}
+
+@keyframes ecosystemRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.ecosystem-card-parallax {
+  transform: translateY(var(--card-parallax-offset, 0px)) translateZ(0);
+  will-change: transform;
+  transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.ecosystem-card-parallax:hover {
+  transform: translateY(var(--card-parallax-offset, 0px)) translateZ(0) scale(1.02);
+}
+
+/* Text parallax effects */
+.text-parallax {
+  will-change: transform;
+  transform: translateY(var(--text-parallax-offset, 0px));
+}
+
+.text-parallax--word {
+  transform: translateY(var(--word-parallax-offset, 0px));
+  transition: transform 0.1s ease-out;
+}
+
+/* Cursor follow effect */
+.cursor-follow {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background: rgba(34, 211, 238, 0.3);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: multiply;
+  transition: transform 0.1s ease-out;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Performance optimizations */
+.parallax-container,
+.parallax-element,
+.parallax-bg,
+.deep-scroll,
+.ecosystem-parallax {
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Reduced motion support */
+/* @media (prefers-reduced-motion: reduce) {
+  .parallax-element,
+  .parallax-bg,
+  .parallax-float,
+  .deep-scroll::before,
+  .deep-scroll-content,
+  .ecosystem-parallax::before {
+    animation: none !important;
+    transform: none !important;
+  }
+  
+  .reveal-up,
+  .reveal-left,
+  .reveal-right,
+  .reveal-scale {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+} */
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .parallax-element--slow,
+  .parallax-element--medium,
+  .parallax-element--fast {
+    transform: none;
+  }
+  
+  .parallax-bg {
+    position: static;
+    transform: none;
+  }
+  
+  .ecosystem-parallax::before {
+    animation-duration: 40s;
+  }
+}
+
+/* High performance mode for desktop */
+@media (min-width: 1024px) {
+  .parallax-container {
+    perspective: 1px;
+    transform-style: preserve-3d;
+  }
+  
+  .parallax-element {
+    transform-style: preserve-3d;
+  }
+} 
